@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Payday loan traps, Buy Now Pay Later (BNPL) risks, and debt elimination strategies (snowball vs. avalanche methods). Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Watch costly short-term credit",
+      "body": "Some short-term loans charge substantial fees relative to the amount borrowed. Repeated borrowing can create a cycle where fees make the next repayment even harder, so read the full cost and repayment terms.",
+      "takeaway": "Short repayment windows and high fees can be dangerous."
+    },
+    {
+      "heading": "Understand BNPL obligations",
+      "body": "Buy Now Pay Later splits a purchase into scheduled payments. Several plans at once can make future bills easy to underestimate; late fees, interest and credit reporting depend on the product.",
+      "takeaway": "BNPL is still a commitment to future payments."
+    },
+    {
+      "heading": "Debt payoff strategies",
+      "body": "The snowball approach typically pays smaller balances first for motivation; the avalanche approach targets higher interest rates first to reduce interest costs. Keep required minimums current on all debts.",
+      "takeaway": "Snowball prioritizes balances; avalanche prioritizes rates."
+    }
+  ],
+  "example": "A student has four $20 BNPL installments due across several purchases. Even if each purchase feels small, a single payment period could require $80 in total.",
+  "practice": "Calculate the true cost of a short-term loan, stack four BNPL plans in the sim, and compare debt payoff methods.",
+  "summary": "Short repayment windows and high fees can be dangerous. Snowball prioritizes balances; avalanche prioritizes rates.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Which payoff strategy generally targets the highest-interest debt first?",
+      "choices": [
+        "Avalanche method.",
+        "Random spending method.",
+        "Minimum-only forever method.",
+        "Snowball method."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Avalanche method."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Watch costly short-term credit”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "BNPL is still a commitment to future payments.",
+        "Snowball prioritizes balances; avalanche prioritizes rates.",
+        "Short repayment windows and high fees can be dangerous."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Short repayment windows and high fees can be dangerous."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Debt payoff strategies”?",
+      "choices": [
+        "BNPL is still a commitment to future payments.",
+        "Snowball prioritizes balances; avalanche prioritizes rates.",
+        "Short repayment windows and high fees can be dangerous.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Snowball prioritizes balances; avalanche prioritizes rates."
+    }
+  ]
+}

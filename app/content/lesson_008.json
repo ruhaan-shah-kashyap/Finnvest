@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Goals that are specific, measurable, and have a deadline. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Make the goal specific",
+      "body": "“I want to save” is hard to measure. “Save $120 for a bike helmet by August 1” tells you the purpose, target amount and deadline. A goal should reflect what matters to you.",
+      "takeaway": "Name an amount, purpose and target date."
+    },
+    {
+      "heading": "Turn the goal into steps",
+      "body": "Divide the amount still needed by the number of saving periods. If you need $60 in 12 weeks, aim for $5 per week. Adjust the plan if your available income cannot support it.",
+      "takeaway": "Weekly target = amount remaining ÷ weeks remaining."
+    },
+    {
+      "heading": "Track and revise",
+      "body": "Record how much you save so you can see progress. If income changes or an emergency happens, revise the timeline instead of abandoning the goal.",
+      "takeaway": "Check progress and adjust your plan when needed."
+    }
+  ],
+  "example": "Sam wants a $90 pair of skates in 9 weeks and has $18 already. The remaining $72 requires saving $8 each week.",
+  "practice": "Turn \"I want a bike\" into a goal with an amount, a date, and a weekly target.",
+  "summary": "Name an amount, purpose and target date. Check progress and adjust your plan when needed.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A bike costs $150. You already saved $30 and have 10 weeks left. How much should you save weekly?",
+      "choices": [
+        "$12 each week.",
+        "$30 each week.",
+        "$3 each week.",
+        "$15 each week."
+      ],
+      "answer": 0,
+      "explanation": "Correct: $12 each week."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Make the goal specific”?",
+      "choices": [
+        "Name an amount, purpose and target date.",
+        "Skip checking the details, because every option works the same way.",
+        "Weekly target = amount remaining ÷ weeks remaining.",
+        "Check progress and adjust your plan when needed."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Name an amount, purpose and target date."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Track and revise”?",
+      "choices": [
+        "Check progress and adjust your plan when needed.",
+        "Weekly target = amount remaining ÷ weeks remaining.",
+        "Skip checking the details, because every option works the same way.",
+        "Name an amount, purpose and target date."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Check progress and adjust your plan when needed."
+    }
+  ]
+}

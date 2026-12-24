@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Every choice means giving up something else. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Every choice has a trade-off",
+      "body": "Limited time and money mean you cannot always choose every option. Spending on one thing leaves less for another, even when the purchase is enjoyable or useful.",
+      "takeaway": "Choosing one option means giving up another."
+    },
+    {
+      "heading": "Opportunity cost",
+      "body": "Opportunity cost is the value of the next-best option you did not choose. It is not simply every other possible purchase added together. Thinking about the next-best alternative makes trade-offs clearer.",
+      "takeaway": "Opportunity cost is the next-best alternative forgone."
+    },
+    {
+      "heading": "Apply a spending plan",
+      "body": "List your priorities before buying. Ask what goal would be delayed and whether the enjoyment now outweighs progress toward that goal; there may not be one objectively correct answer for every person.",
+      "takeaway": "Compare purchases with what you are giving up."
+    }
+  ],
+  "example": "With $40, you can buy a game for $30 or save toward a $100 bike. If saving toward the bike is your next-best choice, buying the game delays that goal by $30.",
+  "practice": "Split $40 between games, shoes, and savings, and see what each choice costs you.",
+  "summary": "Choosing one option means giving up another. Compare purchases with what you are giving up.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You have $40 and choose shoes instead of saving for a bike. What is the opportunity cost?",
+      "choices": [
+        "Every product in the store combined.",
+        "The progress toward the bike that you gave up.",
+        "Nothing, because you spent your own money.",
+        "The shoes you bought."
+      ],
+      "answer": 1,
+      "explanation": "Correct: The progress toward the bike that you gave up."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Every choice has a trade-off”?",
+      "choices": [
+        "Opportunity cost is the next-best alternative forgone.",
+        "Choosing one option means giving up another.",
+        "Compare purchases with what you are giving up.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Choosing one option means giving up another."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Apply a spending plan”?",
+      "choices": [
+        "Opportunity cost is the next-best alternative forgone.",
+        "Choosing one option means giving up another.",
+        "Skip checking the details, because every option works the same way.",
+        "Compare purchases with what you are giving up."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Compare purchases with what you are giving up."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Joint and custodial accounts for teens, required documents, routing and account numbers,and security features like 2FA. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Teen account arrangements",
+      "body": "Depending on age and institution, a teen may need a parent or guardian for a joint or custodial account. The adult’s access and responsibilities differ across account types, so ask before opening.",
+      "takeaway": "Teen account ownership rules depend on the provider."
+    },
+    {
+      "heading": "Application details",
+      "body": "Institutions may ask for identification, contact details and required tax information. Routing numbers identify the institution and account numbers identify an account; do not post account credentials or documents publicly.",
+      "takeaway": "Routing and account numbers have different purposes."
+    },
+    {
+      "heading": "Set up security early",
+      "body": "Use a unique password, enable available multi-factor authentication, and turn on transaction alerts. These habits help you spot unusual activity quickly.",
+      "takeaway": "Protect new accounts with strong access controls and alerts."
+    }
+  ],
+  "example": "When opening a simulated teen checking account, Jordan checks whether a joint owner is needed, verifies the bank’s instructions and enables login alerts before using the account.",
+  "practice": "Gather required ID documents, fill out a practice application, and enable security alerts in the sim.",
+  "summary": "Teen account ownership rules depend on the provider. Protect new accounts with strong access controls and alerts.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Which is the safest account-opening step?",
+      "choices": [
+        "Check eligibility and enable two-factor authentication.",
+        "Use the same weak password on every site.",
+        "Post your account number publicly for friends.",
+        "Skip reading fees because you are under 18."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Check eligibility and enable two-factor authentication."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Teen account arrangements”?",
+      "choices": [
+        "Protect new accounts with strong access controls and alerts.",
+        "Skip checking the details, because every option works the same way.",
+        "Teen account ownership rules depend on the provider.",
+        "Routing and account numbers have different purposes."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Teen account ownership rules depend on the provider."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Set up security early”?",
+      "choices": [
+        "Protect new accounts with strong access controls and alerts.",
+        "Skip checking the details, because every option works the same way.",
+        "Routing and account numbers have different purposes.",
+        "Teen account ownership rules depend on the provider."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Protect new accounts with strong access controls and alerts."
+    }
+  ]
+}

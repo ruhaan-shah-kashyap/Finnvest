@@ -1,0 +1,13 @@
+Finnvest 2.7.7 — Quality and safety update
+- Reject fractional trades below supported precision; prevent zero-share rounding.
+- Correct simulation month display at the end of a year.
+- Preserve route-specific referrer policies, including guardian approval.
+- Add baseline browser security headers and authenticated-response cache protection.
+- Permit guardian mascot under its existing restrictive content policy.
+- Restrict Ollama requests to loopback HTTP, disable proxy and redirect forwarding.
+- Serialize local model generation within a single server process.
+- Add timeout and clearer network errors to general frontend API requests.
+- Add visible keyboard focus and reduced-motion support.
+- Add regression tests and standalone static validation script.
+
+Verified: Python and JavaScript syntax, JSON parsing, two existing JS behavioral tests, installer shell syntax. Full Python integration tests and Mac startup not verified: original project modules and fixtures are absent. Existing simulation concurrency across requests, unfinished curriculum, AI accuracy, complete accessibility and privacy compliance remain release gates. No new curriculum or videos fabricated. Existing data and functionality intended to be preserved; test on a copy before use.

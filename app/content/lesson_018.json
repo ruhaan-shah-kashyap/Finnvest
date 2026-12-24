@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains What happens when you spend more than you have, how fees chain together, and linking savings for overdraft protection. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "What is an overdraft?",
+      "body": "An overdraft happens when a transaction exceeds available account funds and the institution permits the account to go negative. Some transactions may be declined instead, depending on the payment type and account rules.",
+      "takeaway": "Spending beyond available funds can cause declines or overdrafts."
+    },
+    {
+      "heading": "Understand fee chains",
+      "body": "Some overdraft arrangements add fees that increase the amount owed. Automatic payments and repeated charges can make a negative balance worse if you do not notice the first problem.",
+      "takeaway": "One shortfall can lead to more costs."
+    },
+    {
+      "heading": "Protection and alerts",
+      "body": "Balance alerts and careful transaction tracking help prevent surprises. Some banks offer savings-linked transfers or other overdraft options; understand their conditions before choosing one.",
+      "takeaway": "Alerts and account settings can reduce overdraft surprises."
+    }
+  ],
+  "example": "You have $18 available and try a $22 purchase. The card might decline or your account might overdraw depending on the bank and transaction settings; any fee would make the shortage greater.",
+  "practice": "Trigger an overdraft in the sim to see the fee impact, then enable protection and replay the scenario.",
+  "summary": "Spending beyond available funds can cause declines or overdrafts. Alerts and account settings can reduce overdraft surprises.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You have $15 available and attempt a $25 purchase. What should you expect?",
+      "choices": [
+        "The posted balance must rise.",
+        "No bank could record the purchase.",
+        "It may decline or overdraw depending on account settings.",
+        "Your bank always adds $10 of free money."
+      ],
+      "answer": 2,
+      "explanation": "Correct: It may decline or overdraw depending on account settings."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “What is an overdraft?”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Alerts and account settings can reduce overdraft surprises.",
+        "Spending beyond available funds can cause declines or overdrafts.",
+        "One shortfall can lead to more costs."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Spending beyond available funds can cause declines or overdrafts."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Protection and alerts”?",
+      "choices": [
+        "One shortfall can lead to more costs.",
+        "Alerts and account settings can reduce overdraft surprises.",
+        "Spending beyond available funds can cause declines or overdrafts.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Alerts and account settings can reduce overdraft surprises."
+    }
+  ]
+}

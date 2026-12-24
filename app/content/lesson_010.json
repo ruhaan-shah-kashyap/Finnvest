@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains the financial ideas behind this decision. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Cover essentials first",
+      "body": "In a short money challenge, list what must be paid (transport, basic food or required supplies) before optional entertainment. This helps keep a week of small choices from turning into an avoidable problem.",
+      "takeaway": "Separate essential costs from optional spending."
+    },
+    {
+      "heading": "Set aside goal money",
+      "body": "Decide how much of the $100 to reserve for a goal or unexpected need. The point is not never having fun; it is making a deliberate plan that accounts for more than one day.",
+      "takeaway": "Reserve money for goals before spending the remainder."
+    },
+    {
+      "heading": "Review the week",
+      "body": "After simulated purchases and surprise events, check the final balance and whether any essentials were missed. A good result is one that meets needs and makes realistic progress, not necessarily the highest untouched balance.",
+      "takeaway": "Review both the money left and the needs covered."
+    }
+  ],
+  "example": "With $100 for a week, you budget $25 for transport, $30 for meals, $20 for savings and $25 for flexible spending. A $10 surprise cost can come from flexible spending first.",
+  "practice": "Manage $100 across a week of events, scored on needs, wants, and progress toward your goal.",
+  "summary": "Separate essential costs from optional spending. Review both the money left and the needs covered.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Your $100 week includes $25 essential transport, $35 meals and a $20 savings goal. What is left for optional spending?",
+      "choices": [
+        "$80",
+        "$60",
+        "$40",
+        "$20"
+      ],
+      "answer": 3,
+      "explanation": "Correct: $20"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Cover essentials first”?",
+      "choices": [
+        "Separate essential costs from optional spending.",
+        "Review both the money left and the needs covered.",
+        "Skip checking the details, because every option works the same way.",
+        "Reserve money for goals before spending the remainder."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Separate essential costs from optional spending."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Review the week”?",
+      "choices": [
+        "Review both the money left and the needs covered.",
+        "Skip checking the details, because every option works the same way.",
+        "Reserve money for goals before spending the remainder.",
+        "Separate essential costs from optional spending."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Review both the money left and the needs covered."
+    }
+  ]
+}

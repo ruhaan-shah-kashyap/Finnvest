@@ -1,0 +1,10 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const ctx={window:{},setTimeout,clearTimeout};vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.resolve(__dirname,'../../frontend/finny-quests.js'),'utf8'),ctx);const q=ctx.window.FinnyQuests;
+const blank={accounts:{savings:0},day:0};assert(q.items('simulation',blank).every(x=>!x.done));
+assert(q.items('simulation',{accounts:{savings:5},day:7}).filter(x=>x.done).length===2);
+assert(q.items('simulation',{accounts:{savings:5},day:30}).every(x=>x.done));
+assert(q.items('simulation',blank).every(x=>!x.done),'reset state must reset progress');
+const empty={accounts:[],goals:[],expenses:[],recurrences:[]};assert(q.items('tracker',empty).every(x=>!x.done));
+const saved={...empty,accounts:[{}],goals:[{}]};assert(q.items('tracker',saved).filter(x=>x.done).length===2);assert(saved.goals.length===1,'missions must never mutate tracker');
+assert(q.panel('tracker',saved).includes('2 / 4 missions'));assert(q.lessonTrail([{lessons:[{state:'completed'},{state:'available'}]}]).includes('1 / 2 lessons'));
+console.log('Mission checks passed: saved progress, reset, no data mutation and learning totals.');

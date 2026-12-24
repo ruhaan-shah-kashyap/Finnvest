@@ -1,0 +1,23 @@
+*.env
+*.db
+*.sqlite*
+__pycache__/
+.venv*/
+finny_training/adapters/
+*.safetensors
+*.gguf
+*.zip
+
+# Additional security exclusions
+.env.*
+*.db-*
+*.pem
+*.key
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.log
+.DS_Store
+node_modules/
+.ipynb_checkpoints/

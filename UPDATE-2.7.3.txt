@@ -1,0 +1,11 @@
+FINNVEST 2.7.3 — CONFIRM PASSWORD RESTORED
+Stop the old server with Control+C. Extract this ZIP and run:
+  cd ~/Downloads/Finnvest-2.7.3-Update
+  /bin/bash ./APPLY-UPDATE-MAC.command
+Then launch the new folder (the installer prints its exact location):
+  cd ~/Downloads/Finnvest-2.7.3
+  /bin/zsh -f ./RUN-FINNVEST-MAC.command
+Open http://127.0.0.1:8001/play and sign out if already signed in.
+Registration displays Username, Password, Confirm Password and Create account.
+Both passwords must match. Immediately after successful registration the Adult/Kid screen appears. Existing accounts retain their saved track.
+Look for Finnvest 2.7.3 at the bottom of the registration card to verify the new build.

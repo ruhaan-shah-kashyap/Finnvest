@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 365" role="img" aria-label="Finnvest Emerald credit card illustration, not a real payment card">
+      <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f4338"/><stop offset="1" stop-color="#259566"/></linearGradient>
+      <linearGradient id="pattern" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#64c7a0"/><stop offset="1" stop-color="#b0fa8a"/></linearGradient>
+      <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#faefb6"/><stop offset="1" stop-color="#b18a4e"/></linearGradient>
+      <clipPath id="round"><rect x="3" y="3" width="594" height="359" rx="29"/></clipPath></defs>
+      <g clip-path="url(#round)"><rect width="600" height="365" fill="url(#bg)"/>
+      <path d="M 230 -70 Q 560 40 720 310 L 600 320 Q 410 75 155 35 Z" fill="url(#pattern)" opacity=".55"/>
+      <path d="M 400 -40 Q 540 105 645 275" fill="none" stroke="#b0fa8a" stroke-width="28" opacity=".26"/>
+      <rect x="22" y="22" width="556" height="321" rx="20" stroke="#edffe9" stroke-opacity=".2" stroke-width="1" fill="none"/>
+      <g fill="#edffe9" font-family="Arial,sans-serif">
+        <circle cx="63" cy="68" r="22" fill="#b0fa8a"/><text x="63" y="77" text-anchor="middle" fill="#0f4338" font-size="27" font-weight="900">F</text>
+        <text x="99" y="65" font-weight="800" font-size="27" letter-spacing="-.8">finnvest.</text>
+        <text x="99" y="88" font-size="12" letter-spacing="1.6">CREDIT · EDUCATIONAL PREVIEW</text>
+        <text x="42" y="256" font-family="monospace" font-size="28" letter-spacing="7">••••  ••••  ••••  0000</text>
+        <text x="43" y="294" font-size="11" letter-spacing="2" opacity=".8">FINNVEST MEMBER</text>
+        <text x="43" y="322" font-size="13" font-weight="bold">EMERALD EDITION</text>
+        <text x="560" y="322" text-anchor="end" font-size="11" letter-spacing="1.5" font-weight="bold">DEMO ONLY</text>
+      </g>
+      <rect x="43" y="138" width="65" height="46" rx="8" fill="url(#chip)" stroke="#fff5cf" stroke-opacity=".6"/>
+      <g stroke="#6e5731" stroke-width="2" opacity=".6" fill="none"><rect x="59" y="149" width="34" height="24" rx="4"/><path d="M43 160h16M93 160h15M75 138v11M75 173v11"/></g>
+      <g fill="none" stroke="#edffe9" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"><path d="M128 143q20 18 0 36"/><path d="M137 137q28 24 0 48"/><path d="M146 132q36 29 0 58"/></g>
+      </g></svg>

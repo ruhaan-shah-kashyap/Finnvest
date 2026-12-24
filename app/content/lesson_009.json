@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Impulse buying, advertising tricks, and social pressure. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Spot impulse triggers",
+      "body": "Impulse spending happens when you purchase without considering the plan. Limited-time labels, social media ads and “everyone has one” pressure can encourage quick decisions that do not match your priorities.",
+      "takeaway": "Urgency and social pressure can trigger unplanned spending."
+    },
+    {
+      "heading": "Create a pause",
+      "body": "Before a nonessential purchase, check the price, your available balance and what goal the purchase might delay. A one-day waiting period can give you space to decide when a sale is pushing you to act fast.",
+      "takeaway": "Pause and check your priorities before buying."
+    },
+    {
+      "heading": "Say no respectfully",
+      "body": "You can decline spending without judging friends. Suggest free or lower-cost alternatives and remember that you do not owe anyone an explanation of your finances.",
+      "takeaway": "A polite boundary can protect your spending plan."
+    }
+  ],
+  "example": "Friends invite Alex to buy $35 concert merchandise, but Alex is saving for a school trip. Alex can say, “I’m saving right now—let’s take photos together instead.”",
+  "practice": "Respond to a friend pressuring you to spend, and get coach feedback on your choice.",
+  "summary": "Urgency and social pressure can trigger unplanned spending. A polite boundary can protect your spending plan.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A friend pressures you to spend $30 you planned to save. What is a helpful response?",
+      "choices": [
+        "Say you are sticking to your goal and suggest a free activity.",
+        "Spend it immediately to avoid disagreeing.",
+        "Share your banking password to prove you can afford it.",
+        "Take a high-cost loan for the purchase."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Say you are sticking to your goal and suggest a free activity."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Spot impulse triggers”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Urgency and social pressure can trigger unplanned spending.",
+        "A polite boundary can protect your spending plan.",
+        "Pause and check your priorities before buying."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Urgency and social pressure can trigger unplanned spending."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Say no respectfully”?",
+      "choices": [
+        "A polite boundary can protect your spending plan.",
+        "Urgency and social pressure can trigger unplanned spending.",
+        "Pause and check your priorities before buying.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 0,
+      "explanation": "Correct: A polite boundary can protect your spending plan."
+    }
+  ]
+}

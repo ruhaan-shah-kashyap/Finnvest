@@ -1,0 +1,11 @@
+FINNVEST 2.9.2 — Reliability foundation
+- Session initialization verifies access and ignores superseded requests.
+- Learning opens without waiting for optional simulated account data.
+- Startup errors offer retry or sign-out; expired sessions return to sign-in.
+- In-flight lesson, manifest and quiz responses cannot replace newer lessons.
+- Answer checks and final submission are protected against duplicate clicks.
+- Assessment submissions reject invalid choices, unknown question IDs and booleans.
+- Standalone regression checks cover 75 supplied adult lessons / 750 questions.
+- Original video files and video mapping are unchanged.
+- A read-only project doctor identifies missing base source and test fixtures.
+See RELEASE-VALIDATION.md and ROADMAP-3.0.md for scope and release gates.

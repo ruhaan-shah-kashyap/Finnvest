@@ -1,0 +1,36 @@
+FINNVEST 2.7 — CHILD / ADULT EDITION
+
+Run on Mac as before: from the extracted Finnvest-2.7.0 directory,
+/bin/zsh -f ./RUN-FINNVEST-MAC.command
+Open http://127.0.0.1:8000/play.
+
+New signups select Child (under 18) or Adult (18+). The choice is stored
+server-side; date-of-birth consent is still required. An under-18 birthday
+always uses the child track. Existing accounts without an audience record
+remain in the original track, preserving their previous progress.
+
+Adult mode has its own two previews, learning path, separate progress,
+professional visual theme, Adult Finny avatar and account-aware AI prompt,
+fictional $5,000 checking balance and $1,200 weekly paycheck. The original
+local model and voice runtime are reused; no new adapter was trained.
+Child-focused store/social/badge navigation and celebration effects are
+hidden in adult mode. Core banking, tracker and simulation remain shared.
+
+CURRICULUM: The supplied 159-page PDF has a 75-lesson table of contents and
+answer keys for 75, but teaching and assessment pages for only lessons 1–53.
+Printed page 112 jumps to printed page 157. The 22 missing lessons remain
+locked with a clear missing-material label. Available adult lessons include
+the workbook scenario, example, ten open-response questions and reference
+answers. Learners enter notes, compare their answers, and self-report 8/10
+or better; this is not independent grading, and work is session-local.
+
+VIDEOS: All 48 provided MP4s are included in adult_lesson_videos; mappings
+were inferred by inspecting video frames against lesson topics, not from
+numbered filenames alone. See ADULT-VIDEO-MAP.json. Lesson 57 has a video
+but its teaching pages are missing, so it stays locked. No video is invented
+for other lessons. Child videos are unchanged.
+
+VALIDATION: Python regression suite (122 passed), five existing JS test
+files passed, JS syntax checks. Browser automation was blocked by local
+sandbox policy. Actual Mac MLX inference, voice quality and visual layout
+need testing on your machine. Adult Finny is prompt-adapted, not retrained.

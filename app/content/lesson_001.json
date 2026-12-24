@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Money is a tool for trading value, and how we moved from barter to coins, cash, and digital money. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Why money exists",
+      "body": "Barter is direct swapping: you offer something the other person wants and hope they have something you want. This can fail even when both people have valuable things, because their wants do not match at the same time.",
+      "takeaway": "Barter needs two people whose wants match."
+    },
+    {
+      "heading": "Money solves the mismatch",
+      "body": "Money is a widely accepted way to pay for goods and services. You can sell an item for money now and spend the money somewhere else later. Money acts as a medium of exchange, a unit for comparing prices, and a store of value, although prices can change.",
+      "takeaway": "Money makes exchange easier and lets us compare values."
+    },
+    {
+      "heading": "From coins to digital balances",
+      "body": "People have used coins, paper bills, bank-account balances and electronic payments as forms of money. A debit-card or app payment usually transfers a record of money rather than passing physical cash; the balance is still finite.",
+      "takeaway": "Digital payment moves money; it does not create free money."
+    }
+  ],
+  "example": "Mia has a skateboard but needs a notebook. The notebook seller does not want a skateboard. Mia can sell the skateboard to someone else for $30, then use part of that money to buy the notebook.",
+  "practice": "Try to trade items in a barter scenario that fails, then solve it with money.",
+  "summary": "Barter needs two people whose wants match. Digital payment moves money; it does not create free money.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You have apples, but the bike mechanic only wants cash. What solves the barter problem?",
+      "choices": [
+        "Send a payment without checking your balance.",
+        "Sell apples to a buyer for money, then pay the mechanic.",
+        "Assume the bike repair is free because apples have value.",
+        "Keep offering apples until the mechanic gives in."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Sell apples to a buyer for money, then pay the mechanic."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Why money exists”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Digital payment moves money; it does not create free money.",
+        "Money makes exchange easier and lets us compare values.",
+        "Barter needs two people whose wants match."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Barter needs two people whose wants match."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “From coins to digital balances”?",
+      "choices": [
+        "Digital payment moves money; it does not create free money.",
+        "Money makes exchange easier and lets us compare values.",
+        "Barter needs two people whose wants match.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Digital payment moves money; it does not create free money."
+    }
+  ]
+}

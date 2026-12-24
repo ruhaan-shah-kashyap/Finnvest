@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains the financial ideas behind this decision. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Earn and budget take-home pay",
+      "body": "Career income can grow, but the amount available to spend is net pay after deductions. Plan predictable costs and savings before treating a higher paycheck as permission to increase every expense.",
+      "takeaway": "Budget with take-home pay and changing living costs."
+    },
+    {
+      "heading": "Build credit carefully",
+      "body": "On-time payments, manageable borrowing and understanding interest can be more useful than chasing a credit score alone. Check bills and account activity throughout the scenario.",
+      "takeaway": "Credit choices affect future costs and flexibility."
+    },
+    {
+      "heading": "Track long-run net worth",
+      "body": "Net worth equals what you own minus what you owe. Loan proceeds add cash but also debt, so borrowing does not instantly increase net worth; savings and careful decisions matter over time.",
+      "takeaway": "Net worth = assets minus liabilities."
+    }
+  ],
+  "example": "At age 20, a simulated student has $2,000 in cash and investments but owes $600. Their net worth is $1,400; borrowing another $500 for no purchase initially adds both $500 cash and $500 debt.",
+  "practice": "Navigate paychecks, tax withholding, credit card usage, and loan decisions from age 18 to 25 to optimize net worth and credit score.",
+  "summary": "Budget with take-home pay and changing living costs. Net worth = assets minus liabilities.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A simulated student owns $2,400 in assets and owes $900. What is their net worth?",
+      "choices": [
+        "$3,300",
+        "$1,500",
+        "$900",
+        "$2,400"
+      ],
+      "answer": 1,
+      "explanation": "Correct: $1,500"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Earn and budget take-home pay”?",
+      "choices": [
+        "Budget with take-home pay and changing living costs.",
+        "Credit choices affect future costs and flexibility.",
+        "Skip checking the details, because every option works the same way.",
+        "Net worth = assets minus liabilities."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Budget with take-home pay and changing living costs."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Track long-run net worth”?",
+      "choices": [
+        "Credit choices affect future costs and flexibility.",
+        "Budget with take-home pay and changing living costs.",
+        "Net worth = assets minus liabilities.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Net worth = assets minus liabilities."
+    }
+  ]
+}

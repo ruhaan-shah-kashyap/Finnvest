@@ -1,0 +1,4 @@
+# OPTIONAL: Apple Silicon (M1/M2/M3/M4/M5) local LoRA fine-tuning + inference.
+# Install with: python -m pip install -r requirements-finny-mac.txt
+# These heavy packages are NOT needed for Finnvest's regular app or local Ollama Fusion.
+mlx-lm[train]>=0.20

@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Identity theft warning signs, credit freezes, debit card loss liability rules, and filing charge disputes. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Spot identity-theft warning signs",
+      "body": "Unexpected new accounts, unfamiliar transactions or changes you did not request may signal misuse of personal information. Review statements and account notifications regularly so concerns are noticed early.",
+      "takeaway": "Unexpected account activity deserves prompt investigation."
+    },
+    {
+      "heading": "Know the response tools",
+      "body": "Contact the financial institution using its official contact methods if a card is lost or a suspicious transaction appears. Credit freezes and fraud alerts may be useful in some situations, with rules differing by jurisdiction.",
+      "takeaway": "Report concerns quickly through official channels."
+    },
+    {
+      "heading": "Dispute with records",
+      "body": "Keep dates, amounts, statements and reference numbers when reporting mistakes. Liability timelines and dispute rights can depend on the payment method and current law, so check official current guidance.",
+      "takeaway": "Document the issue and follow the institution’s dispute process."
+    }
+  ],
+  "example": "After losing a debit card, a student uses the bank’s official app to lock it if available, reports the loss and reviews recent transactions rather than waiting for the next statement.",
+  "practice": "Identify oversharing risks in an online profile, run a card loss reporting timeline sim, and submit a dispute claim.",
+  "summary": "Unexpected account activity deserves prompt investigation. Document the issue and follow the institution’s dispute process.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You lose your debit card and see an unfamiliar charge. What is the best first action?",
+      "choices": [
+        "Publish the card number to ask for help.",
+        "Give a stranger your PIN to investigate.",
+        "Wait several months and hope it disappears.",
+        "Contact the bank using official channels and report the issue."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Contact the bank using official channels and report the issue."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Spot identity-theft warning signs”?",
+      "choices": [
+        "Report concerns quickly through official channels.",
+        "Unexpected account activity deserves prompt investigation.",
+        "Skip checking the details, because every option works the same way.",
+        "Document the issue and follow the institution’s dispute process."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Unexpected account activity deserves prompt investigation."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Dispute with records”?",
+      "choices": [
+        "Report concerns quickly through official channels.",
+        "Unexpected account activity deserves prompt investigation.",
+        "Document the issue and follow the institution’s dispute process.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Document the issue and follow the institution’s dispute process."
+    }
+  ]
+}

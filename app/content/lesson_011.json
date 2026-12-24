@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Banks vs. credit unions, safe-keeping, FDIC/NCUA deposit insurance, checking vs. savings accounts, and direct deposit. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "What banks and credit unions do",
+      "body": "Banks and credit unions hold deposits, help move money and may offer loans. Banks and credit unions have different ownership structures, products and terms, so compare fees, access and customer support.",
+      "takeaway": "A bank or credit union helps hold and move money."
+    },
+    {
+      "heading": "Checking versus savings",
+      "body": "Checking is designed for frequent payments and transfers; savings is meant for money you are building for later. Savings may pay interest, but account limits and rates vary, so read the terms.",
+      "takeaway": "Checking is for everyday payments; savings is for goals."
+    },
+    {
+      "heading": "Deposit protection and direct deposit",
+      "body": "Eligible deposits at insured institutions can have federal insurance, subject to coverage rules and limits. Direct deposit sends pay electronically to your account; it does not mean every institution is insured or every balance is fully covered.",
+      "takeaway": "Verify an institution’s insurance and account terms."
+    }
+  ],
+  "example": "A teen wants to pay for bus tickets and also build an emergency fund. Checking can handle daily spending while a separate savings account helps protect the goal.",
+  "practice": "Compare two financial institutions, pick an account type, and set up a simulated account with direct deposit.",
+  "summary": "A bank or credit union helps hold and move money. Verify an institution’s insurance and account terms.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You need an account for weekly purchases and another for a future goal. What setup fits?",
+      "choices": [
+        "Checking for purchases and savings for the goal.",
+        "Two credit cards with no bank accounts.",
+        "One account you never check.",
+        "Cash only, with no spending record."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Checking for purchases and savings for the goal."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “What banks and credit unions do”?",
+      "choices": [
+        "Checking is for everyday payments; savings is for goals.",
+        "A bank or credit union helps hold and move money.",
+        "Verify an institution’s insurance and account terms.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: A bank or credit union helps hold and move money."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Deposit protection and direct deposit”?",
+      "choices": [
+        "Verify an institution’s insurance and account terms.",
+        "A bank or credit union helps hold and move money.",
+        "Checking is for everyday payments; savings is for goals.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Verify an institution’s insurance and account terms."
+    }
+  ]
+}

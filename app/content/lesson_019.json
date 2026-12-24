@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Minimum balances, out-of-network fees, wire charges, and choosing the right bank setup for teen spending habits. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Spot the fee pattern",
+      "body": "Review all charges over a full statement cycle. Separate avoidable costs such as out-of-network ATMs from account fees that may have eligibility-based waivers.",
+      "takeaway": "Measure fees over time, not one charge at a time."
+    },
+    {
+      "heading": "Compare account features",
+      "body": "An account with no monthly charge might have less convenient ATM access; another might offer fee waivers with certain conditions. Compare your actual usage before switching.",
+      "takeaway": "Choose terms that match how you spend and withdraw."
+    },
+    {
+      "heading": "Change habits and settings",
+      "body": "Try balance alerts, electronic statements, preferred ATMs and canceling unnecessary add-ons. Check whether the bank charges for changes or services before expecting savings.",
+      "takeaway": "Small account changes can cut repeating costs."
+    }
+  ],
+  "example": "A student pays $4 for an ATM withdrawal twice monthly and $3 for paper statements. Switching to in-network ATMs and electronic statements could avoid $11 a month.",
+  "practice": "Review a messy account, switch settings to eliminate fees, and compare the total monthly savings.",
+  "summary": "Measure fees over time, not one charge at a time. Small account changes can cut repeating costs.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You pay two $4 ATM fees and one $3 paper-statement fee each month. How much could you save by eliminating them?",
+      "choices": [
+        "$7 per month",
+        "$3 per month",
+        "$4 per month",
+        "$11 per month"
+      ],
+      "answer": 3,
+      "explanation": "Correct: $11 per month"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Spot the fee pattern”?",
+      "choices": [
+        "Small account changes can cut repeating costs.",
+        "Choose terms that match how you spend and withdraw.",
+        "Skip checking the details, because every option works the same way.",
+        "Measure fees over time, not one charge at a time."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Measure fees over time, not one charge at a time."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Change habits and settings”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Small account changes can cut repeating costs.",
+        "Measure fees over time, not one charge at a time.",
+        "Choose terms that match how you spend and withdraw."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Small account changes can cut repeating costs."
+    }
+  ]
+}

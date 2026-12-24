@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains How debit cards pull from checking (PIN vs. signature), available vs. posted balances, and avoiding out-of-network ATM fees. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "How debit purchases work",
+      "body": "A debit purchase usually reduces money available in checking. PIN, signature and contactless transactions may follow different verification paths, but all need to be monitored for accuracy.",
+      "takeaway": "Debit spending draws on available checking funds."
+    },
+    {
+      "heading": "Pending versus posted",
+      "body": "A pending authorization can temporarily reduce the money available before the final charge posts. Restaurants, fuel stations and hotels sometimes use holds that differ from the final payment.",
+      "takeaway": "Available balance may be lower than posted balance."
+    },
+    {
+      "heading": "ATM choices",
+      "body": "An ATM outside your bank’s network may charge fees, sometimes from more than one provider. Check an ATM’s fee notice and your bank’s network before taking out cash.",
+      "takeaway": "In-network ATMs may help avoid extra charges."
+    }
+  ],
+  "example": "Your posted balance is $100, but a $25 debit purchase is pending. With no other holds, the available balance may be about $75 even before the charge posts.",
+  "practice": "Make a simulated card purchase, predict balance changes with pending holds, and find the cheapest way to withdraw $40 cash.",
+  "summary": "Debit spending draws on available checking funds. In-network ATMs may help avoid extra charges.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Your account shows $100 posted and a $30 pending hold. About how much is available?",
+      "choices": [
+        "$30",
+        "$70",
+        "$100",
+        "$130"
+      ],
+      "answer": 1,
+      "explanation": "Correct: $70"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “How debit purchases work”?",
+      "choices": [
+        "Debit spending draws on available checking funds.",
+        "In-network ATMs may help avoid extra charges.",
+        "Available balance may be lower than posted balance.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Debit spending draws on available checking funds."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “ATM choices”?",
+      "choices": [
+        "Available balance may be lower than posted balance.",
+        "Debit spending draws on available checking funds.",
+        "In-network ATMs may help avoid extra charges.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 2,
+      "explanation": "Correct: In-network ATMs may help avoid extra charges."
+    }
+  ]
+}

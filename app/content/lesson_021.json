@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Paying yourself first, short-term vs. long-term goal accounts, and starter emergency funds for teens. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Why savings matter",
+      "body": "Savings give you choices later and a cushion for surprise expenses. Paying yourself first means assigning part of your income to savings before spending the rest, rather than hoping something remains.",
+      "takeaway": "Set aside savings intentionally, not only what is left over."
+    },
+    {
+      "heading": "Emergency funds",
+      "body": "An emergency fund is money reserved for unexpected necessary expenses, such as a broken device needed for school or urgent transport. It is different from saving for predictable wants like a vacation or new game.",
+      "takeaway": "Emergency money is for unexpected important costs."
+    },
+    {
+      "heading": "Keep goals separate",
+      "body": "Label money by purpose: near-term spending, a short-term goal and a starter emergency cushion. Separate savings can make it easier to see whether one purchase would reduce your safety buffer.",
+      "takeaway": "Different goals can use different savings buckets."
+    }
+  ],
+  "example": "Riley saves $10 of a $50 allowance each week. After eight weeks, Riley has $80 before interest, which can help cover an unexpected $45 repair without borrowing.",
+  "practice": "Set up a starter emergency fund and handle three surprise financial events in the sim.",
+  "summary": "Set aside savings intentionally, not only what is left over. Different goals can use different savings buckets.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A surprise $40 repair is essential and due today. Which savings bucket fits best?",
+      "choices": [
+        "A starter emergency fund.",
+        "A friend’s money.",
+        "A new credit-card limit.",
+        "Money saved specifically for a vacation."
+      ],
+      "answer": 0,
+      "explanation": "Correct: A starter emergency fund."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Why savings matter”?",
+      "choices": [
+        "Different goals can use different savings buckets.",
+        "Emergency money is for unexpected important costs.",
+        "Set aside savings intentionally, not only what is left over.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Set aside savings intentionally, not only what is left over."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Keep goals separate”?",
+      "choices": [
+        "Set aside savings intentionally, not only what is left over.",
+        "Different goals can use different savings buckets.",
+        "Emergency money is for unexpected important costs.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Different goals can use different savings buckets."
+    }
+  ]
+}

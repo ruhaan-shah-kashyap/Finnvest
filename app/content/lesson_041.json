@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Identifying fake emails, scam texts (\"account locked\"), fake social media giveaways, and official bank contact protocols. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Recognize phishing",
+      "body": "Phishing messages impersonate a trusted organization to get you to click a link or reveal credentials. A scary subject line, urgent deadline or fake prize is a reason to check carefully, not to react immediately.",
+      "takeaway": "Urgent messages can be attempts to steal information."
+    },
+    {
+      "heading": "Verify independently",
+      "body": "Do not rely on the phone number or website supplied in a suspicious message. Open the official banking app yourself or use contact details you already know to confirm whether there is an issue.",
+      "takeaway": "Verify account alerts using official channels you choose."
+    },
+    {
+      "heading": "Protect account access",
+      "body": "Do not share passwords, verification codes or private login details in response to texts or email. If you think you entered credentials on a fake page, contact the real institution and secure your account.",
+      "takeaway": "Never share one-time login codes with message senders."
+    }
+  ],
+  "example": "A text says “Your account is locked. Tap this link now.” Instead of tapping, Maya opens the bank’s app directly and checks for alerts or contacts official support.",
+  "practice": "Sort 8 incoming messages into real or fake, and select safe responses to three account lockout scams.",
+  "summary": "Urgent messages can be attempts to steal information. Never share one-time login codes with message senders.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You receive an urgent “bank account locked” text with a link. What should you do?",
+      "choices": [
+        "Reply with your verification code.",
+        "Open your bank app independently or contact official support.",
+        "Tap the link and enter your password immediately.",
+        "Forward account numbers to the sender."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Open your bank app independently or contact official support."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Recognize phishing”?",
+      "choices": [
+        "Urgent messages can be attempts to steal information.",
+        "Skip checking the details, because every option works the same way.",
+        "Never share one-time login codes with message senders.",
+        "Verify account alerts using official channels you choose."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Urgent messages can be attempts to steal information."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Protect account access”?",
+      "choices": [
+        "Urgent messages can be attempts to steal information.",
+        "Never share one-time login codes with message senders.",
+        "Skip checking the details, because every option works the same way.",
+        "Verify account alerts using official channels you choose."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Never share one-time login codes with message senders."
+    }
+  ]
+}

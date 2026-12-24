@@ -1,0 +1,32 @@
+FINNVEST 2.7.1 — REQUIRED POST-REGISTRATION CHILD / ADULT SCREEN
+
+Stop Finnvest in its Terminal window with Control+C before installing.
+Extract this ZIP. Open Terminal and run:
+  cd ~/Downloads/Finnvest-2.7.1-Update
+  /bin/bash ./APPLY-UPDATE-MAC.command
+
+The installer looks for Finnvest-2.7.0 or Finnvest-2.6.2 beside the
+update or in Downloads, and creates a new sibling Finnvest-2.7.1.
+If your original is elsewhere, pass its full folder path as an argument.
+The installer preserves the source folder and copies its data files;
+virtual environments are recreated. Back up any custom database first.
+
+Launch the new folder with the two commands printed by the installer:
+  cd ~/Downloads/Finnvest-2.7.1
+  /bin/zsh -f ./RUN-FINNVEST-MAC.command
+Open http://127.0.0.1:8000/play in a browser, sign out if necessary,
+and create a new account. Refresh the page if the old UI is cached.
+
+New accounts now submit username, password and confirmation first.
+Immediately after successful registration they see a required Child / Adult
+screen. Their selection is saved on the server and controls the previews.
+If they refresh or log in before making the choice, it appears again.
+Existing accounts with a saved choice or completed consent retain that
+choice; use a fresh account to test. Date-of-birth and guardian checks
+remain in place, and under-18 birthdays override the adult choice.
+
+All prior 2.7 changes and 48 adult videos are included. The supplied
+curriculum still only has complete lesson pages for lessons 1–53; the
+22 missing lessons are locked. The original child lessons remain intact.
+Adult Finny is prompt-adapted, not retrained. Actual Mac AI/voice and
+browser visuals have not been tested on a Mac.

@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Spotting fake store red flags, virtual game currencies, loot boxes, and receipt/return policies. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Spot unsafe stores",
+      "body": "A polished website alone does not prove a seller is trustworthy. Check the site address, return terms, contact information, unusual payment requests and whether offers are too good to be true.",
+      "takeaway": "Verify sellers and payment methods before buying."
+    },
+    {
+      "heading": "Small gaming purchases add up",
+      "body": "Game currencies, optional cosmetics and loot-box-style purchases can make real spending less noticeable. Track the cash cost of each microtransaction, not just the number of in-game tokens.",
+      "takeaway": "Count the real-money total of in-game purchases."
+    },
+    {
+      "heading": "Keep receipts and know returns",
+      "body": "Before checkout, review the item description, price, shipping and return policy. Save receipts so you can resolve mistakes using the merchant’s normal support process.",
+      "takeaway": "Save proof of purchase and read return terms."
+    }
+  ],
+  "example": "A game offers five $2 packs during one week. That is $10 of spending, even if each purchase feels tiny.",
+  "practice": "Identify scam warnings on a fake website, track micro-transactions adding up over a month,and process a simulated item return.",
+  "summary": "Verify sellers and payment methods before buying. Save proof of purchase and read return terms.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You bought four $3 game packs this month. What is the total spent?",
+      "choices": [
+        "$43",
+        "$3",
+        "$12",
+        "$7"
+      ],
+      "answer": 2,
+      "explanation": "Correct: $12"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Spot unsafe stores”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Verify sellers and payment methods before buying.",
+        "Count the real-money total of in-game purchases.",
+        "Save proof of purchase and read return terms."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Verify sellers and payment methods before buying."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Keep receipts and know returns”?",
+      "choices": [
+        "Verify sellers and payment methods before buying.",
+        "Save proof of purchase and read return terms.",
+        "Count the real-money total of in-game purchases.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Save proof of purchase and read return terms."
+    }
+  ]
+}
