@@ -6,6 +6,8 @@ This repository contains the backend written with FastAPI, frontend, lessons and
 
 Model runtimes and weights of models are not included in this repository.
 
+A self-trained AI model built from scratch is in development and is planned for a future Finnvest release. It is not included in this repository yet.
+
 > **Use for educational purposes only.** Finnvest uses fictional balances and simulates financial transactions. Finnvest is not a bank, a broker, lender, payment system, or a source of personalized financial advice. Explanations provided by AI are not guaranteed to be correct.
 
 ## Contents of repository
