@@ -1,40 +1,42 @@
 # Finnvest
 
-Finnvest is an educational personal-finance learning application built around **simulated money**. It combines lessons and practice activities with a virtual financial environment for learning concepts such as budgeting, saving, borrowing, and markets.
+Finnvest is an educational app designed to teach people how to use money in a variety of ways including but not limited to budgeting, saving, borrowing, and using markets. This application is based on a simulated version of money.
 
-The application includes a FastAPI backend, a browser-based frontend, lesson and assessment content, video lessons, and Finny, an AI learning coach designed to run with locally hosted models. Model runtimes and model weights are not bundled with this repository.
+This repository contains the backend written with FastAPI, frontend, lessons and assessments, videos, and a learning AI Finny.
 
-> **Educational use only.** Finnvest uses fictional balances and simulated financial activities. It is not a bank, brokerage, lender, payment service, or source of individualized financial advice. AI-generated explanations can be incorrect and should be reviewed.
+Model runtimes and weights of models are not included in this repository.
 
-## Repository contents
+> **Use for educational purposes only.** Finnvest uses fictional balances and simulates financial transactions. Finnvest is not a bank, a broker, lender, payment system, or a source of personalized financial advice. Explanations provided by AI are not guaranteed to be correct.
 
-- `app/` — FastAPI application, authentication, learning features, simulation logic, consent workflow, and API routes.
+## Contents of repository
+
+- `app/` — FastAPI backend, authentication, learning features, simulations logic, consent workflow and API endpoints.
 - `frontend/` — browser interface and static assets.
-- `lesson_videos/` and `adult_lesson_videos/` — lesson video content.
-- `finny_training/` — Finny-related training and setup code. Model weights and private adapters are not included.
-- `tests/` and `tools/` — automated tests, verification utilities, and maintenance scripts.
-- `render.yaml` — Render deployment configuration.
+- `lesson_videos/` and `adult_lesson_videos/` — video lessons.
+- `finny_training/` — Finny training. Model weights and private adapters are not included.
+- `tests/` and `tools/` — automated tests, checks and maintenance scripts.
+- `render.yaml` — configuration for Render deployments.
 
 ## Requirements
 
-- Python 3.12 or newer (the dependency file documents the tested compatibility range).
-- A supported operating system and a terminal.
-- Internet access for the initial Python dependency installation.
+- Python 3.12 or newer (dependency file states compatibility range).
+- Supported operating system and terminal.
+- Internet access to install initial Python dependencies.
 
-Optional Finny features may require a separately installed local model runtime (such as Ollama), compatible model downloads, and additional configuration. The optional Apple Silicon training dependencies are listed separately in `requirements-finny-mac.txt`; they are not needed to run the standard web application.
+Finny features might require installation of additional local model runtimes (for example, Ollama), downloads of compatible models and additional configuration. Separate list of additional dependencies for Apple Silicon is contained in `requirements-finny-mac.txt`; these are not necessary to run the application.
 
-## Run locally
+## Running locally
 
-For the packaged local setup, follow `README-FIRST.txt`. The standard launch script is:
+For the standard packaged local setup follow `README-FIRST.txt`. The standard startup procedure is:
 
 ```bash
 python3 verify_standalone.py
 python3 RUN-FINNVEST.py
 ```
 
-Then open the local address printed by the launcher (the standalone guide documents `http://127.0.0.1:8001/`). Stop the server with Ctrl+C.
+Open the printed local URL (standalone instructions contain `http://127.0.0.1:8001/`) After running the above commands you can stop the server with Ctrl+C.
 
-For a development setup using the FastAPI application directly:
+Alternatively, if you want to develop in a way which allows direct FastAPI manipulation:
 
 ```bash
 python3 -m venv .venv
@@ -43,39 +45,39 @@ python -m pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
-On Windows, activate the environment with `.venv\\Scripts\\activate` instead of the `source` command.
+On Windows activate the virtual environment using `.venv\\Scripts\\activate` instead of `source` command.
 
-The application creates its default SQLite database locally. Do not commit databases, user records, environment files, credentials, or private model files.
+Application will create default SQLite database locally. Do not commit databases, user data, environment files, credentials and private models.
 
 ## Configuration and deployment
 
-Configuration is read from environment variables; see `app/config.py` and `LAUNCH-GUIDE.md` for the current settings. In production:
+Configuration is read from environment variables; please see `app/config.py` and `LAUNCH-GUIDE.md` for the details about currently used settings. For the production environment:
 
-- Set `FINNVEST_ENV=prod`.
-- Supply a unique, randomly generated `FINNVEST_SECRET` of at least 32 characters.
-- Configure `FINNVEST_DB` to use a persistent database/storage location and maintain backups.
-- Configure the public HTTPS URL and SMTP credentials through the hosting provider's secret/environment settings.
-- Restrict CORS origins to the actual frontend origins.
-- Keep credentials out of source code, commit history, logs, screenshots, and issue reports.
+- set `FINNVEST_ENV=prod`.
+- provide unique random `FINNVEST_SECRET` of at least 32 characters length.
+- configure `FINNVEST_DB` with persistent storage and database backups.
+- configure public HTTPS URL and SMTP credentials through your hosting provider's secrets.
+- restrict CORS origins to your actual frontend origins.
+- keep credentials out of source code, commit history, logs, screenshots and bug reports.
 
-The included `render.yaml` is a deployment starting point, not a guarantee that a deployment is secure or production-ready. The current configuration sets `FINNVEST_CHAT=off`; the chat feature remains disabled on that deployment unless deliberately reconfigured and supported by the required local model infrastructure.
+The included `render.yaml` is a starting point for deployments and it is not a guarantee that deployment will be secure or production ready. Current configuration sets `FINNVEST_CHAT=off` so that chat feature will be disabled on the deployment until deliberate configuration and availability of the necessary local model infrastructure.
 
 ## Privacy, accounts, and child safety
 
-Finnvest includes an account and guardian-email approval workflow. **An email confirmation alone does not establish legal verifiable parental consent under COPPA or satisfy every applicable child-privacy law.** Do not interpret the presence of the workflow as a compliance certification.
+Finnvest includes an account and guardian email approval workflow. **Email confirmation does not constitute legal verifiable parental consent under COPPA or other child protection laws.** Do not take the inclusion of workflow as compliance certification.
 
-Before operating the service with children or real users, the operator must obtain qualified legal/privacy review, assess applicable consent requirements, review the privacy policy and terms, establish retention/deletion and incident-response procedures, and verify the production configuration. Do not put real personal information into test accounts or public issue reports.
+Before deploying service with real users or children, the operator should perform a legal/privacy assessment, find out applicable consent requirements, review the privacy policy and terms, establish retention/deletion and incident response procedures and validate the production configuration. Do not use real personal information in test accounts or public bug reports.
 
-## Tests and release notes
+## Testing and release notes
 
-See `RELEASE-VALIDATION.md`, `BETA-TEST-PLAN.md`, and `LAUNCH-GUIDE.md` for the existing validation results, known limitations, and deployment notes. Automated checks do not replace end-to-end testing, accessibility review, security testing, or a supervised pilot.
+Please refer to `RELEASE-VALIDATION.md`, `BETA-TEST-PLAN.md` and `LAUNCH-GUIDE.md` for validation results, limitations, and deployment instructions. Automated checks are not substitutes for end-to-end testing, accessibility testing, security testing, and pilot run.
 
-## Ownership and permissions
+## Ownership and rights
 
-Finnvest's original application code, original lesson materials, and original media are proprietary and all rights are reserved by their respective rights holders. **This repository does not grant permission to copy, modify, redistribute, host, or commercially use Finnvest.** See [COPYRIGHT.md](COPYRIGHT.md).
+Original Finnvest application code, original lesson materials and original media is proprietary and all rights are reserved by the respective right owners. **This repository does not grant rights to copy, modify, redistribute, host or commercially use Finnvest.** See [COPYRIGHT.md](COPYRIGHT.md).
 
-Third-party libraries, services, fonts, and any separately downloaded models remain subject to their own licenses and terms. Their inclusion or mention does not transfer ownership to Finnvest.
+Third-party libraries, services, fonts and any downloaded models independently remain under their own licenses and terms. Their inclusion or mentioning does not transfer the ownership to Finnvest.
 
 ## Support
 
-For project support, contact: support.finnvest@gmail.com
+For any help with this project, contact: support.finnvest@gmail.com
