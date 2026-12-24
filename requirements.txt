@@ -10,3 +10,4 @@ python-dotenv>=1.0
 
 # Supabase (Postgres) driver
 psycopg[binary]>=3.2
+resend>=2.0.0

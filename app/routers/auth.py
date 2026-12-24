@@ -294,7 +294,7 @@ def resend(user: models.User = Depends(security.authenticated_user),
     sent = guardian.send_request(consent, user.username)
     db.commit()
     return {'email_sent': sent, 'message': 'Check your guardian email.' if sent else
-            'Email could not be sent; ask the app administrator to check SMTP settings.'}
+            'Email could not be sent; ask the app administrator to check email service settings.'}
 
 
 def _guardian_page(message: str, form: str = '') -> HTMLResponse:

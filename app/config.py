@@ -66,15 +66,15 @@ FINNY_TRAINED_ADAPTER_DIR = Path(os.environ.get(
 )).expanduser().resolve()
 
 # Finnvest support and parent-approval mail. Outgoing mail stays disabled without
-# the Gmail App Password and public URL; never store credentials in app code.
+# the Resend API key and public URL; never store credentials in app code.
 FINNVEST_SUPPORT_EMAIL = 'support.finnvest@gmail.com'
 # Use a publicly reachable HTTPS FINNVEST_PUBLIC_URL when deploying.
 FINNVEST_PUBLIC_URL = os.environ.get("FINNVEST_PUBLIC_URL", "").rstrip("/")
-FINNVEST_SMTP_HOST = os.environ.get("FINNVEST_SMTP_HOST", "smtp.gmail.com")
-FINNVEST_SMTP_PORT = int(os.environ.get("FINNVEST_SMTP_PORT", "587"))
-FINNVEST_SMTP_USER = os.environ.get("FINNVEST_SMTP_USER", FINNVEST_SUPPORT_EMAIL)
-FINNVEST_SMTP_PASSWORD = os.environ.get("FINNVEST_SMTP_PASSWORD", "")
-FINNVEST_SMTP_FROM = os.environ.get("FINNVEST_SMTP_FROM", f"Finnvest Support <{FINNVEST_SUPPORT_EMAIL}>")
-FINNVEST_SMTP_TLS = os.environ.get("FINNVEST_SMTP_TLS", "1") == "1"
+# Resend transactional email configuration
+FINNVEST_RESEND_API_KEY = os.environ.get("RESEND_API_KEY", "").strip()
+FINNVEST_EMAIL_FROM = os.environ.get(
+    "FINNVEST_EMAIL_FROM",
+    "Finnvest <noreply@finnvest.net>"
+).strip()
 FINNVEST_TERMS_VERSION = "2026-11-21"
 FINNVEST_TERMS_URL = "https://docs.google.com/document/d/1s2TnVTVD7OBOxpGPuUl5UUu6-bCxtxIGVU--PEXmkg0/edit?usp=sharing"
