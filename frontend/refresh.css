@@ -1,0 +1,42 @@
+/* Visual refresh: matches the public website. Loaded last. */
+:root{--canvas:#0b2a2b;--rail:#0e3133;--panel:#133b3c;--border:#2d5550;--muted:#bdd3ca;--lime:#c6f65a;--lime2:#b4e646;--cream:#f7f6ea;--gold:#ffc94a;background:#0b2a2b;font-family:ui-rounded,"SF Pro Rounded","Nunito",system-ui,sans-serif}
+body{background:#0b2a2b;padding-bottom:56px}
+button,input,select,textarea{font-family:inherit}
+h1,h2,h3{letter-spacing:-.025em;text-wrap:balance}
+button{transition:transform .12s,filter .12s}
+button:hover:not(:disabled){filter:brightness(1.08)}
+button:active:not(:disabled){transform:translateY(2px)}
+:focus-visible{outline:3px solid #ffc94a;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+
+/* Layout and components */
+body{background:radial-gradient(900px 500px at 85% -10%,#1d5a4d 0,transparent 60%),radial-gradient(700px 500px at -10% 100%,#173f55 0,transparent 60%),#0b2224;background-attachment:fixed}
+.shell,.side~*,.auth-page,.preview-page{background-color:transparent}
+.side{background:#0d2a2ccc;backdrop-filter:blur(14px);border-right:1px solid #ffffff12}
+.side .nav{border-radius:999px;margin-block:3px;font-weight:750;border:0}
+.side .nav.active{background:var(--lime);color:#0d2b25;box-shadow:0 4px 0 #6f9b24}
+.side .nav.active svg{color:#0d2b25}
+.brandmark{background:var(--lime);color:#0d2b25;border-radius:12px}
+.panel{background:linear-gradient(160deg,#173f40,#112f32);border:1px solid #ffffff14;border-radius:24px;box-shadow:0 18px 40px #0004}
+.button{border-radius:999px;font-weight:850;min-height:48px;box-shadow:0 5px 0 #6f9b24;border:0}
+.button.secondary{background:#ffffff10;color:var(--cream);box-shadow:inset 0 0 0 2px #ffffff26}
+.tinybtn{border-radius:999px}
+.field{border-radius:14px;min-height:50px;background:#f7f6ea;color:#0d2b25;border:2px solid transparent}
+.field::placeholder{color:#64776f}
+h1{font-size:clamp(34px,4.6vw,60px);font-weight:900;line-height:1.05}
+.eyebrow{letter-spacing:.04em;font-size:13px}
+.video-player{padding:10px;overflow:hidden}
+.lesson-video,.lesson-first-video{width:100%;aspect-ratio:16/9;border-radius:18px;background:#000;display:block}
+.lesson-first-video{margin-bottom:22px}
+
+/* Win over the older adult theme */
+body.adult-mode{--lime:#c6f65a;--lime2:#b4e646;--green:#c6f65a;--cream:#f7f6ea;--muted:#bdd3ca;--border:#2d5550;--panel:#133b3c;background:radial-gradient(900px 500px at 85% -10%,#1d5a4d 0,transparent 60%),radial-gradient(700px 500px at -10% 100%,#173f55 0,transparent 60%),#0b2224 fixed}
+body .side{background:#0d2a2c!important}
+body .side .nav.active{background:#c6f65a!important;color:#0d2b25!important}
+body .side .nav.active *{color:#0d2b25!important}
+body .shell,body .main,body main{background-color:transparent!important}
+body .panel{border-radius:24px!important;background:linear-gradient(160deg,#184344,#112f32)!important;border-color:#ffffff14!important}
+body main>section:first-of-type h1{font-size:clamp(36px,5vw,64px)}
+body .button:not(.secondary){background:#c6f65a!important;color:#0d2b25!important;border-radius:999px!important}
+body .button.secondary{border-radius:999px!important}
+body .brandmark{background:#c6f65a!important;color:#0d2b25!important}

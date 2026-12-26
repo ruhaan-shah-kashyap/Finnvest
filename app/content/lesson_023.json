@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains High-yield savings accounts, CDs, liquidity trade-offs, and how inflation erodes purchasing power over time. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Compare places to save",
+      "body": "Traditional and high-yield savings accounts, certificates of deposit and other products differ in rate, liquidity and conditions. Higher advertised returns do not always make a product right for a short deadline.",
+      "takeaway": "Compare access, protections, fees and return together."
+    },
+    {
+      "heading": "Liquidity matters",
+      "body": "Liquidity means how quickly money can be used without major difficulty or penalties. Money needed next week may belong in an accessible account; some CDs can restrict early withdrawals.",
+      "takeaway": "Match withdrawal access to when you need the money."
+    },
+    {
+      "heading": "Inflation reduces buying power",
+      "body": "Inflation means many prices rise over time. If your savings grow more slowly than the cost of what you plan to buy, your balance may rise while its purchasing power falls.",
+      "takeaway": "Money can lose purchasing power when prices rise faster."
+    }
+  ],
+  "example": "If a bicycle costs $200 today and its price increases 10% over time, it could cost $220 later; savings of $205 would no longer cover it.",
+  "practice": "Pick account types for three different savings timelines and watch a cart of goods increase in cost over 10 simulated years.",
+  "summary": "Compare access, protections, fees and return together. Money can lose purchasing power when prices rise faster.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You need money for an emergency next month. Which feature matters most?",
+      "choices": [
+        "The longest possible lock-up.",
+        "A withdrawal penalty no matter what.",
+        "Easy, reliable access to the funds.",
+        "The highest risk of price swings."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Easy, reliable access to the funds."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Compare places to save”?",
+      "choices": [
+        "Money can lose purchasing power when prices rise faster.",
+        "Compare access, protections, fees and return together.",
+        "Skip checking the details, because every option works the same way.",
+        "Match withdrawal access to when you need the money."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Compare access, protections, fees and return together."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Inflation reduces buying power”?",
+      "choices": [
+        "Compare access, protections, fees and return together.",
+        "Skip checking the details, because every option works the same way.",
+        "Money can lose purchasing power when prices rise faster.",
+        "Match withdrawal access to when you need the money."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Money can lose purchasing power when prices rise faster."
+    }
+  ]
+}

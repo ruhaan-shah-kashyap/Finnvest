@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Credit bureau reports, free reporting rights, credit score ranges (300–850), and the 5 key scoring factors. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "What a credit report contains",
+      "body": "A credit report summarizes certain borrowing and payment-account information collected by reporting agencies. Checking it can help you spot inaccuracies, unfamiliar accounts and possible identity theft.",
+      "takeaway": "Credit reports provide a record of reported credit activity."
+    },
+    {
+      "heading": "Scores are models, not grades of worth",
+      "body": "Many US consumer credit scores use a 300–850 range, but not every score model does. Common inputs include payment history, amount owed, account age, new credit and credit mix; exact weights vary across models.",
+      "takeaway": "Credit-score factors vary by scoring model."
+    },
+    {
+      "heading": "Correcting mistakes",
+      "body": "Review accounts and payment histories, save evidence and use the reporting agency’s official dispute process when you find errors. A score is not fixed forever: consistent responsible behavior may help over time.",
+      "takeaway": "Report errors through official credit-report channels."
+    }
+  ],
+  "example": "A sample report includes an account the student has never opened. Rather than assuming it is normal, the student records details and follows the official dispute instructions.",
+  "practice": "Spot errors on a sample credit report and watch a simulated credit score rise or fall based on financial choices.",
+  "summary": "Credit reports provide a record of reported credit activity. Report errors through official credit-report channels.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You notice an unfamiliar credit account on your report. What should you do?",
+      "choices": [
+        "Post your entire report publicly.",
+        "Immediately open several more accounts.",
+        "Ignore it because reports never contain mistakes.",
+        "Review the details and dispute errors through official channels."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Review the details and dispute errors through official channels."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “What a credit report contains”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Credit-score factors vary by scoring model.",
+        "Report errors through official credit-report channels.",
+        "Credit reports provide a record of reported credit activity."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Credit reports provide a record of reported credit activity."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Correcting mistakes”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Credit reports provide a record of reported credit activity.",
+        "Credit-score factors vary by scoring model.",
+        "Report errors through official credit-report channels."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Report errors through official credit-report channels."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains the financial ideas behind this decision. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Map a year of money decisions",
+      "body": "Living on your own combines earning, withholding, housing, transport, insurance and regular payments. A yearly plan must account for one-time setup costs as well as bills repeated every month.",
+      "takeaway": "A full-year budget combines income with changing costs."
+    },
+    {
+      "heading": "Protect against setbacks",
+      "body": "Emergency savings, secure accounts and careful use of credit can help when life changes. Review suspicious activity through official channels and adjust the plan after unexpected but necessary spending.",
+      "takeaway": "Build flexibility for emergencies and fraud risks."
+    },
+    {
+      "heading": "Measure a full-year outcome",
+      "body": "Compare ending assets, debts, savings goals and useful habits rather than only how much cash is left on one day. A positive outcome is a realistic, sustainable plan that respects your needs and values.",
+      "takeaway": "Track net worth and resilience, not only spending."
+    }
+  ],
+  "example": "A fictional young adult begins with $1,200 saved, earns wages, pays rent and handles a surprise $300 expense. They adjust flexible spending and use part of the emergency cushion rather than missing an essential bill.",
+  "practice": "Complete a full 1-year simulation covering a job, taxes, accounts, budgeting, credit, scam defense, and emergencies to earn your course certificate.",
+  "summary": "A full-year budget combines income with changing costs. Track net worth and resilience, not only spending.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "At year-end you have $2,000 in assets and $500 of debt. What is your net worth?",
+      "choices": [
+        "$1,500",
+        "$500",
+        "$2,500",
+        "$2,000"
+      ],
+      "answer": 0,
+      "explanation": "Correct: $1,500"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Map a year of money decisions”?",
+      "choices": [
+        "A full-year budget combines income with changing costs.",
+        "Build flexibility for emergencies and fraud risks.",
+        "Track net worth and resilience, not only spending.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 0,
+      "explanation": "Correct: A full-year budget combines income with changing costs."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Measure a full-year outcome”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "A full-year budget combines income with changing costs.",
+        "Track net worth and resilience, not only spending.",
+        "Build flexibility for emergencies and fraud risks."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Track net worth and resilience, not only spending."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains How money moves, and the differences between cash, cards, and payment apps. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Cash transactions",
+      "body": "Cash is physical money handed to the seller. It helps you see money leaving your pocket, but losing cash may be hard to recover and it is less practical for online purchases.",
+      "takeaway": "Cash is physical; spending it reduces what you carry."
+    },
+    {
+      "heading": "Debit and credit cards",
+      "body": "Debit card purchases generally draw from a bank account, sometimes with pending holds. Credit cards borrow up to a limit and create a bill; carrying a balance may create interest costs. These are different even when the cards look alike.",
+      "takeaway": "Debit uses bank money; credit can create debt."
+    },
+    {
+      "heading": "Payment apps and safety",
+      "body": "Digital wallets and payment apps move money electronically. Confirm the recipient, amount and payment method before sending; some person-to-person payments are difficult to reverse.",
+      "takeaway": "Double-check recipients before sending app payments."
+    }
+  ],
+  "example": "Taylor has $25 in checking and taps a debit card for a $12 lunch. The purchase reduces the amount available from checking even though no bills or coins change hands.",
+  "practice": "Match the best payment method to six situations.",
+  "summary": "Cash is physical; spending it reduces what you carry. Double-check recipients before sending app payments.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Which statement describes a debit-card purchase?",
+      "choices": [
+        "It never appears on a bank statement.",
+        "It creates cash in your account.",
+        "It always gives you a free loan.",
+        "It normally uses money from your checking account."
+      ],
+      "answer": 3,
+      "explanation": "Correct: It normally uses money from your checking account."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Cash transactions”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Cash is physical; spending it reduces what you carry.",
+        "Debit uses bank money; credit can create debt.",
+        "Double-check recipients before sending app payments."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Cash is physical; spending it reduces what you carry."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Payment apps and safety”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Debit uses bank money; credit can create debt.",
+        "Double-check recipients before sending app payments.",
+        "Cash is physical; spending it reduces what you carry."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Double-check recipients before sending app payments."
+    }
+  ]
+}

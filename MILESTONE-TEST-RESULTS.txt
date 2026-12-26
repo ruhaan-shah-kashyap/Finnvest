@@ -1,0 +1,74 @@
+
+=== 3.1.0: Engineering ===
+3.1: validated identity, unique unit/lesson IDs, course state and score contract; malformed responses rejected.
+Startup: optional service isolation, unknown-status rejection, stale account requests, latest-load wins, and expired-session handling passed.
+3.1.0 isolated gate: PASS
+
+=== 3.2.0: Insights and design ===
+3.2: course insight math, missing material disclosure, escaped names, print guard, account-session isolation passed.
+3.2.0 isolated gate: PASS
+
+=== 3.3.0: Finny reference ===
+3.3: 18 curated concept cards; offline/server parity, retrieval, phrase ranking, private text exclusion and assessment-mode checks passed.
+Fusion routing, policy preservation, deadline handling and lock release passed (mock models).
+3.3.0 isolated gate: PASS
+
+=== 3.4.0: Curriculum practice ===
+3.4: 14 exercises / 36 question interactions, duplicate protection, best-attempt retention, review sorting and account isolation passed.
+Learning studio: child/adult dashboard rendering, review ranking, search, access guard, 14 practice cases / 36 questions, offline guide. 125-lesson plan/filter p95 0.43 ms.
+3.4.0 isolated gate: PASS
+
+=== 3.5.0: Classroom toolkit ===
+3.5: 18 configurable worksheet plans, timing totals, unique questions, answer key separation, print guard and account isolation passed.
+3.5.0 isolated gate: PASS
+
+=== 3.6.0: Privacy and safety ===
+3.6: clear-before-persist, persist-before-clear, failed deletion, independent account and registry cleanup passed.
+2048 sequence configurations; strict note revisions; guardian HTML/security HTTP fixture; read-only video discovery passed.
+3.6.0 isolated gate: PASS
+
+=== 3.7.0: Operations ===
+3.7: read-only release readiness, manual gate distinction, liveness/readiness HTTP and private error redaction passed.
+3.7.0 isolated gate: PASS
+
+=== 3.8.0: Public education site ===
+Public routes, metadata, sitemap and robots passed.
+3.8.0 isolated gate: PASS
+
+=== 3.9.0: Cross-surface regression ===
+HTML-order integration (fake DOM/API): both course tracks, practice navigation, offline tutor recovery and lesson opening passed. Base-only scripts not loaded: finny-quests.js, finny-presence.js, finny-guide.js, practice-world.js, rewards.js
+3.9: all 4 public pages: headings, landmarks, local versioned assets, valid internal links, no tracking scripts/forms, strict public CSP.
+3.9.0 isolated gate: PASS
+
+=== 3.9.9: Final cumulative verification ===
+3.2: course insight math, missing material disclosure, escaped names, print guard, account-session isolation passed.
+3.4: 14 exercises / 36 question interactions, duplicate protection, best-attempt retention, review sorting and account isolation passed.
+API route validation, authentication options, empty response handling, status propagation, and timer cleanup passed.
+HTML-order integration (fake DOM/API): both course tracks, practice navigation, offline tutor recovery and lesson opening passed. Base-only scripts not loaded: finny-quests.js, finny-presence.js, finny-guide.js, practice-world.js, rewards.js
+Variable-length quiz completion, explicit note sync, stale-write protection, clear, and preview isolation passed.
+Registration, required screen, adult/child previews passed.
+3.5: 18 configurable worksheet plans, timing totals, unique questions, answer key separation, print guard and account isolation passed.
+3.1: validated identity, unique unit/lesson IDs, course state and score contract; malformed responses rejected.
+Learning studio: child/adult dashboard rendering, review ranking, search, access guard, 14 practice cases / 36 questions, offline guide. 125-lesson plan/filter p95 0.31 ms.
+Lesson navigation: stale requests, duplicate answer checks/submissions, and newer lesson protection passed.
+Open-book panel, notes retention, choice feedback, retry, and reference isolation passed.
+Release reliability: safe event attributes, stale/auth preview isolation, duplicate checks, practice recovery, tracker single-write and account isolation passed.
+Startup: optional service isolation, unknown-status rejection, stale account requests, latest-load wins, and expired-session handling passed.
+75 adult lessons validated; grading and answer redaction passed.
+Fusion routing, policy preservation, deadline handling and lock release passed (mock models).
+SQLite backup, integrity, permissions, and no-overwrite behavior passed.
+Assessment validation: 75 lessons / 750 questions; strict choices, unknown IDs, partial scoring, and answer redaction passed.
+Course sequence, private screen redaction, and response headers/cache policy passed (isolated HTTP fixture).
+2048 sequence configurations; strict note revisions; guardian HTML/security HTTP fixture; read-only video discovery passed.
+3.3: 18 curated concept cards; offline/server parity, retrieval, phrase ranking, private text exclusion and assessment-mode checks passed.
+3.6: clear-before-persist, persist-before-clear, failed deletion, independent account and registry cleanup passed.
+3.7: read-only release readiness, manual gate distinction, liveness/readiness HTTP and private error redaction passed.
+3.9: all 4 public pages: headings, landmarks, local versioned assets, valid internal links, no tracking scripts/forms, strict public CSP.
+Public routes, metadata, sitemap and robots passed.
+48/48 shipped video fingerprints match. Owner-supplied replacements are allowed and untouched.
+57 Python source files parsed.
+16 JavaScript files parsed.
+Isolated checks passed. Full application integration tests are separate.
+3.9.9 isolated gate: PASS
+
+All ten milestone gates passed. A complete installation and actual browser/model tests are still required.

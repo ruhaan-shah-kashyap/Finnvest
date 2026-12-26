@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains The 50/30/20 guideline (needs, wants, savings) and zero-based budgeting (giving every dollar a job). Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Understand 50/30/20",
+      "body": "The 50/30/20 guideline suggests allocating 50% of take-home income to needs, 30% to wants and 20% to savings or debt priorities. It is a flexible starting point, not a legal rule or perfect fit for everyone.",
+      "takeaway": "50/30/20 is a guideline, not a requirement."
+    },
+    {
+      "heading": "Use zero-based budgeting",
+      "body": "A zero-based budget assigns every dollar of planned income to a category, including saving. “Zero” means no dollars are unassigned; it does not mean you spent your entire balance.",
+      "takeaway": "Zero-based budgeting gives every dollar a job."
+    },
+    {
+      "heading": "Adapt to your life",
+      "body": "A teen with few housing costs might save a larger share; someone with necessary commuting costs may need more for essentials. Check your actual needs rather than forcing a percentage that does not fit.",
+      "takeaway": "Adjust frameworks to real priorities and constraints."
+    }
+  ],
+  "example": "For $300 of take-home income, a 50/30/20 starting split is $150 needs, $90 wants and $60 savings. A zero-based plan would assign all $300 to chosen categories.",
+  "practice": "Adapt the 50/30/20 split for a teen budget, then allocate a $300 income down until zero dollars remain unassigned.",
+  "summary": "50/30/20 is a guideline, not a requirement. Adjust frameworks to real priorities and constraints.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Using the 50/30/20 guideline, how much of $200 is assigned to savings/debt priorities?",
+      "choices": [
+        "$40",
+        "$20",
+        "$60",
+        "$100"
+      ],
+      "answer": 0,
+      "explanation": "Correct: $40"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Understand 50/30/20”?",
+      "choices": [
+        "Adjust frameworks to real priorities and constraints.",
+        "50/30/20 is a guideline, not a requirement.",
+        "Skip checking the details, because every option works the same way.",
+        "Zero-based budgeting gives every dollar a job."
+      ],
+      "answer": 1,
+      "explanation": "Correct: 50/30/20 is a guideline, not a requirement."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Adapt to your life”?",
+      "choices": [
+        "Zero-based budgeting gives every dollar a job.",
+        "Adjust frameworks to real priorities and constraints.",
+        "50/30/20 is a guideline, not a requirement.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Adjust frameworks to real priorities and constraints."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains How to sort spending, and why some items (like a phone) fall in a gray area. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Needs keep life going",
+      "body": "Needs are expenses important for health, safety and everyday functioning, such as basic food, safe housing and required transportation. A need is not necessarily the most expensive version of an item.",
+      "takeaway": "A need is essential; the luxury version may still be a want."
+    },
+    {
+      "heading": "Wants improve comfort",
+      "body": "Wants are things you enjoy but could generally delay or skip, such as optional games or upgraded accessories. The same item can cross categories: a phone for essential communication may be a need, but a premium upgrade can be a want.",
+      "takeaway": "Context matters when classifying spending."
+    },
+    {
+      "heading": "Choose by priority",
+      "body": "When money is limited, cover essential costs first, plan for saving goals, then decide how much is available for optional purchases. This reduces the chance that an impulse purchase prevents paying for something important.",
+      "takeaway": "Pay for important needs before optional upgrades."
+    }
+  ],
+  "example": "A student needs a reliable phone to contact family. A basic $120 phone may meet the need; replacing it with a $900 model just for a better camera is mainly a want.",
+  "practice": "Drag 12 purchases into needs and wants, then defend one gray-area choice to the coach.",
+  "summary": "A need is essential; the luxury version may still be a want. Pay for important needs before optional upgrades.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You need bus fare for school and also want a new game. Your money covers only one. What is the stronger first choice?",
+      "choices": [
+        "Buy the game and hope the bus is free.",
+        "Spend half on each even if neither is fully paid.",
+        "Ignore both and borrow automatically.",
+        "Pay the bus fare because it is necessary transportation."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Pay the bus fare because it is necessary transportation."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Needs keep life going”?",
+      "choices": [
+        "Pay for important needs before optional upgrades.",
+        "A need is essential; the luxury version may still be a want.",
+        "Skip checking the details, because every option works the same way.",
+        "Context matters when classifying spending."
+      ],
+      "answer": 1,
+      "explanation": "Correct: A need is essential; the luxury version may still be a want."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Choose by priority”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Context matters when classifying spending.",
+        "Pay for important needs before optional upgrades.",
+        "A need is essential; the luxury version may still be a want."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Pay for important needs before optional upgrades."
+    }
+  ]
+}

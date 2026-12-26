@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains the financial ideas behind this decision. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Build a three-month view",
+      "body": "A multi-month budget considers money arriving at different times, regular bills and a goal that takes longer than one month. Tracking only the current week can hide future shortfalls.",
+      "takeaway": "Connect monthly spending to longer-term goals."
+    },
+    {
+      "heading": "Handle surprise events",
+      "body": "When an unexpected essential cost occurs, review the emergency cushion and flexible categories before sacrificing required payments. Record which goal must be delayed if the budget no longer balances.",
+      "takeaway": "Adapt to shocks without ignoring essential expenses."
+    },
+    {
+      "heading": "Measure progress honestly",
+      "body": "Compare your final cash position, debts and goal savings with the starting plan. A successful plan responds to reality; a perfect-looking spreadsheet that ignores expenses is not a success.",
+      "takeaway": "Review real outcomes across all three months."
+    }
+  ],
+  "example": "You plan to save $30 each month for three months toward a $90 goal. A $20 surprise cost in month two might mean saving $10 that month and adjusting another month.",
+  "practice": "Manage a 3-month teen budget simulation with fluctuating income, surprise events, and a major savings goal.",
+  "summary": "Connect monthly spending to longer-term goals. Review real outcomes across all three months.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Your three-month goal is $120 and you have already saved $45. How much remains?",
+      "choices": [
+        "$45",
+        "$75",
+        "$165",
+        "$120"
+      ],
+      "answer": 1,
+      "explanation": "Correct: $75"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Build a three-month view”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Connect monthly spending to longer-term goals.",
+        "Adapt to shocks without ignoring essential expenses.",
+        "Review real outcomes across all three months."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Connect monthly spending to longer-term goals."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Measure progress honestly”?",
+      "choices": [
+        "Adapt to shocks without ignoring essential expenses.",
+        "Review real outcomes across all three months.",
+        "Connect monthly spending to longer-term goals.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Review real outcomes across all three months."
+    }
+  ]
+}

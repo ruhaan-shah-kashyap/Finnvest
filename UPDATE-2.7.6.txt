@@ -1,0 +1,17 @@
+Finnvest 2.7.6 replaces promotional slogans with direct wording across the public pages, signup, previews and selected app headings. Layout and functionality are unchanged.
+
+Finnvest 2.7.6 — Plain-language copy, public website and SEO
+
+Stop Finnvest (Control+C), extract this update, and run:
+  cd ~/Downloads/Finnvest-2.7.6-Update
+  /bin/bash ./APPLY-UPDATE-MAC.command
+The installer copies your newest existing 2.7.5 / 2.7.4 / 2.7.3 / 2.7.2 / 2.7.1 / 2.7.0 / 2.6.2 project to Finnvest-2.7.6. It leaves the original folder intact. An explicit source folder path is accepted as the first argument.
+  cd ~/Downloads/Finnvest-2.7.6
+  /bin/zsh -f ./RUN-FINNVEST-MAC.command
+Open http://127.0.0.1:8001/ for the new website, or /play for registration.
+
+New public pages: /, /learn/kids, /learn/adults. The old JSON root moves to /api. The app remains at /play. Public pages are static server-delivered HTML with unique titles, descriptions, semantic headings and internal links. Private app/API and duplicate static pages carry noindex headers. SEO does not replace authentication. The public pages do not require an account. No new analytics/tracking or external frontend assets are used.
+
+Publishing: when you have an actual public HTTPS domain, set FINNVEST_PUBLIC_URL in the environment (or finny.local.env) to its origin, without a path. This enables absolute canonical URLs, social image URLs and /sitemap.xml. Until then, the sitemap is intentionally unavailable. /robots.txt only advertises a sitemap once configured. Submit the published sitemap to search engines after deployment. Localhost cannot be indexed publicly. Public deployment requires independent privacy/security review, production configuration and a suitable hosting setup; this update does not deploy the app or guarantee ranking.
+
+Preserved: username/password/confirm password, immediate mandatory Adult/Kid screen, child/adult tracks, open-book assessment references and notes, all available multiple-choice questions, included adult videos, existing local AI and voice. Notes remain session-based; lessons 54–75 are still locked until full curriculum content is supplied.

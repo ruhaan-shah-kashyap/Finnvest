@@ -1,0 +1,9 @@
+Finnvest 4.1.0 standalone packaging
+Required original source: present; child lesson files: 50/50.
+Archived originals matching SHA-256: 48/48.
+Differing installed media retained byte-for-byte: 0.
+Original integration fixture present: yes.
+Source structure, syntax and archive integrity checked; not real application or browser testing.
+Only allowlisted code, curriculum, static assets, numbered lesson media and test source were copied.
+Model weights, databases, environments, private settings and saved reports excluded.
+Review original source and configuration for embedded secrets before distribution.

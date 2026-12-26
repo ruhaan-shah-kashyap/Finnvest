@@ -1,0 +1,24 @@
+FINNVEST 3.0.1 — Reliability and release-quality update
+
+- Prevented late preview and practice responses from reopening a screen after
+  navigation, stale authentication from signing into a switched form, and
+  duplicate answer checks. Added malformed-response and retry handling.
+- Shared sequential progression between UI path and endpoint permissions;
+  missing source slots block new progress, while existing earned material
+  stays reviewable. Repair absent child lesson slots without replacing IDs.
+- Improved guardian confirmation and consent serialization and strict
+  guardian-page CSP. No bypass of approval or age controls.
+- Escaped interpolated inline event arguments for both HTML and JavaScript.
+  Restricted preview video URLs to the expected same-origin route.
+- Protected Tracker loads/writes from stale account views and repeated writes
+  in a single tab. Legacy import does not overwrite populated accounts.
+- Tightened note revision validation and account guards; fixed malformed
+  local-model responses and refund behavior after failures.
+- Unified read-only original video discovery. Original MP4 and map bytes are
+  unchanged; no replacements, generated videos, or source media edits.
+- Added 2,048 progression-state combinations and targeted JavaScript, HTTP,
+  note-schema, installer package and media-discovery tests. Included additional
+  integration tests for the complete base project. Added local verification
+  command and release gate documentation.
+
+See RELEASE-VALIDATION.md for the observed evidence and remaining blockers.

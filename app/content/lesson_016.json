@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Peer-to-peer (P2P) payment apps, splitting costs fairly, and avoiding common P2P scams (\"sent too much\"). Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Split a shared expense fairly",
+      "body": "Start with the complete amount, including applicable taxes and tips. Decide whether equal splitting makes sense or each person should pay for what they ordered; agree before sending payments.",
+      "takeaway": "Agree on the split and include all costs."
+    },
+    {
+      "heading": "P2P payments move real value",
+      "body": "Person-to-person apps are convenient, but a transfer to the wrong person can be difficult to undo. Double-check usernames and only pay people you know and intend to pay.",
+      "takeaway": "Confirm recipients before pressing send."
+    },
+    {
+      "heading": "Watch for overpayment scams",
+      "body": "A stranger may claim they sent you too much and ask for an immediate refund, sometimes using a fake notification. Check the app independently and contact official support rather than sending new money.",
+      "takeaway": "Do not refund an unverified payment claim."
+    }
+  ],
+  "example": "A $48 shared bill is split equally among four friends. Each owes $12 if there are no extra charges.",
+  "practice": "Split a group dinner bill in the sim while identifying and blocking a fake overpayment scam request.",
+  "summary": "Agree on the split and include all costs. Do not refund an unverified payment claim.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A stranger claims to have accidentally sent you $50 and asks for it back immediately. What is safest?",
+      "choices": [
+        "Check the app directly and contact official support before doing anything.",
+        "Assume screenshots always prove payment.",
+        "Send $50 to the stranger without checking.",
+        "Share your password to verify the claim."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Check the app directly and contact official support before doing anything."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Split a shared expense fairly”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Confirm recipients before pressing send.",
+        "Do not refund an unverified payment claim.",
+        "Agree on the split and include all costs."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Agree on the split and include all costs."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Watch for overpayment scams”?",
+      "choices": [
+        "Agree on the split and include all costs.",
+        "Skip checking the details, because every option works the same way.",
+        "Confirm recipients before pressing send.",
+        "Do not refund an unverified payment claim."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Do not refund an unverified payment claim."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Premiums, deductibles, coverage limits, primary insurance types (auto, health, renters), and transferring risk. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Insurance shares certain risks",
+      "body": "Insurance is an agreement to help cover certain losses in return for payments called premiums. What is covered depends on the policy, exclusions, limits and conditions—not just the type of insurance.",
+      "takeaway": "Coverage depends on the specific policy terms."
+    },
+    {
+      "heading": "Premiums, deductibles and limits",
+      "body": "Premiums are payments to keep coverage. A deductible is an amount you may pay on a covered claim before insurance pays, while a coverage limit caps what the insurer may pay.",
+      "takeaway": "Premium, deductible and limit each do a different job."
+    },
+    {
+      "heading": "Choose based on exposure",
+      "body": "Auto, health and renters policies protect against different risks. A lower premium may come with higher out-of-pocket costs or narrower coverage, so compare the trade-offs using realistic scenarios.",
+      "takeaway": "Consider what you could afford after a loss."
+    }
+  ],
+  "example": "A fictional policy has a $200 deductible on a covered $900 repair. If all other conditions are met and no other limits apply, the person may pay $200 and insurance may pay $700.",
+  "practice": "Select deductibles and coverage limits for insurance policies following a simulated mishap.",
+  "summary": "Coverage depends on the specific policy terms. Consider what you could afford after a loss.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A covered claim costs $900 and the deductible is $200, with no other limits or adjustments. What might insurance pay?",
+      "choices": [
+        "$1,100",
+        "$900",
+        "$700",
+        "$200"
+      ],
+      "answer": 2,
+      "explanation": "Correct: $700"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Insurance shares certain risks”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Premium, deductible and limit each do a different job.",
+        "Consider what you could afford after a loss.",
+        "Coverage depends on the specific policy terms."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Coverage depends on the specific policy terms."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Choose based on exposure”?",
+      "choices": [
+        "Premium, deductible and limit each do a different job.",
+        "Skip checking the details, because every option works the same way.",
+        "Consider what you could afford after a loss.",
+        "Coverage depends on the specific policy terms."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Consider what you could afford after a loss."
+    }
+  ]
+}

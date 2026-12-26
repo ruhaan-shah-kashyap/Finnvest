@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Opening/ending balances, transaction logs, common bank fees (monthly maintenance, paper statements), and fee waivers. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Read the statement totals",
+      "body": "A statement records its starting balance, transactions and ending balance for a time period. Compare those figures and remember that pending charges may not yet appear as posted.",
+      "takeaway": "Starting balance plus net transactions gives ending balance."
+    },
+    {
+      "heading": "Identify fees",
+      "body": "Monthly account charges, ATM fees and paper-statement fees can add up. Some providers waive certain fees when requirements are met, but the rules vary by account.",
+      "takeaway": "Look for recurring fees and waiver conditions."
+    },
+    {
+      "heading": "Correct discrepancies",
+      "body": "Match transactions against receipts and your own records. If an unfamiliar charge or mistake appears, contact the institution through its official channels promptly.",
+      "takeaway": "Reconcile the statement and report unexpected items."
+    }
+  ],
+  "example": "A statement begins at $90, shows a $30 deposit, a $15 purchase and a $5 fee. The ending balance should be $100.",
+  "practice": "Audit a monthly bank statement to find three errors and identify how to waive each fee.",
+  "summary": "Starting balance plus net transactions gives ending balance. Reconcile the statement and report unexpected items.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Your starting balance is $75, you deposit $20 and spend $15. Ignoring other charges, the ending balance is:",
+      "choices": [
+        "$80",
+        "$110",
+        "$60",
+        "$95"
+      ],
+      "answer": 0,
+      "explanation": "Correct: $80"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Read the statement totals”?",
+      "choices": [
+        "Starting balance plus net transactions gives ending balance.",
+        "Look for recurring fees and waiver conditions.",
+        "Skip checking the details, because every option works the same way.",
+        "Reconcile the statement and report unexpected items."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Starting balance plus net transactions gives ending balance."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Correct discrepancies”?",
+      "choices": [
+        "Starting balance plus net transactions gives ending balance.",
+        "Skip checking the details, because every option works the same way.",
+        "Reconcile the statement and report unexpected items.",
+        "Look for recurring fees and waiver conditions."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Reconcile the statement and report unexpected items."
+    }
+  ]
+}

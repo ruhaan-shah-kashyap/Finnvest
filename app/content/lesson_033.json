@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Income tax, Social Security, Medicare, tax forms (W-4, W-2), filing returns, refunds vs. owing money, and teen filing rules. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Why taxes appear on paychecks",
+      "body": "Income taxes support public services and payroll taxes can fund programs such as Social Security and Medicare. The amount withheld is an estimate toward certain tax obligations, not necessarily your final bill.",
+      "takeaway": "Withholding is money sent toward tax obligations."
+    },
+    {
+      "heading": "Know common forms",
+      "body": "In the United States, a W-4 generally guides employer federal income-tax withholding; a W-2 reports wages and withholding after the year. Filing a tax return may reconcile estimated payments with the actual amount owed or refundable.",
+      "takeaway": "W-4 helps set withholding; W-2 reports annual wage information."
+    },
+    {
+      "heading": "Check current requirements",
+      "body": "Filing requirements depend on age, income type, earnings and other factors, not simply whether someone is a teen. Tax rules can change, so use current official instructions or qualified help for actual filing.",
+      "takeaway": "Never assume all teens have the same filing rules."
+    }
+  ],
+  "example": "A student fills out a practice W-4 when starting a job. At year-end, the employer provides a W-2 summarizing wages and tax withholding for that year.",
+  "practice": "Fill out a practice W-4, decode a W-2 statement, and walk through a simplified tax return.",
+  "summary": "Withholding is money sent toward tax obligations. Never assume all teens have the same filing rules.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Which form usually summarizes a US employee’s annual wages and withholding?",
+      "choices": [
+        "An ATM receipt",
+        "W-2",
+        "A store receipt",
+        "W-4"
+      ],
+      "answer": 1,
+      "explanation": "Correct: W-2"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Why taxes appear on paychecks”?",
+      "choices": [
+        "Never assume all teens have the same filing rules.",
+        "W-4 helps set withholding; W-2 reports annual wage information.",
+        "Skip checking the details, because every option works the same way.",
+        "Withholding is money sent toward tax obligations."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Withholding is money sent toward tax obligations."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Check current requirements”?",
+      "choices": [
+        "Never assume all teens have the same filing rules.",
+        "Skip checking the details, because every option works the same way.",
+        "W-4 helps set withholding; W-2 reports annual wage information.",
+        "Withholding is money sent toward tax obligations."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Never assume all teens have the same filing rules."
+    }
+  ]
+}

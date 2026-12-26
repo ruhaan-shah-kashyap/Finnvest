@@ -1,0 +1,23 @@
+Finnvest 2.9.0: learning and reliability
+- Variable-length assessment passing threshold; fixed new lesson completion.
+- Expanded lessons 54–75 to ten questions each, adding topic-specific conceptual
+  sections and fictional case analysis. Validated all 75 adult lesson schemas.
+- 27 original, silent, captioned recap videos, 3 slides each, with readable
+  transcript and SHA-256 match. Existing videos preserved by the installer.
+- Explicit authenticated per-lesson notes with bounded text, account isolation,
+  revision checks, clearing and preview isolation. New table created by existing
+  create_all startup; no changes to existing table definitions.
+- JSON transport module with complete response timeout, error handling,
+  credential-route restrictions and non-redirecting fetch; stale video loads cancelled.
+- Sensitive screen snapshots removed from Finny model context; synthesis preserves
+  the original teaching policy and reference; soft 180-second fusion response budget.
+- Public pages CSP, responsive adjustments, DB health endpoint; no public deployment.
+- Staged Mac installer with base preflight and local backup utility.
+- New isolated behavioral, content, video, public API, orchestration and backup checks.
+
+Limits: This remains an overlay requiring the complete installed base. The
+supplied source omits database/config/security and several routers and UI assets.
+Real application integration, child privacy/security review, live AI timing and
+full visual testing are unverified. The 27 recaps are not full narrated lessons.
+The source videos have not undergone editorial review. No age/consent controls
+were removed or relaxed. Production readiness is not established.

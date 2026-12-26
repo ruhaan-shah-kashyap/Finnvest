@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Fixed expenses vs. changing costs, and saving small amounts monthly in sinking funds for upcoming obligations. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Fixed and variable costs",
+      "body": "Fixed expenses tend to stay similar each period, such as a monthly subscription. Variable expenses change, such as snacks or travel. Both should appear in a realistic budget.",
+      "takeaway": "Fixed costs are steadier; variable costs can change."
+    },
+    {
+      "heading": "Predict irregular but expected costs",
+      "body": "A birthday gift or annual replacement may not be due every month but can still be anticipated. A sinking fund sets aside a little regularly so the future bill is easier to afford.",
+      "takeaway": "Sinking funds prepare for predictable future costs."
+    },
+    {
+      "heading": "Calculate periodic saving",
+      "body": "Divide a known upcoming cost by the remaining months. If you need $120 for a trip in six months, reserving $20 per month reaches the target without interest.",
+      "takeaway": "Sinking-fund contribution = target ÷ periods left."
+    }
+  ],
+  "example": "A $60 annual school club fee is due in five months. Saving $12 per month prepares for it without needing to cover the entire fee at once.",
+  "practice": "Sort a list of upcoming bills and set up sinking funds for gifts, a phone replacement, and a trip.",
+  "summary": "Fixed costs are steadier; variable costs can change. Sinking-fund contribution = target ÷ periods left.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A $180 trip is six months away. How much should a sinking fund get monthly?",
+      "choices": [
+        "$180",
+        "$30",
+        "$15",
+        "$60"
+      ],
+      "answer": 1,
+      "explanation": "Correct: $30"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Fixed and variable costs”?",
+      "choices": [
+        "Sinking-fund contribution = target ÷ periods left.",
+        "Skip checking the details, because every option works the same way.",
+        "Fixed costs are steadier; variable costs can change.",
+        "Sinking funds prepare for predictable future costs."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Fixed costs are steadier; variable costs can change."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Calculate periodic saving”?",
+      "choices": [
+        "Sinking-fund contribution = target ÷ periods left.",
+        "Fixed costs are steadier; variable costs can change.",
+        "Skip checking the details, because every option works the same way.",
+        "Sinking funds prepare for predictable future costs."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Sinking-fund contribution = target ÷ periods left."
+    }
+  ]
+}

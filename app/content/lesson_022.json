@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Simple interest vs. APY, compound growth over time, starting early, and estimating doubling time with the Rule of 72. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Simple versus compound growth",
+      "body": "Simple interest is based on an original principal. Compound growth can earn interest on both the starting amount and earlier interest, so growth can accelerate over time. Actual returns and account terms can change.",
+      "takeaway": "Compounding includes growth on earlier interest."
+    },
+    {
+      "heading": "What APY tells you",
+      "body": "Annual percentage yield, or APY, describes an annualized return that reflects compounding under stated conditions. Comparing APYs helps you compare deposit products, but also check fees, minimums and access restrictions.",
+      "takeaway": "APY helps compare annual savings returns."
+    },
+    {
+      "heading": "The Rule of 72",
+      "body": "For a rough estimate, divide 72 by an annual percentage growth rate to estimate years to double. At 6%, 72 ÷ 6 is about 12 years. This is an approximation, not a guaranteed timeline.",
+      "takeaway": "Rule of 72: doubling years ≈ 72 ÷ annual percent rate."
+    }
+  ],
+  "example": "At an illustrative 4% annual return, $500 becomes about $520 after one year with annual compounding; in the following year, interest can also be earned on the extra $20.",
+  "practice": "Use compound sliders to graph $500 growing over 5, 10, and 20 years, and estimate doubling times for 2%, 4%, and 8%.",
+  "summary": "Compounding includes growth on earlier interest. Rule of 72: doubling years ≈ 72 ÷ annual percent rate.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "At an assumed 8% annual growth rate, the Rule of 72 estimates doubling in about how many years?",
+      "choices": [
+        "72 years",
+        "18 years",
+        "9 years",
+        "8 years"
+      ],
+      "answer": 2,
+      "explanation": "Correct: 9 years"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Simple versus compound growth”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Compounding includes growth on earlier interest.",
+        "Rule of 72: doubling years ≈ 72 ÷ annual percent rate.",
+        "APY helps compare annual savings returns."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Compounding includes growth on earlier interest."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “The Rule of 72”?",
+      "choices": [
+        "APY helps compare annual savings returns.",
+        "Compounding includes growth on earlier interest.",
+        "Skip checking the details, because every option works the same way.",
+        "Rule of 72: doubling years ≈ 72 ÷ annual percent rate."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Rule of 72: doubling years ≈ 72 ÷ annual percent rate."
+    }
+  ]
+}

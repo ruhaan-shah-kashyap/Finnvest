@@ -1,0 +1,4 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const file=fs.readFileSync(path.resolve(__dirname,'../../frontend/onboarding.js'),'utf8'),ctx={Date};vm.createContext(ctx);vm.runInContext(file.slice(file.indexOf('function typedBirthday'),file.indexOf('function welcomeAgeChanged')),ctx);
+assert.equal(ctx.typedBirthday('5/21/2010'),'2010-05-21');assert.equal(ctx.birthdayAge('02/29/2012'),ctx.birthdayAge('2012-02-29'));assert.equal(ctx.birthdayAge('02/29/2011'),null);assert.equal(ctx.birthdayAge('13/05/2010'),null);assert.equal(ctx.birthdayAge('11/30/2099'),null);assert.equal(ctx.birthdayAge('2010-05-21'),ctx.birthdayAge('05/21/2010'));assert.equal(ctx.birthdayAge('02/30/2020'),null);
+console.log('Typed birthday checks passed: full year, leap dates, invalid dates and future dates.');

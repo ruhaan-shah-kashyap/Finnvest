@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains the financial ideas behind this decision. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Plan a full month of payments",
+      "body": "Banking choices interact: purchases, pending holds, subscriptions and transfers all affect how much is safe to spend. Build a calendar for planned payments rather than looking at your balance once.",
+      "takeaway": "Account planning includes timing as well as totals."
+    },
+    {
+      "heading": "Protect against avoidable fees",
+      "body": "Check which payments are pending before spending again; watch recurring subscriptions and choose low-fee withdrawal options. Small recurring fees matter over an entire month.",
+      "takeaway": "Monitor holds, renewals and fees together."
+    },
+    {
+      "heading": "Review your outcome",
+      "body": "After a simulated month, reconcile the statement and compare what you expected with what actually happened. Investigate suspicious payments instead of treating them as normal expenses.",
+      "takeaway": "Use the statement to improve next month’s choices."
+    }
+  ],
+  "example": "A $100 checking balance has a $30 pending card hold, a $20 subscription due soon and a $25 bill. Only $25 remains available for other spending if all three amounts must be covered.",
+  "practice": "Handle 15 spending transactions including pending holds, subscription renewals, P2P splits, and zero-fee maintenance over a simulated month.",
+  "summary": "Account planning includes timing as well as totals. Use the statement to improve next month’s choices.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Your checking has $100, a $30 pending purchase and an upcoming $20 subscription. What is the safe amount left before other bills?",
+      "choices": [
+        "$70",
+        "$50",
+        "$120",
+        "$80"
+      ],
+      "answer": 1,
+      "explanation": "Correct: $50"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Plan a full month of payments”?",
+      "choices": [
+        "Monitor holds, renewals and fees together.",
+        "Use the statement to improve next month’s choices.",
+        "Skip checking the details, because every option works the same way.",
+        "Account planning includes timing as well as totals."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Account planning includes timing as well as totals."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Review your outcome”?",
+      "choices": [
+        "Use the statement to improve next month’s choices.",
+        "Account planning includes timing as well as totals.",
+        "Monitor holds, renewals and fees together.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Use the statement to improve next month’s choices."
+    }
+  ]
+}

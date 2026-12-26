@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Charitable giving, ethical consumer spending, aligning money with personal values, and maintaining financial health. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Money choices reflect values",
+      "body": "Financial decisions can reflect what matters to you: family support, learning, community giving, environmental impact or future security. There is no single required order of personal values, but priorities should fit your resources.",
+      "takeaway": "Align spending with personally important priorities."
+    },
+    {
+      "heading": "Give within a workable plan",
+      "body": "Donating money or time can support causes you care about. Plan any giving alongside necessary expenses and savings rather than promising money that is needed for essential bills.",
+      "takeaway": "Generosity works best when the budget remains sustainable."
+    },
+    {
+      "heading": "Balance short and long term",
+      "body": "Financial health includes today’s needs, future goals and flexibility for surprises. Revisit your choices as priorities change and evaluate whether they still fit the life you want to build.",
+      "takeaway": "Keep values, essentials and future goals in balance."
+    }
+  ],
+  "example": "A teen has $40 of discretionary money after essentials and savings. They decide to donate $5 to a local cause and keep $35 for other priorities rather than using money reserved for transport.",
+  "practice": "Set a monthly giving plan in the sim while keeping savings and living expenses fully funded.",
+  "summary": "Align spending with personally important priorities. Keep values, essentials and future goals in balance.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You want to donate but your rent payment is due. What is a sustainable first step?",
+      "choices": [
+        "Give the same amount regardless of your budget.",
+        "Borrow at any interest rate to donate.",
+        "Skip the rent payment automatically.",
+        "Cover essential obligations, then choose an affordable giving amount."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Cover essential obligations, then choose an affordable giving amount."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Money choices reflect values”?",
+      "choices": [
+        "Align spending with personally important priorities.",
+        "Generosity works best when the budget remains sustainable.",
+        "Keep values, essentials and future goals in balance.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Align spending with personally important priorities."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Balance short and long term”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Generosity works best when the budget remains sustainable.",
+        "Align spending with personally important priorities.",
+        "Keep values, essentials and future goals in balance."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Keep values, essentials and future goals in balance."
+    }
+  ]
+}

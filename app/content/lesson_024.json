@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Automatic transfers, friction-free saving habits, and calculating exact weekly savings targets. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Automate to reduce effort",
+      "body": "An automatic transfer moves an amount into savings on a schedule without requiring a new decision each week. It can build consistency, but you must keep enough money available for essential bills.",
+      "takeaway": "Automation makes regular saving easier to repeat."
+    },
+    {
+      "heading": "Set a SMART target",
+      "body": "A useful savings goal states the amount, purpose and deadline. Divide the shortfall by pay periods to pick a transfer that is realistic and measurable.",
+      "takeaway": "Link automatic transfers to a concrete target."
+    },
+    {
+      "heading": "Check and adjust",
+      "body": "Review whether transfers actually happened and whether your balance covers upcoming payments. When income changes, update the transfer instead of allowing preventable declines or shortages.",
+      "takeaway": "Monitor automatic transfers rather than forgetting them."
+    }
+  ],
+  "example": "To save $120 in 12 weeks, setting up a $10 weekly automatic transfer reaches the goal before interest if every transfer completes.",
+  "practice": "Set up an automated weekly transfer and compare manual vs. automatic savings growth over 6 months.",
+  "summary": "Automation makes regular saving easier to repeat. Monitor automatic transfers rather than forgetting them.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You need $90 in 9 weeks and have saved nothing. What weekly automatic transfer would hit the target?",
+      "choices": [
+        "$9",
+        "$10",
+        "$5",
+        "$90"
+      ],
+      "answer": 1,
+      "explanation": "Correct: $10"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Automate to reduce effort”?",
+      "choices": [
+        "Monitor automatic transfers rather than forgetting them.",
+        "Link automatic transfers to a concrete target.",
+        "Skip checking the details, because every option works the same way.",
+        "Automation makes regular saving easier to repeat."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Automation makes regular saving easier to repeat."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Check and adjust”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Automation makes regular saving easier to repeat.",
+        "Monitor automatic transfers rather than forgetting them.",
+        "Link automatic transfers to a concrete target."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Monitor automatic transfers rather than forgetting them."
+    }
+  ]
+}

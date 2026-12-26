@@ -1,0 +1,6 @@
+FINNVEST 4.0.0
+Cumulative 3.1.0 through 3.9.9 milestone implementation.
+See ROADMAP-4.0.md for implementation and gate results.
+See RELEASE-VALIDATION.md for evidence, actual testing limitations and
+the remaining acceptance checklist.
+The original media files and mapping are unchanged.

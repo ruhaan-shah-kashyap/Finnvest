@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Comparison shopping and unit prices. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Price is the amount paid",
+      "body": "Price is what a seller charges; value is how useful or worthwhile an item is to you. A higher price does not automatically mean better value, and the cheapest item is not always the most durable.",
+      "takeaway": "Price and personal value are different."
+    },
+    {
+      "heading": "Compare unit prices",
+      "body": "When packages have different sizes, divide total price by quantity to compare them fairly. A $6 box with 12 servings costs $0.50 per serving; a $4 box with 6 servings costs about $0.67 each.",
+      "takeaway": "Unit price is price divided by quantity."
+    },
+    {
+      "heading": "Check total cost",
+      "body": "Consider shipping, fees, reliability, warranty and expected use. A low sticker price plus costly extras may be a worse deal than a slightly higher all-in price.",
+      "takeaway": "Compare total cost and usefulness, not sticker price alone."
+    }
+  ],
+  "example": "A 10-pack of pens costs $5 ($0.50 per pen), while a 4-pack costs $3 ($0.75 per pen). The 10-pack has a lower unit price if you will use them all.",
+  "practice": "Compare three versions of a product to find the best value.",
+  "summary": "Price and personal value are different. Compare total cost and usefulness, not sticker price alone.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Two cereal boxes cost $4 for 8 servings and $6 for 15 servings. Which has the lower price per serving?",
+      "choices": [
+        "The $6 box at $0.40 per serving.",
+        "The $4 box at $0.50 per serving.",
+        "You cannot compare without knowing the brand name.",
+        "They cost exactly the same per serving."
+      ],
+      "answer": 0,
+      "explanation": "Correct: The $6 box at $0.40 per serving."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Price is the amount paid”?",
+      "choices": [
+        "Price and personal value are different.",
+        "Compare total cost and usefulness, not sticker price alone.",
+        "Unit price is price divided by quantity.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Price and personal value are different."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Check total cost”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Price and personal value are different.",
+        "Compare total cost and usefulness, not sticker price alone.",
+        "Unit price is price divided by quantity."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Compare total cost and usefulness, not sticker price alone."
+    }
+  ]
+}
