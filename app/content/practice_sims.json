@@ -1,0 +1,3792 @@
+{
+  "1": {
+    "tasks": [
+      {
+        "type": "scenario",
+        "title": "Barter hits a dead end",
+        "prompt": "You have apples. A bike mechanic needs money, not apples. What happens first?",
+        "choices": [
+          {
+            "label": "Offer apples directly",
+            "outcome": "The mechanic does not want apples. Your trade is blocked.",
+            "good": false
+          },
+          {
+            "label": "Find someone who wants apples",
+            "outcome": "You can sell apples for money, then pay the mechanic.",
+            "good": true
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "scenario",
+        "title": "Solve the trade",
+        "prompt": "You sell your apples for $15. The repair costs $12. What should you do?",
+        "choices": [
+          {
+            "label": "Pay the mechanic $12 and keep $3",
+            "outcome": "You exchanged your apples for widely accepted money and completed the repair.",
+            "good": true
+          },
+          {
+            "label": "Claim the repair is free",
+            "outcome": "A trade still requires payment; money is a tool, not free value.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Try to trade items in a barter scenario that fails, then solve it with money.",
+    "unit": 1,
+    "title": "Lesson 1"
+  },
+  "2": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Drag 12 purchases into the right bucket",
+        "groups": [
+          "Need",
+          "Want",
+          "Depends"
+        ],
+        "items": [
+          {
+            "label": "Clean drinking water",
+            "answer": "Need",
+            "reason": "Essential for health"
+          },
+          {
+            "label": "A limited-edition game skin",
+            "answer": "Want",
+            "reason": "Entertainment, not essential"
+          },
+          {
+            "label": "Basic school supplies",
+            "answer": "Need",
+            "reason": "Needed for classwork"
+          },
+          {
+            "label": "Newest phone upgrade",
+            "answer": "Want",
+            "reason": "If your current phone works, an upgrade is optional"
+          },
+          {
+            "label": "A phone for emergency contact",
+            "answer": "Depends",
+            "reason": "Needs depend on safety and access"
+          },
+          {
+            "label": "Groceries for dinner",
+            "answer": "Need",
+            "reason": "Food is essential"
+          },
+          {
+            "label": "Concert ticket",
+            "answer": "Want",
+            "reason": "Recreation is optional"
+          },
+          {
+            "label": "Prescription medication",
+            "answer": "Need",
+            "reason": "Necessary care"
+          },
+          {
+            "label": "Brand-name sneakers",
+            "answer": "Want",
+            "reason": "A costly brand upgrade may be optional"
+          },
+          {
+            "label": "Bus pass to school",
+            "answer": "Need",
+            "reason": "Transportation may be needed"
+          },
+          {
+            "label": "Internet for online school",
+            "answer": "Depends",
+            "reason": "Required for some students but not all"
+          },
+          {
+            "label": "Lunch delivery",
+            "answer": "Depends",
+            "reason": "Lunch is needed, delivery fees are optional"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "form",
+        "title": "Explain one gray area",
+        "fields": [
+          {
+            "label": "Which item might be a need for one person but a want for another?",
+            "name": "item",
+            "kind": "select",
+            "options": [
+              "A phone for emergency contact",
+              "Internet for online school",
+              "Lunch delivery"
+            ]
+          },
+          {
+            "label": "Why does the situation matter?",
+            "name": "reason",
+            "kind": "text",
+            "placeholder": "Explain what changes the decision"
+          }
+        ],
+        "hint": "Your explanation is saved only in this practice session; Finny AI is not activated."
+      }
+    ],
+    "original_practice": "Drag 12 purchases into needs and wants, then defend one gray-area choice to the coach.",
+    "unit": 1,
+    "title": "Lesson 2"
+  },
+  "3": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Choose possible income streams",
+        "groups": [
+          "Earned",
+          "Other"
+        ],
+        "items": [
+          {
+            "label": "Weekend dog walking",
+            "answer": "Earned",
+            "reason": "Providing a service"
+          },
+          {
+            "label": "Birthday gift",
+            "answer": "Other",
+            "reason": "Gift rather than payment for work"
+          },
+          {
+            "label": "Allowance",
+            "answer": "Other",
+            "reason": "Depends on family arrangement"
+          },
+          {
+            "label": "Part-time store job",
+            "answer": "Earned",
+            "reason": "Wages for work"
+          },
+          {
+            "label": "Selling handmade bookmarks",
+            "answer": "Earned",
+            "reason": "Small-business revenue"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "calculator",
+        "title": "See what a teen could earn in a month",
+        "model": "income",
+        "controls": [
+          {
+            "key": "hourly",
+            "label": "Hourly pay ($)",
+            "min": 5,
+            "max": 25,
+            "value": 12,
+            "step": 1
+          },
+          {
+            "key": "hours",
+            "label": "Hours each week",
+            "min": 0,
+            "max": 20,
+            "value": 6,
+            "step": 1
+          }
+        ],
+        "hint": "Move the sliders to estimate gross pay across four weeks; this is not take-home pay."
+      }
+    ],
+    "original_practice": "Choose income sources for a fictional teen and compare monthly totals.",
+    "unit": 1,
+    "title": "Lesson 3"
+  },
+  "4": {
+    "tasks": [
+      {
+        "type": "allocate",
+        "title": "Spend or save your $40",
+        "total": 40,
+        "fields": [
+          {
+            "name": "Games",
+            "value": 10
+          },
+          {
+            "name": "Shoes",
+            "value": 15
+          },
+          {
+            "name": "Savings",
+            "value": 15
+          }
+        ],
+        "minimum": {},
+        "hint": "Every $1 spent on games or shoes is $1 not available for savings. Move the amounts and keep the total at $40."
+      },
+      {
+        "type": "scenario",
+        "title": "Opportunity cost",
+        "prompt": "If you increase games by $10 without changing your $40 total, what must happen?",
+        "choices": [
+          {
+            "label": "Some other category goes down",
+            "outcome": "That is the trade-off. You cannot use the same money twice.",
+            "good": true
+          },
+          {
+            "label": "You automatically gain $10",
+            "outcome": "Spending more does not create income.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Split $40 between games, shoes, and savings, and see what each choice costs you.",
+    "unit": 1,
+    "title": "Lesson 4"
+  },
+  "5": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Unit-price challenge",
+        "model": "unit_price",
+        "controls": [
+          {
+            "key": "price1",
+            "label": "Small pack price ($)",
+            "min": 2,
+            "max": 12,
+            "value": 4,
+            "step": 0.5
+          },
+          {
+            "key": "size1",
+            "label": "Small pack quantity",
+            "min": 1,
+            "max": 12,
+            "value": 4,
+            "step": 1
+          },
+          {
+            "key": "price2",
+            "label": "Large pack price ($)",
+            "min": 3,
+            "max": 20,
+            "value": 9,
+            "step": 0.5
+          },
+          {
+            "key": "size2",
+            "label": "Large pack quantity",
+            "min": 2,
+            "max": 24,
+            "value": 12,
+            "step": 1
+          }
+        ],
+        "hint": "Compute the cost per item and compare it with a third pack: $6 for 6 items."
+      },
+      {
+        "type": "scenario",
+        "title": "Price versus value",
+        "prompt": "Two products last different lengths of time. Which is the more useful comparison?",
+        "choices": [
+          {
+            "label": "Cost per use and quality",
+            "outcome": "The cheapest sticker price is not always the best value.",
+            "good": true
+          },
+          {
+            "label": "Only the upfront price",
+            "outcome": "Quality and durability can change the true cost.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Compare three versions of a product to find the best value.",
+    "unit": 1,
+    "title": "Lesson 5"
+  },
+  "6": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Choose a payment tool for six situations",
+        "groups": [
+          "Cash",
+          "Debit",
+          "Credit",
+          "App"
+        ],
+        "items": [
+          {
+            "label": "Buy a $2 snack at a cash-only booth",
+            "answer": "Cash",
+            "reason": "Works without digital payment"
+          },
+          {
+            "label": "Spend only the $18 in your checking",
+            "answer": "Debit",
+            "reason": "Debit uses available checking funds"
+          },
+          {
+            "label": "Pay a bill you can afford while building credit",
+            "answer": "Credit",
+            "reason": "Only if you can pay the statement in full"
+          },
+          {
+            "label": "Reimburse a trusted friend",
+            "answer": "App",
+            "reason": "Verify the recipient before sending"
+          },
+          {
+            "label": "Pay at a shop without sharing an account number",
+            "answer": "Debit",
+            "reason": "Card network transfers a payment"
+          },
+          {
+            "label": "Buy from a local artist accepting only bills",
+            "answer": "Cash",
+            "reason": "The merchant chooses accepted methods"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "scenario",
+        "title": "Avoid accidental borrowing",
+        "prompt": "You want to spend money already in checking. Which card is most direct?",
+        "choices": [
+          {
+            "label": "Debit",
+            "outcome": "Debit draws from checking.",
+            "good": true
+          },
+          {
+            "label": "Credit",
+            "outcome": "Credit creates a bill to repay later.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Match the best payment method to six situations.",
+    "unit": 1,
+    "title": "Lesson 6"
+  },
+  "7": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Match financial vocabulary",
+        "groups": [
+          "Balance",
+          "Deposit",
+          "Withdrawal",
+          "Transaction",
+          "Interest",
+          "Fee",
+          "Statement"
+        ],
+        "items": [
+          {
+            "label": "Amount currently in an account",
+            "answer": "Balance",
+            "reason": "Balance is what remains"
+          },
+          {
+            "label": "Money added to an account",
+            "answer": "Deposit",
+            "reason": "A deposit increases funds"
+          },
+          {
+            "label": "Money taken out",
+            "answer": "Withdrawal",
+            "reason": "A withdrawal decreases available funds"
+          },
+          {
+            "label": "Recorded account activity",
+            "answer": "Transaction",
+            "reason": "Each payment or deposit is a transaction"
+          },
+          {
+            "label": "Payment for borrowing or return on saving",
+            "answer": "Interest",
+            "reason": "Interest can be earned or owed"
+          },
+          {
+            "label": "Charge for a service",
+            "answer": "Fee",
+            "reason": "Watch account charges"
+          },
+          {
+            "label": "Monthly account summary",
+            "answer": "Statement",
+            "reason": "Lists transactions and balances"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "calculator",
+        "title": "Read a mini bank statement",
+        "model": "balance",
+        "controls": [
+          {
+            "key": "opening",
+            "label": "Opening balance ($)",
+            "min": 0,
+            "max": 250,
+            "value": 100,
+            "step": 5
+          },
+          {
+            "key": "deposit",
+            "label": "Deposit ($)",
+            "min": 0,
+            "max": 150,
+            "value": 40,
+            "step": 5
+          },
+          {
+            "key": "spent",
+            "label": "Spending ($)",
+            "min": 0,
+            "max": 150,
+            "value": 25,
+            "step": 5
+          }
+        ],
+        "hint": "Find the ending balance: opening + deposits − spending."
+      }
+    ],
+    "original_practice": "Match terms to definitions, then read a mini bank statement.",
+    "unit": 1,
+    "title": "Lesson 7"
+  },
+  "8": {
+    "tasks": [
+      {
+        "type": "form",
+        "title": "Make “I want a bike” a SMART goal",
+        "fields": [
+          {
+            "label": "Goal name",
+            "name": "goal",
+            "kind": "text",
+            "placeholder": "Bike"
+          },
+          {
+            "label": "Target price ($)",
+            "name": "target",
+            "kind": "number",
+            "min": 1,
+            "max": 5000,
+            "value": 180
+          },
+          {
+            "label": "Amount already saved ($)",
+            "name": "saved",
+            "kind": "number",
+            "min": 0,
+            "max": 5000,
+            "value": 30
+          },
+          {
+            "label": "Weeks until deadline",
+            "name": "weeks",
+            "kind": "number",
+            "min": 1,
+            "max": 260,
+            "value": 10
+          }
+        ],
+        "hint": "The practice calculator will show the weekly savings needed to reach your deadline."
+      }
+    ],
+    "original_practice": "Turn \"I want a bike\" into a goal with an amount, a date, and a weekly target.",
+    "unit": 1,
+    "title": "Lesson 8"
+  },
+  "9": {
+    "tasks": [
+      {
+        "type": "scenario",
+        "title": "A friend pressures you",
+        "prompt": "A friend says “Everyone is buying this game skin. Buy it now!” Your savings goal is close.",
+        "choices": [
+          {
+            "label": "Wait 24 hours and compare to your goal",
+            "outcome": "You avoided impulse spending and kept the choice yours.",
+            "good": true
+          },
+          {
+            "label": "Buy it because everyone else did",
+            "outcome": "Pressure is not a spending plan.",
+            "good": false
+          },
+          {
+            "label": "Borrow money just for the skin",
+            "outcome": "Borrowing for an optional cosmetic adds risk.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "scenario",
+        "title": "Spot advertising tricks",
+        "prompt": "A website says “Only 2 left!” with an endless countdown. What is a safe move?",
+        "choices": [
+          {
+            "label": "Check reviews and whether the sale is genuine",
+            "outcome": "Urgency can be an advertising technique.",
+            "good": true
+          },
+          {
+            "label": "Buy immediately before thinking",
+            "outcome": "Pressure is not evidence of a good deal.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Respond to a friend pressuring you to spend, and get coach feedback on your choice.",
+    "unit": 1,
+    "title": "Lesson 9"
+  },
+  "10": {
+    "tasks": [
+      {
+        "type": "journey",
+        "title": "Your first $100 — seven-day challenge",
+        "starting": {
+          "cash": 100,
+          "savings": 0,
+          "debt": 0
+        },
+        "events": [
+          {
+            "title": "Monday",
+            "description": "You need lunch supplies for the week.",
+            "choices": [
+              {
+                "label": "Buy basic groceries",
+                "cash": -22,
+                "savings": 0,
+                "debt": 0,
+                "note": "Needs first."
+              },
+              {
+                "label": "Skip food and buy game credits",
+                "cash": -20,
+                "savings": 0,
+                "debt": 0,
+                "note": "Needs are not covered."
+              }
+            ]
+          },
+          {
+            "title": "Tuesday",
+            "description": "A sale advertises $35 sneakers.",
+            "choices": [
+              {
+                "label": "Save for the larger goal",
+                "cash": 0,
+                "savings": 25,
+                "debt": 0,
+                "note": "Savings moved forward."
+              },
+              {
+                "label": "Buy the sneakers",
+                "cash": -35,
+                "savings": 0,
+                "debt": 0,
+                "note": "Less money remains for later."
+              }
+            ]
+          },
+          {
+            "title": "Thursday",
+            "description": "Your bus pass needs $12.",
+            "choices": [
+              {
+                "label": "Pay transit",
+                "cash": -12,
+                "savings": 0,
+                "debt": 0,
+                "note": "Necessary transport paid."
+              },
+              {
+                "label": "Use ride-share instead",
+                "cash": -28,
+                "savings": 0,
+                "debt": 0,
+                "note": "Convenience used more cash."
+              }
+            ]
+          },
+          {
+            "title": "Saturday",
+            "description": "Someone suggests an expensive outing.",
+            "choices": [
+              {
+                "label": "Choose a free activity",
+                "cash": 0,
+                "savings": 0,
+                "debt": 0,
+                "note": "Kept your goal on track."
+              },
+              {
+                "label": "Spend $25",
+                "cash": -25,
+                "savings": 0,
+                "debt": 0,
+                "note": "Entertainment can reduce savings."
+              }
+            ]
+          }
+        ],
+        "hint": "Every choice updates simulated cash, savings, and debt. Try again for a different outcome."
+      }
+    ],
+    "original_practice": "Manage $100 across a week of events, scored on needs, wants, and progress toward your goal.",
+    "unit": 1,
+    "title": "Lesson 10"
+  },
+  "11": {
+    "tasks": [
+      {
+        "type": "scenario",
+        "title": "Bank or credit union?",
+        "prompt": "A local credit union has no teen account fee; an online bank offers broader ATMs. You mainly spend locally.",
+        "choices": [
+          {
+            "label": "Compare total fees and accessible branches or ATMs",
+            "outcome": "Match the institution to your real needs; confirm coverage and eligibility.",
+            "good": true
+          },
+          {
+            "label": "Pick the biggest advertised APY without reading conditions",
+            "outcome": "Rates alone do not cover fees or accessibility.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "form",
+        "title": "Open a pretend account",
+        "fields": [
+          {
+            "label": "Account type",
+            "name": "kind",
+            "kind": "select",
+            "options": [
+              "Checking",
+              "Savings"
+            ]
+          },
+          {
+            "label": "Nickname",
+            "name": "nickname",
+            "kind": "text",
+            "placeholder": "My daily expenses"
+          },
+          {
+            "label": "Direct deposit amount ($)",
+            "name": "deposit",
+            "kind": "number",
+            "min": 0,
+            "max": 2000,
+            "value": 40
+          }
+        ],
+        "hint": "This makes a mock account on this lesson page. No real bank is contacted and no personal identifiers are required."
+      }
+    ],
+    "original_practice": "Compare two financial institutions, pick an account type, and set up a simulated account with direct deposit.",
+    "unit": 2,
+    "title": "Lesson 11"
+  },
+  "12": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "What information belongs in a practice account setup?",
+        "groups": [
+          "Needed",
+          "Private / avoid"
+        ],
+        "items": [
+          {
+            "label": "Fictional account nickname",
+            "answer": "Needed",
+            "reason": "Safe in a demo"
+          },
+          {
+            "label": "Real SSN pasted into a practice website",
+            "answer": "Private / avoid",
+            "reason": "Do not enter real personal identifiers into practice activities"
+          },
+          {
+            "label": "Adult involvement for a teen account",
+            "answer": "Needed",
+            "reason": "Many teen accounts involve a parent/guardian"
+          },
+          {
+            "label": "Password shared over a message",
+            "answer": "Private / avoid",
+            "reason": "Never share account passwords"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "form",
+        "title": "Enable safe practice account controls",
+        "fields": [
+          {
+            "label": "Practice account label",
+            "name": "name",
+            "kind": "text",
+            "placeholder": "Teen checking"
+          },
+          {
+            "label": "Security alerts",
+            "name": "alerts",
+            "kind": "select",
+            "options": [
+              "On",
+              "Off"
+            ]
+          },
+          {
+            "label": "Two-factor authentication",
+            "name": "twofactor",
+            "kind": "select",
+            "options": [
+              "Enabled",
+              "Disabled"
+            ]
+          }
+        ],
+        "hint": "Use only fictional information. This simulation does not open an account."
+      }
+    ],
+    "original_practice": "Gather required ID documents, fill out a practice application, and enable security alerts in the sim.",
+    "unit": 2,
+    "title": "Lesson 12"
+  },
+  "13": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Debit hold and available balance",
+        "model": "pending",
+        "controls": [
+          {
+            "key": "opening",
+            "label": "Posted balance ($)",
+            "min": 40,
+            "max": 250,
+            "value": 100,
+            "step": 5
+          },
+          {
+            "key": "hold",
+            "label": "Pending card purchase ($)",
+            "min": 0,
+            "max": 100,
+            "value": 35,
+            "step": 5
+          },
+          {
+            "key": "atm",
+            "label": "ATM withdrawal ($)",
+            "min": 0,
+            "max": 40,
+            "value": 40,
+            "step": 5
+          }
+        ],
+        "hint": "Available balance equals posted balance minus holds and withdrawals. Reducing an available balance below $0 can trigger a declined transaction or fee."
+      },
+      {
+        "type": "scenario",
+        "title": "Withdraw $40 with fewer fees",
+        "prompt": "In-network ATM = $0 extra; out-of-network ATM = $3 extra. Which should you use?",
+        "choices": [
+          {
+            "label": "In-network ATM",
+            "outcome": "Same cash, lower fee.",
+            "good": true
+          },
+          {
+            "label": "Out-of-network ATM",
+            "outcome": "Convenience can have a cost.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Make a simulated card purchase, predict balance changes with pending holds, and find the cheapest way to withdraw $40 cash.",
+    "unit": 2,
+    "title": "Lesson 13"
+  },
+  "14": {
+    "tasks": [
+      {
+        "type": "scenario",
+        "title": "Lost phone or lost card?",
+        "prompt": "Your phone with a digital wallet is lost. What do you do?",
+        "choices": [
+          {
+            "label": "Lock the phone and wallet remotely; contact issuers",
+            "outcome": "A prompt response lowers risk.",
+            "good": true
+          },
+          {
+            "label": "Leave everything active for a month",
+            "outcome": "Risk continues while unprotected.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "sort",
+        "title": "Cancel three unused subscriptions",
+        "groups": [
+          "Cancel",
+          "Keep"
+        ],
+        "items": [
+          {
+            "label": "Streaming trial $9.99 you never watch",
+            "answer": "Cancel",
+            "reason": "Recurring trial converted to a charge"
+          },
+          {
+            "label": "Mobile game pass $5.99 unused",
+            "answer": "Cancel",
+            "reason": "Easy to overlook"
+          },
+          {
+            "label": "Editing app $7.99 unused",
+            "answer": "Cancel",
+            "reason": "Cancel through the billing platform"
+          },
+          {
+            "label": "Required school software $3.99",
+            "answer": "Keep",
+            "reason": "Review necessity before removing"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "calculator",
+        "title": "Monthly subscription leak",
+        "model": "subscriptions",
+        "controls": [
+          {
+            "key": "month",
+            "label": "Unused subscriptions ($/mo)",
+            "min": 0,
+            "max": 50,
+            "value": 24,
+            "step": 1
+          },
+          {
+            "key": "months",
+            "label": "Months",
+            "min": 1,
+            "max": 12,
+            "value": 12,
+            "step": 1
+          }
+        ],
+        "hint": "Estimate annual savings by canceling unused subscriptions."
+      }
+    ],
+    "original_practice": "Compare a lost phone vs. a lost card, then find and cancel three forgotten subscriptions on a monthly statement.",
+    "unit": 2,
+    "title": "Lesson 14"
+  },
+  "15": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Spot fake-store warning signs",
+        "groups": [
+          "Red flag",
+          "Safer sign"
+        ],
+        "items": [
+          {
+            "label": "Pay only by gift card",
+            "answer": "Red flag",
+            "reason": "Gift card payment may be irreversible"
+          },
+          {
+            "label": "No contact or returns details",
+            "answer": "Red flag",
+            "reason": "Little accountability"
+          },
+          {
+            "label": "Unrealistic 95% discount",
+            "answer": "Red flag",
+            "reason": "Too-good-to-be-true offer"
+          },
+          {
+            "label": "Recognizable, verified return policy",
+            "answer": "Safer sign",
+            "reason": "Review policy"
+          },
+          {
+            "label": "Independent seller reviews",
+            "answer": "Safer sign",
+            "reason": "Look beyond a seller website"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "calculator",
+        "title": "Microtransaction spending adds up",
+        "model": "microtransactions",
+        "controls": [
+          {
+            "key": "price",
+            "label": "Each game purchase ($)",
+            "min": 0.5,
+            "max": 10,
+            "value": 2,
+            "step": 0.5
+          },
+          {
+            "key": "frequency",
+            "label": "Purchases this month",
+            "min": 1,
+            "max": 40,
+            "value": 12,
+            "step": 1
+          }
+        ],
+        "hint": "Small repeated purchases can become a larger monthly expense."
+      },
+      {
+        "type": "scenario",
+        "title": "Return a damaged item",
+        "prompt": "The policy allows returns and you kept the receipt.",
+        "choices": [
+          {
+            "label": "Use the official merchant return process",
+            "outcome": "Document the transaction and retain confirmation.",
+            "good": true
+          },
+          {
+            "label": "Send the seller your banking password",
+            "outcome": "Real merchants do not need passwords for returns.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Identify scam warnings on a fake website, track micro-transactions adding up over a month,and process a simulated item return.",
+    "unit": 2,
+    "title": "Lesson 15"
+  },
+  "16": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Split dinner fairly",
+        "model": "bill_split",
+        "controls": [
+          {
+            "key": "bill",
+            "label": "Group bill ($)",
+            "min": 15,
+            "max": 200,
+            "value": 90,
+            "step": 5
+          },
+          {
+            "key": "people",
+            "label": "People paying",
+            "min": 2,
+            "max": 10,
+            "value": 5,
+            "step": 1
+          },
+          {
+            "key": "tip",
+            "label": "Tip (%)",
+            "min": 0,
+            "max": 25,
+            "value": 15,
+            "step": 1
+          }
+        ],
+        "hint": "Calculate a fair share, including an optional tip."
+      },
+      {
+        "type": "scenario",
+        "title": "Overpayment trick",
+        "prompt": "A stranger sends a screenshot claiming to have overpaid and asks you to refund immediately.",
+        "choices": [
+          {
+            "label": "Verify in your actual app and contact platform support",
+            "outcome": "Screenshots can be fake and transfers may be reversed.",
+            "good": true
+          },
+          {
+            "label": "Send funds based on the screenshot",
+            "outcome": "Do not trust payment claims that cannot be verified.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Split a group dinner bill in the sim while identifying and blocking a fake overpayment scam request.",
+    "unit": 2,
+    "title": "Lesson 16"
+  },
+  "17": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Audit a bank statement",
+        "groups": [
+          "Correct",
+          "Error / fee"
+        ],
+        "items": [
+          {
+            "label": "Opening $100, +$30 deposit, −$10 purchase = $120",
+            "answer": "Correct",
+            "reason": "Arithmetic matches"
+          },
+          {
+            "label": "Two identical $18 charges for one purchase",
+            "answer": "Error / fee",
+            "reason": "Possible duplicate charge"
+          },
+          {
+            "label": "Monthly maintenance fee $8 despite qualifying waiver",
+            "answer": "Error / fee",
+            "reason": "Request review"
+          },
+          {
+            "label": "ATM fee $3 from an out-of-network machine",
+            "answer": "Error / fee",
+            "reason": "Real fee but avoidable"
+          },
+          {
+            "label": "Your receipt and statement both show $12",
+            "answer": "Correct",
+            "reason": "Consistent record"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "scenario",
+        "title": "Resolve a wrong charge",
+        "prompt": "You spot a transaction you did not make. What next?",
+        "choices": [
+          {
+            "label": "Contact the issuer promptly using official channels",
+            "outcome": "Review the error and dispute process.",
+            "good": true
+          },
+          {
+            "label": "Post your full card number online",
+            "outcome": "That exposes private information.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Audit a monthly bank statement to find three errors and identify how to waive each fee.",
+    "unit": 2,
+    "title": "Lesson 17"
+  },
+  "18": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Overdraft versus protection",
+        "model": "overdraft",
+        "controls": [
+          {
+            "key": "balance",
+            "label": "Available checking ($)",
+            "min": 0,
+            "max": 100,
+            "value": 20,
+            "step": 5
+          },
+          {
+            "key": "purchase",
+            "label": "Purchase amount ($)",
+            "min": 5,
+            "max": 100,
+            "value": 40,
+            "step": 5
+          },
+          {
+            "key": "fee",
+            "label": "Illustrative overdraft fee ($)",
+            "min": 0,
+            "max": 35,
+            "value": 25,
+            "step": 5
+          },
+          {
+            "key": "protected",
+            "label": "Use linked savings? 0=no, 1=yes",
+            "min": 0,
+            "max": 1,
+            "value": 0,
+            "step": 1
+          }
+        ],
+        "hint": "Compare illustrative outcomes. Many institutions handle overdrafts differently; check an actual account policy."
+      },
+      {
+        "type": "scenario",
+        "title": "Avoid a fee chain",
+        "prompt": "Your available balance is $8 and a $20 purchase is pending.",
+        "choices": [
+          {
+            "label": "Pause or transfer enough before spending",
+            "outcome": "Checking available balance can prevent unexpected charges.",
+            "good": true
+          },
+          {
+            "label": "Ignore pending holds",
+            "outcome": "Pending transactions change how much can be spent.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Trigger an overdraft in the sim to see the fee impact, then enable protection and replay the scenario.",
+    "unit": 2,
+    "title": "Lesson 18"
+  },
+  "19": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Fee hunter",
+        "model": "fees",
+        "controls": [
+          {
+            "key": "maintenance",
+            "label": "Monthly maintenance fee ($)",
+            "min": 0,
+            "max": 15,
+            "value": 8,
+            "step": 1
+          },
+          {
+            "key": "atm",
+            "label": "Out-of-network ATM fees ($/mo)",
+            "min": 0,
+            "max": 20,
+            "value": 6,
+            "step": 1
+          },
+          {
+            "key": "paper",
+            "label": "Paper statement fee ($/mo)",
+            "min": 0,
+            "max": 8,
+            "value": 3,
+            "step": 1
+          }
+        ],
+        "hint": "Try reducing each cost by switching fee-eligible settings. See yearly savings."
+      },
+      {
+        "type": "scenario",
+        "title": "Find the right account",
+        "prompt": "One account offers $0 fees and fewer ATMs. Another charges $12/month.",
+        "choices": [
+          {
+            "label": "Estimate your actual ATM access and monthly total fees",
+            "outcome": "Account fit depends on your usage.",
+            "good": true
+          },
+          {
+            "label": "Choose the expensive account only because of the logo",
+            "outcome": "Brand alone does not determine value.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Review a messy account, switch settings to eliminate fees, and compare the total monthly savings.",
+    "unit": 2,
+    "title": "Lesson 19"
+  },
+  "20": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Audit 15 transactions",
+        "groups": [
+          "Need",
+          "Want",
+          "Review"
+        ],
+        "items": [
+          {
+            "label": "School bus pass",
+            "answer": "Need",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "Lunch groceries",
+            "answer": "Need",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "Weekend movie",
+            "answer": "Want",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "Streaming renewal",
+            "answer": "Want",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "Phone bill",
+            "answer": "Need",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "Coffee treat",
+            "answer": "Want",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "Notebook",
+            "answer": "Need",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "Game add-on",
+            "answer": "Want",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "P2P dinner split",
+            "answer": "Need",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "Unexpected bank fee",
+            "answer": "Review",
+            "reason": "Review which payments are necessary and which require investigation."
+          },
+          {
+            "label": "Duplicate subscription",
+            "answer": "Review",
+            "reason": "Review which payments are necessary and which require investigation."
+          },
+          {
+            "label": "Pending debit hold",
+            "answer": "Review",
+            "reason": "Review which payments are necessary and which require investigation."
+          },
+          {
+            "label": "School supplies",
+            "answer": "Need",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "Bus fare",
+            "answer": "Need",
+            "reason": "Consider the purpose before categorizing."
+          },
+          {
+            "label": "Monthly account fee",
+            "answer": "Review",
+            "reason": "Review which payments are necessary and which require investigation."
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "calculator",
+        "title": "Prevent fees in a simulated month",
+        "model": "fees",
+        "controls": [
+          {
+            "key": "maintenance",
+            "label": "Account maintenance ($)",
+            "min": 0,
+            "max": 15,
+            "value": 9,
+            "step": 1
+          },
+          {
+            "key": "atm",
+            "label": "ATM fees ($)",
+            "min": 0,
+            "max": 20,
+            "value": 8,
+            "step": 1
+          },
+          {
+            "key": "paper",
+            "label": "Statement fees ($)",
+            "min": 0,
+            "max": 10,
+            "value": 2,
+            "step": 1
+          }
+        ],
+        "hint": "Lower avoidable account charges by adjusting settings."
+      }
+    ],
+    "original_practice": "Handle 15 spending transactions including pending holds, subscription renewals, P2P splits, and zero-fee maintenance over a simulated month.",
+    "unit": 2,
+    "title": "Lesson 20"
+  },
+  "21": {
+    "tasks": [
+      {
+        "type": "allocate",
+        "title": "Build your starter emergency cushion",
+        "total": 200,
+        "fields": [
+          {
+            "name": "Emergency savings",
+            "value": 80
+          },
+          {
+            "name": "Everyday needs",
+            "value": 90
+          },
+          {
+            "name": "Fun money",
+            "value": 30
+          }
+        ],
+        "minimum": {},
+        "hint": "A starter emergency fund helps with surprise costs; balance present needs with future cushion."
+      },
+      {
+        "type": "journey",
+        "title": "Handle three surprises",
+        "starting": {
+          "cash": 60,
+          "savings": 80,
+          "debt": 0
+        },
+        "events": [
+          {
+            "title": "Bike tire",
+            "description": "A tire repair costs $30.",
+            "choices": [
+              {
+                "label": "Pay from checking",
+                "cash": -30,
+                "savings": 0,
+                "debt": 0,
+                "note": "Cash used."
+              },
+              {
+                "label": "Use emergency cushion",
+                "cash": 0,
+                "savings": -30,
+                "debt": 0,
+                "note": "Savings cushion helps."
+              }
+            ]
+          },
+          {
+            "title": "School trip",
+            "description": "Transportation costs $15.",
+            "choices": [
+              {
+                "label": "Pay the fare",
+                "cash": -15,
+                "savings": 0,
+                "debt": 0,
+                "note": "A needed expense"
+              },
+              {
+                "label": "Borrow instead",
+                "cash": 0,
+                "savings": 0,
+                "debt": 15,
+                "note": "Borrowing creates debt."
+              }
+            ]
+          },
+          {
+            "title": "Broken headphones",
+            "description": "A replacement is $25.",
+            "choices": [
+              {
+                "label": "Wait and save",
+                "cash": 0,
+                "savings": 0,
+                "debt": 0,
+                "note": "Delay an optional purchase."
+              },
+              {
+                "label": "Buy now",
+                "cash": -25,
+                "savings": 0,
+                "debt": 0,
+                "note": "Cash drops."
+              }
+            ]
+          }
+        ],
+        "hint": "Try allocating emergency funds while keeping enough for basic needs."
+      }
+    ],
+    "original_practice": "Set up a starter emergency fund and handle three surprise financial events in the sim.",
+    "unit": 3,
+    "title": "Lesson 21"
+  },
+  "22": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Compound growth sliders: $500",
+        "model": "compound",
+        "controls": [
+          {
+            "key": "principal",
+            "label": "Starting balance ($)",
+            "min": 500,
+            "max": 500,
+            "value": 500,
+            "step": 1
+          },
+          {
+            "key": "rate",
+            "label": "Annual rate (%)",
+            "min": 2,
+            "max": 8,
+            "value": 4,
+            "step": 2
+          },
+          {
+            "key": "years",
+            "label": "Years",
+            "min": 5,
+            "max": 20,
+            "value": 10,
+            "step": 5
+          }
+        ],
+        "hint": "See compound growth after 5, 10, and 20 years and estimate doubling time with the Rule of 72. Rates are hypothetical, not promised."
+      },
+      {
+        "type": "scenario",
+        "title": "Why does starting early help?",
+        "prompt": "Two people save the same amount; one gives interest more time to compound.",
+        "choices": [
+          {
+            "label": "Growth gets more time to build on previous growth",
+            "outcome": "Interest on interest can accumulate.",
+            "good": true
+          },
+          {
+            "label": "Interest rates must rise over time",
+            "outcome": "Rates are not guaranteed to rise.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Use compound sliders to graph $500 growing over 5, 10, and 20 years, and estimate doubling times for 2%, 4%, and 8%.",
+    "unit": 3,
+    "title": "Lesson 22"
+  },
+  "23": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Pick a savings home",
+        "groups": [
+          "Easy access",
+          "Longer lockup"
+        ],
+        "items": [
+          {
+            "label": "Emergency cushion needed at any time",
+            "answer": "Easy access",
+            "reason": "Liquidity matters"
+          },
+          {
+            "label": "Money reserved for a planned two-year purchase",
+            "answer": "Longer lockup",
+            "reason": "A CD may fit if early withdrawal rules are acceptable"
+          },
+          {
+            "label": "Next-week school fee",
+            "answer": "Easy access",
+            "reason": "Immediate access matters"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "calculator",
+        "title": "Watch inflation change a shopping cart",
+        "model": "inflation",
+        "controls": [
+          {
+            "key": "cart",
+            "label": "Current cart ($)",
+            "min": 50,
+            "max": 500,
+            "value": 100,
+            "step": 10
+          },
+          {
+            "key": "inflation",
+            "label": "Annual inflation (%)",
+            "min": 0,
+            "max": 8,
+            "value": 3,
+            "step": 1
+          },
+          {
+            "key": "years",
+            "label": "Years",
+            "min": 1,
+            "max": 10,
+            "value": 10,
+            "step": 1
+          }
+        ],
+        "hint": "A hypothetical constant inflation rate changes the future price of the same goods."
+      }
+    ],
+    "original_practice": "Pick account types for three different savings timelines and watch a cart of goods increase in cost over 10 simulated years.",
+    "unit": 3,
+    "title": "Lesson 23"
+  },
+  "24": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Savings automation experiment",
+        "model": "automation",
+        "controls": [
+          {
+            "key": "weekly",
+            "label": "Weekly automatic savings ($)",
+            "min": 1,
+            "max": 40,
+            "value": 10,
+            "step": 1
+          },
+          {
+            "key": "missed",
+            "label": "Manual weeks missed (out of 26)",
+            "min": 0,
+            "max": 15,
+            "value": 6,
+            "step": 1
+          }
+        ],
+        "hint": "Compare 26 weeks of automated deposits versus a manual plan with missed weeks."
+      },
+      {
+        "type": "form",
+        "title": "Set up a mock recurring transfer",
+        "fields": [
+          {
+            "label": "Source account nickname",
+            "name": "source",
+            "kind": "text",
+            "placeholder": "Checking"
+          },
+          {
+            "label": "Goal bucket",
+            "name": "target",
+            "kind": "text",
+            "placeholder": "Bike"
+          },
+          {
+            "label": "Weekly amount ($)",
+            "name": "amount",
+            "kind": "number",
+            "min": 1,
+            "max": 200,
+            "value": 10
+          }
+        ],
+        "hint": "This is a fictional automation, not a real bank transfer."
+      }
+    ],
+    "original_practice": "Set up an automated weekly transfer and compare manual vs. automatic savings growth over 6 months.",
+    "unit": 3,
+    "title": "Lesson 24"
+  },
+  "25": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Categorize 25 spending transactions",
+        "groups": [
+          "Needs",
+          "Wants"
+        ],
+        "items": [
+          {
+            "label": "Groceries",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Streaming",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "School bus",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Phone bill",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Game credits",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Laundry",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Birthday gift",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Bus pass",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Concert",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Textbook",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Lunch",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Coffee",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Internet",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "App trial",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Shoes",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Water",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Movies",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Notebook",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Bike repair",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Snacks",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Gym",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "School trip",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Transit",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Utilities",
+            "answer": "Needs",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          },
+          {
+            "label": "Digital sticker pack",
+            "answer": "Wants",
+            "reason": "Classification depends on context; this example assumes basic needs and optional recreation."
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "allocate",
+        "title": "Build a baseline $300 budget",
+        "total": 300,
+        "fields": [
+          {
+            "name": "Needs",
+            "value": 150
+          },
+          {
+            "name": "Wants",
+            "value": 90
+          },
+          {
+            "name": "Savings",
+            "value": 60
+          }
+        ],
+        "minimum": {},
+        "hint": "Give each dollar a purpose and see which category grows or shrinks."
+      }
+    ],
+    "original_practice": "Categorize 25 real-world transactions and build a baseline monthly budget from teen income.",
+    "unit": 3,
+    "title": "Lesson 25"
+  },
+  "26": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Fixed costs and sinking funds",
+        "groups": [
+          "Fixed",
+          "Variable",
+          "Planned future"
+        ],
+        "items": [
+          {
+            "label": "Monthly phone service",
+            "answer": "Fixed",
+            "reason": "Recurring predictable bill"
+          },
+          {
+            "label": "Weekly groceries",
+            "answer": "Variable",
+            "reason": "Changes with purchases"
+          },
+          {
+            "label": "Holiday gift next December",
+            "answer": "Planned future",
+            "reason": "Save gradually in a sinking fund"
+          },
+          {
+            "label": "Replacement phone later this year",
+            "answer": "Planned future",
+            "reason": "Known upcoming purchase"
+          },
+          {
+            "label": "Trip next summer",
+            "answer": "Planned future",
+            "reason": "Plan ahead"
+          },
+          {
+            "label": "Monthly bus pass",
+            "answer": "Fixed",
+            "reason": "Predictable monthly expense"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "allocate",
+        "title": "Create three sinking funds",
+        "total": 60,
+        "fields": [
+          {
+            "name": "Gifts",
+            "value": 20
+          },
+          {
+            "name": "Phone replacement",
+            "value": 25
+          },
+          {
+            "name": "Trip",
+            "value": 15
+          }
+        ],
+        "minimum": {},
+        "hint": "Move a monthly $60 savings amount across future obligations."
+      }
+    ],
+    "original_practice": "Sort a list of upcoming bills and set up sinking funds for gifts, a phone replacement, and a trip.",
+    "unit": 3,
+    "title": "Lesson 26"
+  },
+  "27": {
+    "tasks": [
+      {
+        "type": "allocate",
+        "title": "Give every dollar a job",
+        "total": 300,
+        "fields": [
+          {
+            "name": "Needs",
+            "value": 150
+          },
+          {
+            "name": "Wants",
+            "value": 90
+          },
+          {
+            "name": "Savings",
+            "value": 60
+          }
+        ],
+        "minimum": {},
+        "hint": "Try 50/30/20 as a starting point, then adjust it so all $300 is assigned."
+      },
+      {
+        "type": "scenario",
+        "title": "Zero-based budgeting",
+        "prompt": "Your income is $300 and assigned expenses total $275.",
+        "choices": [
+          {
+            "label": "Assign the final $25 to savings or another category",
+            "outcome": "Zero-based means every dollar gets a job, not that you must spend it all.",
+            "good": true
+          },
+          {
+            "label": "Ignore the unassigned money",
+            "outcome": "Unplanned money is easy to lose track of.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Adapt the 50/30/20 split for a teen budget, then allocate a $300 income down until zero dollars remain unassigned.",
+    "unit": 3,
+    "title": "Lesson 27"
+  },
+  "28": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Irregular work income",
+        "model": "income",
+        "controls": [
+          {
+            "key": "hourly",
+            "label": "Gig rate ($/hour)",
+            "min": 5,
+            "max": 35,
+            "value": 15,
+            "step": 1
+          },
+          {
+            "key": "hours",
+            "label": "Weekly hours this month",
+            "min": 0,
+            "max": 22,
+            "value": 8,
+            "step": 1
+          }
+        ],
+        "hint": "Estimate a low-income month before setting fixed expenses."
+      },
+      {
+        "type": "sort",
+        "title": "Spot five sales traps",
+        "groups": [
+          "Pause",
+          "Okay to consider"
+        ],
+        "items": [
+          {
+            "label": "Flash-sale timer on an item you did not need",
+            "answer": "Pause",
+            "reason": "Urgency is not a budget"
+          },
+          {
+            "label": "Friend says you must match their expensive outfit",
+            "answer": "Pause",
+            "reason": "Peer pressure does not create value"
+          },
+          {
+            "label": "Limited-time loot box",
+            "answer": "Pause",
+            "reason": "Uncertain reward and impulse spending"
+          },
+          {
+            "label": "Sale price compared with other stores",
+            "answer": "Okay to consider",
+            "reason": "Comparison can make decisions more informed"
+          },
+          {
+            "label": "Buy now, pay later to afford an optional gadget",
+            "answer": "Pause",
+            "reason": "Debt can stack up"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      }
+    ],
+    "original_practice": "Build a budget for a month with fluctuating income and respond to five tempting advertising traps with coach feedback.",
+    "unit": 3,
+    "title": "Lesson 28"
+  },
+  "29": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Compare plan with actual",
+        "groups": [
+          "Over plan",
+          "Within plan"
+        ],
+        "items": [
+          {
+            "label": "Food: planned $80, spent $95",
+            "answer": "Over plan",
+            "reason": "Spent $15 over"
+          },
+          {
+            "label": "Transport: planned $35, spent $30",
+            "answer": "Within plan",
+            "reason": "Saved $5"
+          },
+          {
+            "label": "Games: planned $20, spent $40",
+            "answer": "Over plan",
+            "reason": "Spent $20 over"
+          },
+          {
+            "label": "Phone: planned $25, spent $25",
+            "answer": "Within plan",
+            "reason": "On budget"
+          },
+          {
+            "label": "Snacks: planned $10, spent $18",
+            "answer": "Over plan",
+            "reason": "Spent $8 over"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "allocate",
+        "title": "Rebalance next month",
+        "total": 200,
+        "fields": [
+          {
+            "name": "Food & transport",
+            "value": 110
+          },
+          {
+            "name": "Fun money",
+            "value": 30
+          },
+          {
+            "name": "Savings",
+            "value": 60
+          }
+        ],
+        "minimum": {},
+        "hint": "Reduce overspent categories or revise targets while keeping the plan balanced."
+      }
+    ],
+    "original_practice": "Review monthly ledger results against your original plan and rebalance three overspent spending categories.",
+    "unit": 3,
+    "title": "Lesson 29"
+  },
+  "30": {
+    "tasks": [
+      {
+        "type": "journey",
+        "title": "Run three months on a changing budget",
+        "starting": {
+          "cash": 200,
+          "savings": 50,
+          "debt": 0
+        },
+        "events": [
+          {
+            "title": "Month 1",
+            "description": "Your gig income is $180; groceries cost $70.",
+            "choices": [
+              {
+                "label": "Set aside $60, then pay groceries",
+                "cash": 110,
+                "savings": 60,
+                "debt": 0,
+                "note": "Income and basics covered."
+              },
+              {
+                "label": "Spend most on entertainment",
+                "cash": 40,
+                "savings": 0,
+                "debt": 0,
+                "note": "Savings goal stalled."
+              }
+            ]
+          },
+          {
+            "title": "Month 2",
+            "description": "Income drops and a $45 surprise repair arrives.",
+            "choices": [
+              {
+                "label": "Use part of savings and limit extras",
+                "cash": -20,
+                "savings": -45,
+                "debt": 0,
+                "note": "Emergency fund absorbed part of the repair."
+              },
+              {
+                "label": "Borrow $90",
+                "cash": 45,
+                "savings": 0,
+                "debt": 90,
+                "note": "Debt makes later months harder."
+              }
+            ]
+          },
+          {
+            "title": "Month 3",
+            "description": "Income rebounds to $220. A bike is your goal.",
+            "choices": [
+              {
+                "label": "Save $110 and cover essentials",
+                "cash": 70,
+                "savings": 110,
+                "debt": 0,
+                "note": "Target progress!"
+              },
+              {
+                "label": "Spend on new accessories",
+                "cash": 15,
+                "savings": 0,
+                "debt": 0,
+                "note": "Less goes to the bike."
+              }
+            ]
+          }
+        ],
+        "hint": "Three decisions update your simulated month-end cash, cushion, and debt."
+      }
+    ],
+    "original_practice": "Manage a 3-month teen budget simulation with fluctuating income, surprise events, and a major savings goal.",
+    "unit": 3,
+    "title": "Lesson 30"
+  },
+  "31": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Compare teen earning options",
+        "groups": [
+          "Employee / rules apply",
+          "Self-directed"
+        ],
+        "items": [
+          {
+            "label": "Part-time store job",
+            "answer": "Employee / rules apply",
+            "reason": "Age and hour rules vary by location"
+          },
+          {
+            "label": "Babysitting for neighbors",
+            "answer": "Self-directed",
+            "reason": "Safety and family permission matter"
+          },
+          {
+            "label": "Selling handmade crafts",
+            "answer": "Self-directed",
+            "reason": "Revenue minus expenses is profit"
+          },
+          {
+            "label": "Paid restaurant shift",
+            "answer": "Employee / rules apply",
+            "reason": "Labor rules vary"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "calculator",
+        "title": "Price your product to reach a profit target",
+        "model": "profit",
+        "controls": [
+          {
+            "key": "price",
+            "label": "Selling price ($)",
+            "min": 3,
+            "max": 25,
+            "value": 12,
+            "step": 1
+          },
+          {
+            "key": "cost",
+            "label": "Cost per item ($)",
+            "min": 1,
+            "max": 15,
+            "value": 5,
+            "step": 1
+          },
+          {
+            "key": "units",
+            "label": "Items sold",
+            "min": 1,
+            "max": 40,
+            "value": 20,
+            "step": 1
+          }
+        ],
+        "hint": "Calculate revenue, costs, and profit. Labor and taxes may create other expenses."
+      }
+    ],
+    "original_practice": "Match income options to age requirements and price a product to hit a specific profit target.",
+    "unit": 4,
+    "title": "Lesson 31"
+  },
+  "32": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Calculate a pay stub",
+        "model": "paycheck",
+        "controls": [
+          {
+            "key": "hours",
+            "label": "Hours worked",
+            "min": 1,
+            "max": 40,
+            "value": 12,
+            "step": 1
+          },
+          {
+            "key": "rate",
+            "label": "Hourly pay ($)",
+            "min": 8,
+            "max": 30,
+            "value": 15,
+            "step": 1
+          },
+          {
+            "key": "withholding",
+            "label": "Illustrative deductions (%)",
+            "min": 0,
+            "max": 30,
+            "value": 12,
+            "step": 1
+          }
+        ],
+        "hint": "Gross pay = hours × rate; net pay subtracts the chosen illustrative deduction percentage, not real tax calculations."
+      },
+      {
+        "type": "sort",
+        "title": "Find pay-stub mismatches",
+        "groups": [
+          "Correct",
+          "Error"
+        ],
+        "items": [
+          {
+            "label": "10 hours × $15 = $150 gross",
+            "answer": "Correct",
+            "reason": "Multiplication checks out"
+          },
+          {
+            "label": "20 hours × $12 = $200 gross",
+            "answer": "Error",
+            "reason": "Should be $240"
+          },
+          {
+            "label": "$200 gross − $20 deduction = $180 net",
+            "answer": "Correct",
+            "reason": "Subtraction checks out"
+          },
+          {
+            "label": "$300 gross − $45 taxes = $275 net",
+            "answer": "Error",
+            "reason": "Should be $255"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      }
+    ],
+    "original_practice": "Calculate net pay from a gross salary amount and locate three errors on a sample pay stub.",
+    "unit": 4,
+    "title": "Lesson 32"
+  },
+  "33": {
+    "tasks": [
+      {
+        "type": "form",
+        "title": "Fill out a practice W-4",
+        "fields": [
+          {
+            "label": "Fictional worker name",
+            "name": "name",
+            "kind": "text",
+            "placeholder": "Taylor Sample"
+          },
+          {
+            "label": "Filing status (sample)",
+            "name": "status",
+            "kind": "select",
+            "options": [
+              "Single",
+              "Married filing jointly",
+              "Head of household"
+            ]
+          },
+          {
+            "label": "Additional withholding ($ per paycheck)",
+            "name": "extra",
+            "kind": "number",
+            "min": 0,
+            "max": 100,
+            "value": 0
+          }
+        ],
+        "hint": "A mock W-4 for educational purposes only. Do not enter your real SSN or submit this as a tax form."
+      },
+      {
+        "type": "sort",
+        "title": "Decode a fictional W-2 and return",
+        "groups": [
+          "Earnings",
+          "Withheld",
+          "Not a W-2 field"
+        ],
+        "items": [
+          {
+            "label": "Box 1 wages: $4,000",
+            "answer": "Earnings",
+            "reason": "Reported wages"
+          },
+          {
+            "label": "Box 2 federal income tax: $180",
+            "answer": "Withheld",
+            "reason": "Tax already withheld"
+          },
+          {
+            "label": "Box 4 Social Security tax: $248",
+            "answer": "Withheld",
+            "reason": "Separate payroll amount"
+          },
+          {
+            "label": "Annual video game budget: $300",
+            "answer": "Not a W-2 field",
+            "reason": "Personal spending does not go on a W-2"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "calculator",
+        "title": "Simplified tax refund versus due",
+        "model": "tax_refund",
+        "controls": [
+          {
+            "key": "tax",
+            "label": "Illustrative final income tax ($)",
+            "min": 0,
+            "max": 500,
+            "value": 150,
+            "step": 10
+          },
+          {
+            "key": "paid",
+            "label": "Income tax already withheld ($)",
+            "min": 0,
+            "max": 500,
+            "value": 180,
+            "step": 10
+          }
+        ],
+        "hint": "Compare tax owed with withholding. Not a real return or a tax eligibility determination."
+      }
+    ],
+    "original_practice": "Fill out a practice W-4, decode a W-2 statement, and walk through a simplified tax return.",
+    "unit": 4,
+    "title": "Lesson 33"
+  },
+  "34": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Freelance income ledger",
+        "model": "profit",
+        "controls": [
+          {
+            "key": "price",
+            "label": "Charge per project ($)",
+            "min": 10,
+            "max": 100,
+            "value": 35,
+            "step": 5
+          },
+          {
+            "key": "cost",
+            "label": "Supplies per project ($)",
+            "min": 0,
+            "max": 50,
+            "value": 8,
+            "step": 2
+          },
+          {
+            "key": "units",
+            "label": "Projects completed",
+            "min": 1,
+            "max": 15,
+            "value": 6,
+            "step": 1
+          }
+        ],
+        "hint": "Track revenue and project expenses; profit is not automatically take-home pay."
+      },
+      {
+        "type": "scenario",
+        "title": "Ask for a raise professionally",
+        "prompt": "You have handled extra responsibilities and kept positive feedback.",
+        "choices": [
+          {
+            "label": "Prepare evidence of your work and ask for a meeting",
+            "outcome": "Clear evidence and respectful language help negotiation.",
+            "good": true
+          },
+          {
+            "label": "Demand a raise with no explanation",
+            "outcome": "A collaborative conversation is often better.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Log income and expenses for a freelance business, and role-play a raise negotiation conversation with the coach.",
+    "unit": 4,
+    "title": "Lesson 34"
+  },
+  "35": {
+    "tasks": [
+      {
+        "type": "scenario",
+        "title": "Lender and borrower",
+        "prompt": "You are borrowing $100 for a month. What matters before agreeing?",
+        "choices": [
+          {
+            "label": "Repayment date and total interest or fees",
+            "outcome": "Know the terms and whether you can repay.",
+            "good": true
+          },
+          {
+            "label": "Only how much cash arrives today",
+            "outcome": "Cost and timing matter too.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "sort",
+        "title": "Read a mock credit-card statement",
+        "groups": [
+          "Balance",
+          "Limit",
+          "Due date",
+          "Minimum"
+        ],
+        "items": [
+          {
+            "label": "$140 statement balance",
+            "answer": "Balance",
+            "reason": "Amount on statement"
+          },
+          {
+            "label": "$500 credit line",
+            "answer": "Limit",
+            "reason": "Maximum line, not income"
+          },
+          {
+            "label": "Payment due on the 15th",
+            "answer": "Due date",
+            "reason": "Deadline to pay"
+          },
+          {
+            "label": "$25 minimum due",
+            "answer": "Minimum",
+            "reason": "Minimum is not the same as paying in full"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      }
+    ],
+    "original_practice": "Play lender vs. borrower in a trade scenario and read a mock credit card statement.",
+    "unit": 4,
+    "title": "Lesson 35"
+  },
+  "36": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Pay off a $500 credit-card balance",
+        "model": "credit_card",
+        "controls": [
+          {
+            "key": "apr",
+            "label": "Illustrative APR (%)",
+            "min": 0,
+            "max": 35,
+            "value": 24,
+            "step": 1
+          },
+          {
+            "key": "payment",
+            "label": "Monthly payment ($)",
+            "min": 20,
+            "max": 500,
+            "value": 40,
+            "step": 10
+          }
+        ],
+        "hint": "Compare repaying the full balance versus making smaller monthly payments. Illustrative monthly-rate model; actual interest rules vary."
+      },
+      {
+        "type": "scenario",
+        "title": "Avoid paying interest",
+        "prompt": "You can afford the full statement balance by the due date.",
+        "choices": [
+          {
+            "label": "Pay the full statement balance on time",
+            "outcome": "For many cards, paying in full during the grace period avoids purchase interest.",
+            "good": true
+          },
+          {
+            "label": "Pay only the minimum",
+            "outcome": "The remaining balance can accrue interest.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Compare paying a $500 balance in full vs. paying the minimum balance using a payoff calculator slider.",
+    "unit": 4,
+    "title": "Lesson 36"
+  },
+  "37": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Spot errors on a sample credit report",
+        "groups": [
+          "Possible error",
+          "Normal data"
+        ],
+        "items": [
+          {
+            "label": "Account opened that you do not recognize",
+            "answer": "Possible error",
+            "reason": "Investigate unfamiliar accounts"
+          },
+          {
+            "label": "Correct on-time student loan payment",
+            "answer": "Normal data",
+            "reason": "Valid payment history"
+          },
+          {
+            "label": "Wrong address linked to your file",
+            "answer": "Possible error",
+            "reason": "Report inaccuracies"
+          },
+          {
+            "label": "Correct current account balance",
+            "answer": "Normal data",
+            "reason": "Check periodically"
+          },
+          {
+            "label": "Same debt shown as two different open accounts",
+            "answer": "Possible error",
+            "reason": "Possible duplicate reporting"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "calculator",
+        "title": "Fictional credit-score change",
+        "model": "credit_score",
+        "controls": [
+          {
+            "key": "ontime",
+            "label": "On-time payments (out of 12)",
+            "min": 0,
+            "max": 12,
+            "value": 10,
+            "step": 1
+          },
+          {
+            "key": "usage",
+            "label": "Credit utilization (%)",
+            "min": 0,
+            "max": 100,
+            "value": 30,
+            "step": 5
+          }
+        ],
+        "hint": "See an illustrative score indicator (not a real credit score algorithm)."
+      }
+    ],
+    "original_practice": "Spot errors on a sample credit report and watch a simulated credit score rise or fall based on financial choices.",
+    "unit": 4,
+    "title": "Lesson 37"
+  },
+  "38": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Compare two $1,000 loan offers",
+        "model": "loan",
+        "controls": [
+          {
+            "key": "principal",
+            "label": "Principal ($)",
+            "min": 1000,
+            "max": 1000,
+            "value": 1000,
+            "step": 1
+          },
+          {
+            "key": "apr",
+            "label": "Illustrative annual interest (%)",
+            "min": 0,
+            "max": 24,
+            "value": 10,
+            "step": 1
+          },
+          {
+            "key": "months",
+            "label": "Loan term in months",
+            "min": 24,
+            "max": 60,
+            "value": 24,
+            "step": 12
+          }
+        ],
+        "hint": "See monthly payment and total interest; compare 24 and 60 months. Fees are excluded."
+      },
+      {
+        "type": "scenario",
+        "title": "Longer term trade-off",
+        "prompt": "The same $1,000 loan offers 24 or 60 months with the same positive rate.",
+        "choices": [
+          {
+            "label": "Longer term lowers each payment but increases total interest",
+            "outcome": "More months means more interest accrues.",
+            "good": true
+          },
+          {
+            "label": "Longer term always costs less total",
+            "outcome": "Lower monthly payment does not mean less total interest.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Use a loan calculator to compare two loan offers ($1,000 at 2-year vs. 5-year terms) to calculate total borrowing costs.",
+    "unit": 4,
+    "title": "Lesson 38"
+  },
+  "39": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "True cost of a short-term loan",
+        "model": "short_term_loan",
+        "controls": [
+          {
+            "key": "principal",
+            "label": "Amount borrowed ($)",
+            "min": 100,
+            "max": 800,
+            "value": 300,
+            "step": 50
+          },
+          {
+            "key": "fee",
+            "label": "Fictional loan fee ($)",
+            "min": 0,
+            "max": 160,
+            "value": 45,
+            "step": 5
+          },
+          {
+            "key": "days",
+            "label": "Days until repayment",
+            "min": 7,
+            "max": 90,
+            "value": 14,
+            "step": 7
+          }
+        ],
+        "hint": "Change the amount, fee, and term to compare total repayment and an illustrative annualized fee rate. This is an educational warning about expensive short-term borrowing, not a lending offer."
+      },
+      {
+        "type": "calculator",
+        "title": "Stack four buy-now-pay-later plans",
+        "model": "bnpl",
+        "controls": [
+          {
+            "key": "payment",
+            "label": "Each plan installment ($)",
+            "min": 5,
+            "max": 100,
+            "value": 25,
+            "step": 5
+          },
+          {
+            "key": "plans",
+            "label": "Number of concurrent plans",
+            "min": 1,
+            "max": 4,
+            "value": 4,
+            "step": 1
+          }
+        ],
+        "hint": "See the combined installment due when overlapping plans land together. Real schedules vary."
+      },
+      {
+        "type": "scenario",
+        "title": "Choose a debt payoff strategy",
+        "prompt": "You have a high-rate $500 debt and a low-rate $100 debt.",
+        "choices": [
+          {
+            "label": "Avalanche prioritizes highest APR; snowball smallest balance",
+            "outcome": "Both approaches make sense depending on motivation and cost.",
+            "good": true
+          },
+          {
+            "label": "Make no payments until interest stops",
+            "outcome": "Interest can continue accumulating.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "scenario",
+        "title": "Spot predatory lending",
+        "prompt": "A lender advertises “instant cash” with unclear very large fees.",
+        "choices": [
+          {
+            "label": "Calculate total repayment and seek lower-cost alternatives",
+            "outcome": "Review APR, fees and repayment timing before borrowing.",
+            "good": true
+          },
+          {
+            "label": "Only look at the cash handed over",
+            "outcome": "Short-term loans can become expensive.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Calculate the true cost of a short-term loan, stack four BNPL plans in the sim, and compare debt payoff methods.",
+    "unit": 4,
+    "title": "Lesson 39"
+  },
+  "40": {
+    "tasks": [
+      {
+        "type": "journey",
+        "title": "Career & credit journey: ages 18–25",
+        "starting": {
+          "cash": 200,
+          "savings": 0,
+          "debt": 0
+        },
+        "events": [
+          {
+            "title": "Age 18",
+            "description": "You start part-time work.",
+            "choices": [
+              {
+                "label": "Save a portion of your pay",
+                "cash": 150,
+                "savings": 75,
+                "debt": 0,
+                "note": "Savings and income grow."
+              },
+              {
+                "label": "Buy extras on credit",
+                "cash": 200,
+                "savings": 0,
+                "debt": 80,
+                "note": "Debt has to be repaid."
+              }
+            ]
+          },
+          {
+            "title": "Age 20",
+            "description": "You receive a larger paycheck.",
+            "choices": [
+              {
+                "label": "Budget for taxes and goals",
+                "cash": 220,
+                "savings": 60,
+                "debt": 0,
+                "note": "Plan for obligations."
+              },
+              {
+                "label": "Spend the whole amount",
+                "cash": 80,
+                "savings": 0,
+                "debt": 0,
+                "note": "Less cushion."
+              }
+            ]
+          },
+          {
+            "title": "Age 22",
+            "description": "A credit-card statement arrives.",
+            "choices": [
+              {
+                "label": "Pay in full",
+                "cash": -100,
+                "savings": 0,
+                "debt": -60,
+                "note": "Paying on time helps avoid charges."
+              },
+              {
+                "label": "Pay only the minimum",
+                "cash": -20,
+                "savings": 0,
+                "debt": -10,
+                "note": "More debt remains."
+              }
+            ]
+          },
+          {
+            "title": "Age 25",
+            "description": "Time to plan a major purchase.",
+            "choices": [
+              {
+                "label": "Compare affordable options and keep an emergency cushion",
+                "cash": -100,
+                "savings": 50,
+                "debt": 0,
+                "note": "Balance today and later needs."
+              },
+              {
+                "label": "Borrow as much as possible",
+                "cash": 200,
+                "savings": 0,
+                "debt": 300,
+                "note": "Debt has future consequences."
+              }
+            ]
+          }
+        ],
+        "hint": "This is an illustrative series of financial choices, not a credit score simulator tied to a real bureau."
+      }
+    ],
+    "original_practice": "Navigate paychecks, tax withholding, credit card usage, and loan decisions from age 18 to 25 to optimize net worth and credit score.",
+    "unit": 4,
+    "title": "Lesson 40"
+  },
+  "41": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Sort 8 incoming messages",
+        "groups": [
+          "Likely scam",
+          "Possible legitimate"
+        ],
+        "items": [
+          {
+            "label": "Urgent text: “account locked—tap short link”",
+            "answer": "Likely scam",
+            "reason": "Use official bank channels"
+          },
+          {
+            "label": "Social post promising free cash for bank password",
+            "answer": "Likely scam",
+            "reason": "Never give login details"
+          },
+          {
+            "label": "Email from unknown sender with attachment",
+            "answer": "Likely scam",
+            "reason": "Do not open unexpected attachments"
+          },
+          {
+            "label": "Generic text requesting one-time passcode",
+            "answer": "Likely scam",
+            "reason": "Never share codes"
+          },
+          {
+            "label": "Alert checked by opening your trusted app directly",
+            "answer": "Possible legitimate",
+            "reason": "Verify inside the official app"
+          },
+          {
+            "label": "Bank notice in your secure inbox after signing in",
+            "answer": "Possible legitimate",
+            "reason": "Look in authenticated messaging"
+          },
+          {
+            "label": "Fake giveaway asking for a fee first",
+            "answer": "Likely scam",
+            "reason": "Payment upfront is a red flag"
+          },
+          {
+            "label": "Suspicious “verify identity” QR code on a flyer",
+            "answer": "Likely scam",
+            "reason": "Do not trust unsolicited QR codes"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "scenario",
+        "title": "Lockout message #1",
+        "prompt": "A text says your account will close in two minutes unless you click a link.",
+        "choices": [
+          {
+            "label": "Open the bank app independently",
+            "outcome": "Verify without using the text link.",
+            "good": true
+          },
+          {
+            "label": "Tap the urgent link",
+            "outcome": "Urgency can be a scam technique.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "scenario",
+        "title": "Lockout message #2",
+        "prompt": "An unknown caller demands your one-time password.",
+        "choices": [
+          {
+            "label": "Hang up and call an official number",
+            "outcome": "Do not disclose one-time passcodes.",
+            "good": true
+          },
+          {
+            "label": "Tell them the code",
+            "outcome": "That can grant unauthorized access.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "scenario",
+        "title": "Lockout message #3",
+        "prompt": "A fake support agent requests remote phone access.",
+        "choices": [
+          {
+            "label": "Refuse, then contact official support",
+            "outcome": "Do not give strangers remote access.",
+            "good": true
+          },
+          {
+            "label": "Install their remote-control app",
+            "outcome": "Could expose the device and accounts.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Sort 8 incoming messages into real or fake, and select safe responses to three account lockout scams.",
+    "unit": 5,
+    "title": "Lesson 41"
+  },
+  "42": {
+    "tasks": [
+      {
+        "type": "scenario",
+        "title": "P2P scam #1",
+        "prompt": "A stranger claims they sent money “by mistake” and needs you to forward it.",
+        "choices": [
+          {
+            "label": "Verify in-app and contact support",
+            "outcome": "Do not forward based on a screenshot.",
+            "good": true
+          },
+          {
+            "label": "Send a replacement payment",
+            "outcome": "You may lose money.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "scenario",
+        "title": "P2P scam #2",
+        "prompt": "You receive a request from a friend with an unusual username.",
+        "choices": [
+          {
+            "label": "Confirm the identity separately",
+            "outcome": "Accounts can be impersonated.",
+            "good": true
+          },
+          {
+            "label": "Pay instantly",
+            "outcome": "Check who receives the money.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "scenario",
+        "title": "P2P scam #3",
+        "prompt": "A buyer asks to move payments off a trusted platform.",
+        "choices": [
+          {
+            "label": "Use platform protections when available",
+            "outcome": "Changing channels may reduce protections.",
+            "good": true
+          },
+          {
+            "label": "Provide credentials outside the platform",
+            "outcome": "Never share credentials.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "sort",
+        "title": "Rate passphrases",
+        "groups": [
+          "Stronger",
+          "Weaker"
+        ],
+        "items": [
+          {
+            "label": "correct-horse-sky-lantern-52",
+            "answer": "Stronger",
+            "reason": "Length and uniqueness help"
+          },
+          {
+            "label": "password123",
+            "answer": "Weaker",
+            "reason": "Common and easy to guess"
+          },
+          {
+            "label": "12345678",
+            "answer": "Weaker",
+            "reason": "Common pattern"
+          },
+          {
+            "label": "Violet!Orbit!River!73",
+            "answer": "Stronger",
+            "reason": "Unique longer passphrase"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "form",
+        "title": "Configure fictional 2FA",
+        "fields": [
+          {
+            "label": "Two-factor method",
+            "name": "method",
+            "kind": "select",
+            "options": [
+              "Authenticator app",
+              "Security key",
+              "SMS (if no better option)"
+            ]
+          },
+          {
+            "label": "Account alerts",
+            "name": "alerts",
+            "kind": "select",
+            "options": [
+              "Enabled",
+              "Disabled"
+            ]
+          }
+        ],
+        "hint": "Do not enter a real one-time code here."
+      }
+    ],
+    "original_practice": "Handle three P2P scam scenarios, rate password strengths, and set up simulated 2FA security.",
+    "unit": 5,
+    "title": "Lesson 42"
+  },
+  "43": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Remove oversharing from a profile",
+        "groups": [
+          "Private",
+          "Okay to share"
+        ],
+        "items": [
+          {
+            "label": "Full birth date and home address",
+            "answer": "Private",
+            "reason": "Too identifying"
+          },
+          {
+            "label": "Photo of the front and back of a payment card",
+            "answer": "Private",
+            "reason": "Sensitive financial details"
+          },
+          {
+            "label": "Favorite hobby",
+            "answer": "Okay to share",
+            "reason": "Still check overall privacy"
+          },
+          {
+            "label": "One-time security code",
+            "answer": "Private",
+            "reason": "Never share"
+          },
+          {
+            "label": "Favorite color",
+            "answer": "Okay to share",
+            "reason": "Generally low risk"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "scenario",
+        "title": "Lost card timeline",
+        "prompt": "Your debit card is missing. What is the first safe action?",
+        "choices": [
+          {
+            "label": "Lock it if possible and notify the issuer promptly",
+            "outcome": "Prompt reporting can reduce unauthorized use.",
+            "good": true
+          },
+          {
+            "label": "Wait several weeks to see if it returns",
+            "outcome": "Reporting timing affects protections.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      },
+      {
+        "type": "form",
+        "title": "Submit a mock dispute",
+        "fields": [
+          {
+            "label": "Fictional transaction description",
+            "name": "merchant",
+            "kind": "text",
+            "placeholder": "Unrecognized online charge"
+          },
+          {
+            "label": "Amount ($)",
+            "name": "amount",
+            "kind": "number",
+            "min": 1,
+            "max": 500,
+            "value": 35
+          },
+          {
+            "label": "Reason",
+            "name": "reason",
+            "kind": "select",
+            "options": [
+              "Not authorized",
+              "Duplicate charge",
+              "Item not received"
+            ]
+          }
+        ],
+        "hint": "This is only practice; no actual bank dispute is sent."
+      }
+    ],
+    "original_practice": "Identify oversharing risks in an online profile, run a card loss reporting timeline sim, and submit a dispute claim.",
+    "unit": 5,
+    "title": "Lesson 43"
+  },
+  "44": {
+    "tasks": [
+      {
+        "type": "sort",
+        "title": "Sort assets by typical risk",
+        "groups": [
+          "Lower",
+          "Higher"
+        ],
+        "items": [
+          {
+            "label": "Short-term government securities",
+            "answer": "Lower",
+            "reason": "Generally lower price volatility, not risk free"
+          },
+          {
+            "label": "One speculative company stock",
+            "answer": "Higher",
+            "reason": "Concentration increases risk"
+          },
+          {
+            "label": "Diversified investment-grade bond fund",
+            "answer": "Lower",
+            "reason": "Lower typical volatility than concentrated stocks"
+          },
+          {
+            "label": "Single newly launched company stock",
+            "answer": "Higher",
+            "reason": "Business-specific risk"
+          }
+        ],
+        "hint": "Classify each card and discover the consequence."
+      },
+      {
+        "type": "calculator",
+        "title": "Follow two fictional companies",
+        "model": "market_cycle",
+        "controls": [
+          {
+            "key": "good",
+            "label": "Positive-cycle stock change (%)",
+            "min": 0,
+            "max": 40,
+            "value": 20,
+            "step": 5
+          },
+          {
+            "key": "bad",
+            "label": "Negative-cycle stock decline (%)",
+            "min": 0,
+            "max": 50,
+            "value": 30,
+            "step": 5
+          }
+        ],
+        "hint": "Compare a fictional $100 position in two different business cycles. Not market forecasts."
+      }
+    ],
+    "original_practice": "Categorize assets by risk level and follow two fictional companies through positive and negative business cycles.",
+    "unit": 5,
+    "title": "Lesson 44"
+  },
+  "45": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Concentrated versus diversified drop",
+        "model": "portfolio",
+        "controls": [
+          {
+            "key": "drop",
+            "label": "Single company decline (%)",
+            "min": 5,
+            "max": 70,
+            "value": 40,
+            "step": 5
+          },
+          {
+            "key": "indexdrop",
+            "label": "Diversified index decline (%)",
+            "min": 0,
+            "max": 40,
+            "value": 15,
+            "step": 5
+          }
+        ],
+        "hint": "Explore a fictional downturn; diversification reduces company-specific risk but does not remove market risk."
+      },
+      {
+        "type": "scenario",
+        "title": "React to a downturn",
+        "prompt": "Your long-term diversified investment loses value this month.",
+        "choices": [
+          {
+            "label": "Review your time horizon and risk rather than panic-trading",
+            "outcome": "A plan can help you avoid emotion-driven decisions.",
+            "good": true
+          },
+          {
+            "label": "Assume it can never recover or change",
+            "outcome": "Markets can both rise and fall; outcomes are uncertain.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Compare a single-stock portfolio vs. a diversified index fund during a simulated market drop.",
+    "unit": 5,
+    "title": "Lesson 45"
+  },
+  "46": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Start retirement savings at 18 or 28",
+        "model": "retirement",
+        "controls": [
+          {
+            "key": "monthly",
+            "label": "Monthly contribution ($)",
+            "min": 10,
+            "max": 300,
+            "value": 50,
+            "step": 10
+          },
+          {
+            "key": "rate",
+            "label": "Hypothetical yearly return (%)",
+            "min": 0,
+            "max": 10,
+            "value": 6,
+            "step": 1
+          }
+        ],
+        "hint": "Compare contributing from ages 18–65 versus 28–65. A constant return is for illustration only."
+      },
+      {
+        "type": "scenario",
+        "title": "Teen retirement accounts",
+        "prompt": "A teen has earned income from a job.",
+        "choices": [
+          {
+            "label": "Check qualified account eligibility and earned-income contribution limits",
+            "outcome": "Individual circumstances and annual IRS rules matter.",
+            "good": true
+          },
+          {
+            "label": "Assume anyone can contribute unlimited money",
+            "outcome": "Contributions have rules and limits.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Compare total wealth outcomes when starting retirement contributions at age 18 vs. age 28.",
+    "unit": 5,
+    "title": "Lesson 46"
+  },
+  "47": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Compare insurance deductibles",
+        "model": "insurance",
+        "controls": [
+          {
+            "key": "loss",
+            "label": "Covered loss ($)",
+            "min": 100,
+            "max": 5000,
+            "value": 1800,
+            "step": 100
+          },
+          {
+            "key": "deductible",
+            "label": "Policy deductible ($)",
+            "min": 0,
+            "max": 2000,
+            "value": 500,
+            "step": 100
+          },
+          {
+            "key": "limit",
+            "label": "Coverage limit ($)",
+            "min": 500,
+            "max": 5000,
+            "value": 3000,
+            "step": 100
+          }
+        ],
+        "hint": "Explore out-of-pocket and insurer-covered amounts for a fictional covered loss. Policy exclusions and premiums are not included."
+      },
+      {
+        "type": "scenario",
+        "title": "Deductible trade-off",
+        "prompt": "A cheaper monthly premium comes with a much higher deductible.",
+        "choices": [
+          {
+            "label": "Consider if you could pay that deductible after an emergency",
+            "outcome": "A premium saving may require a larger emergency cushion.",
+            "good": true
+          },
+          {
+            "label": "Only look at the monthly premium",
+            "outcome": "Out-of-pocket costs matter too.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Select deductibles and coverage limits for insurance policies following a simulated mishap.",
+    "unit": 5,
+    "title": "Lesson 47"
+  },
+  "48": {
+    "tasks": [
+      {
+        "type": "calculator",
+        "title": "Compare two fictional college paths",
+        "model": "college",
+        "controls": [
+          {
+            "key": "tuition",
+            "label": "Yearly tuition option A ($)",
+            "min": 1000,
+            "max": 20000,
+            "value": 6000,
+            "step": 500
+          },
+          {
+            "key": "aid",
+            "label": "Yearly grants/scholarships ($)",
+            "min": 0,
+            "max": 15000,
+            "value": 2500,
+            "step": 500
+          },
+          {
+            "key": "living",
+            "label": "Yearly living costs ($)",
+            "min": 3000,
+            "max": 20000,
+            "value": 8500,
+            "step": 500
+          }
+        ],
+        "hint": "Calculate a four-year illustrative net cost and compare option B at $12,000 tuition, $3,000 aid and $8,000 living per year."
+      },
+      {
+        "type": "allocate",
+        "title": "Build a first-apartment monthly budget",
+        "total": 1800,
+        "fields": [
+          {
+            "name": "Rent",
+            "value": 900
+          },
+          {
+            "name": "Utilities",
+            "value": 140
+          },
+          {
+            "name": "Groceries",
+            "value": 260
+          },
+          {
+            "name": "Transportation",
+            "value": 200
+          },
+          {
+            "name": "Savings & other",
+            "value": 300
+          }
+        ],
+        "minimum": {},
+        "hint": "Allocate a fictional $1,800 take-home budget. Deposits and move-in costs are additional up-front expenses."
+      }
+    ],
+    "original_practice": "Compare total costs for two college paths and build a monthly budget for a first apartment.",
+    "unit": 5,
+    "title": "Lesson 48"
+  },
+  "49": {
+    "tasks": [
+      {
+        "type": "allocate",
+        "title": "Giving and financial wellbeing",
+        "total": 300,
+        "fields": [
+          {
+            "name": "Essentials",
+            "value": 170
+          },
+          {
+            "name": "Savings",
+            "value": 80
+          },
+          {
+            "name": "Giving",
+            "value": 20
+          },
+          {
+            "name": "Other goals",
+            "value": 30
+          }
+        ],
+        "minimum": {},
+        "hint": "Keep necessities and savings funded while choosing a giving amount aligned with your own values."
+      },
+      {
+        "type": "scenario",
+        "title": "Compare causes thoughtfully",
+        "prompt": "You want to donate a small amount to a cause you care about.",
+        "choices": [
+          {
+            "label": "Check that the organization is legitimate and fits your values",
+            "outcome": "Plan giving along with other obligations.",
+            "good": true
+          },
+          {
+            "label": "Donate only because of a pressure message",
+            "outcome": "A thoughtful giving decision is your choice.",
+            "good": false
+          }
+        ],
+        "hint": "Select the choice and see its effect."
+      }
+    ],
+    "original_practice": "Set a monthly giving plan in the sim while keeping savings and living expenses fully funded.",
+    "unit": 5,
+    "title": "Lesson 49"
+  },
+  "50": {
+    "tasks": [
+      {
+        "type": "journey",
+        "title": "Your first full year on your own",
+        "starting": {
+          "cash": 200,
+          "savings": 75,
+          "debt": 40
+        },
+        "events": [
+          {
+            "title": "January — First paycheck",
+            "description": "You earn $420 and need to plan taxes and basics.",
+            "choices": [
+              {
+                "label": "Reserve a cushion and pay needs",
+                "cash": 230,
+                "savings": 100,
+                "debt": 0,
+                "note": "Started with a plan."
+              },
+              {
+                "label": "Spend mostly on entertainment",
+                "cash": 70,
+                "savings": 0,
+                "debt": 0,
+                "note": "Little reserved."
+              }
+            ]
+          },
+          {
+            "title": "February — Bank fees",
+            "description": "You see an avoidable $8 fee.",
+            "choices": [
+              {
+                "label": "Switch eligible settings",
+                "cash": 0,
+                "savings": 0,
+                "debt": 0,
+                "note": "Future fees reduced."
+              },
+              {
+                "label": "Ignore it",
+                "cash": -8,
+                "savings": 0,
+                "debt": 0,
+                "note": "Small fees add up."
+              }
+            ]
+          },
+          {
+            "title": "March — Budget review",
+            "description": "Groceries cost more than expected.",
+            "choices": [
+              {
+                "label": "Rebalance wants and needs",
+                "cash": -30,
+                "savings": 0,
+                "debt": 0,
+                "note": "Adapted spending."
+              },
+              {
+                "label": "Use credit for all extras",
+                "cash": 10,
+                "savings": 0,
+                "debt": 60,
+                "note": "Debt increased."
+              }
+            ]
+          },
+          {
+            "title": "April — Savings milestone",
+            "description": "You receive $75 from a gig.",
+            "choices": [
+              {
+                "label": "Save $50",
+                "cash": 25,
+                "savings": 50,
+                "debt": 0,
+                "note": "Emergency goal progress."
+              },
+              {
+                "label": "Spend the whole amount",
+                "cash": 75,
+                "savings": 0,
+                "debt": 0,
+                "note": "Savings unchanged."
+              }
+            ]
+          },
+          {
+            "title": "May — Scam attempt",
+            "description": "A fake bank text requests your login.",
+            "choices": [
+              {
+                "label": "Verify via your official app",
+                "cash": 0,
+                "savings": 0,
+                "debt": 0,
+                "note": "Protected your account."
+              },
+              {
+                "label": "Follow the suspicious link",
+                "cash": -50,
+                "savings": 0,
+                "debt": 0,
+                "note": "Potential financial loss, simulated."
+              }
+            ]
+          },
+          {
+            "title": "June — Credit bill",
+            "description": "Your mock credit-card statement is due.",
+            "choices": [
+              {
+                "label": "Pay the balance",
+                "cash": -55,
+                "savings": 0,
+                "debt": -35,
+                "note": "Debt drops."
+              },
+              {
+                "label": "Pay only $10",
+                "cash": -10,
+                "savings": 0,
+                "debt": -5,
+                "note": "Balance remains."
+              }
+            ]
+          },
+          {
+            "title": "July — Summer income",
+            "description": "A summer job brings in $500.",
+            "choices": [
+              {
+                "label": "Plan spending and save $160",
+                "cash": 240,
+                "savings": 160,
+                "debt": 0,
+                "note": "Goals advanced."
+              },
+              {
+                "label": "Spend on unplanned upgrades",
+                "cash": 100,
+                "savings": 0,
+                "debt": 0,
+                "note": "Less saved."
+              }
+            ]
+          },
+          {
+            "title": "August — Surprise repair",
+            "description": "A broken laptop costs $90.",
+            "choices": [
+              {
+                "label": "Use emergency savings",
+                "cash": 0,
+                "savings": -90,
+                "debt": 0,
+                "note": "Cushion works for surprises."
+              },
+              {
+                "label": "Put it on credit",
+                "cash": 0,
+                "savings": 0,
+                "debt": 90,
+                "note": "Added debt."
+              }
+            ]
+          },
+          {
+            "title": "September — Investment lesson",
+            "description": "Market prices fluctuate.",
+            "choices": [
+              {
+                "label": "Compare risk and time horizon before choosing",
+                "cash": 0,
+                "savings": 0,
+                "debt": 0,
+                "note": "Education over speculation."
+              },
+              {
+                "label": "Treat a stock tip as a guaranteed gain",
+                "cash": -30,
+                "savings": 0,
+                "debt": 0,
+                "note": "Market outcomes are uncertain."
+              }
+            ]
+          },
+          {
+            "title": "October — Rent planning",
+            "description": "You need to review housing expenses.",
+            "choices": [
+              {
+                "label": "Review your budget before signing",
+                "cash": -30,
+                "savings": 0,
+                "debt": 0,
+                "note": "Planned ahead."
+              },
+              {
+                "label": "Ignore recurring costs",
+                "cash": -70,
+                "savings": 0,
+                "debt": 0,
+                "note": "Unplanned expenses reduce cash."
+              }
+            ]
+          },
+          {
+            "title": "November — Giving",
+            "description": "You want to support a community cause.",
+            "choices": [
+              {
+                "label": "Give $15 while protecting needs",
+                "cash": -15,
+                "savings": 0,
+                "debt": 0,
+                "note": "Balanced generosity."
+              },
+              {
+                "label": "Give more than you can afford",
+                "cash": -100,
+                "savings": 0,
+                "debt": 0,
+                "note": "Generosity still needs a budget."
+              }
+            ]
+          },
+          {
+            "title": "December — Year-end review",
+            "description": "It is time to compare the year to your goals.",
+            "choices": [
+              {
+                "label": "Review cash, debt, taxes and savings",
+                "cash": 0,
+                "savings": 40,
+                "debt": 0,
+                "note": "A clear picture helps next-year decisions."
+              },
+              {
+                "label": "Avoid looking at balances",
+                "cash": 0,
+                "savings": 0,
+                "debt": 0,
+                "note": "You missed a chance to learn."
+              }
+            ]
+          }
+        ],
+        "hint": "Complete all 12 fictional months. Watch cash, savings, and debt respond to your decisions. This capstone never touches real accounts."
+      }
+    ],
+    "original_practice": "Complete a full 1-year simulation covering a job, taxes, accounts, budgeting, credit, scam defense, and emergencies to earn your course certificate.",
+    "unit": 5,
+    "title": "Lesson 50"
+  }
+}

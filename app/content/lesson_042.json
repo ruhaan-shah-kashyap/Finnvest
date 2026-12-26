@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains P2P payment traps, strong passphrases, password managers, and two-factor authentication (2FA) setup. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Watch P2P payment scams",
+      "body": "A payment screenshot can be faked and a claimed overpayment may not have happened. Verify transactions within the actual app and avoid sending a new payment to someone claiming an error.",
+      "takeaway": "Payment notices should be verified inside the real app."
+    },
+    {
+      "heading": "Build strong passphrases",
+      "body": "A long, unique passphrase is harder to guess than a short, predictable password. Password managers can help create and remember unique credentials for different sites.",
+      "takeaway": "Use long, unique credentials for important accounts."
+    },
+    {
+      "heading": "Add two-factor authentication",
+      "body": "Two-factor authentication adds a second check beyond a password, such as an authenticator code or security key. It reduces certain account takeover risks, although no security measure is perfect.",
+      "takeaway": "2FA adds protection beyond the password."
+    }
+  ],
+  "example": "A student uses a long unique account passphrase and an authenticator app. When an unfamiliar caller asks for the login code, the student refuses and checks account alerts directly.",
+  "practice": "Handle three P2P scam scenarios, rate password strengths, and set up simulated 2FA security.",
+  "summary": "Payment notices should be verified inside the real app. 2FA adds protection beyond the password.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "What should you do with a one-time account verification code requested by a stranger?",
+      "choices": [
+        "Post it publicly to prove identity.",
+        "Send it because it expires quickly.",
+        "Reuse it as your password.",
+        "Do not share it; use only the official login flow you started."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Do not share it; use only the official login flow you started."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Watch P2P payment scams”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Use long, unique credentials for important accounts.",
+        "2FA adds protection beyond the password.",
+        "Payment notices should be verified inside the real app."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Payment notices should be verified inside the real app."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Add two-factor authentication”?",
+      "choices": [
+        "Use long, unique credentials for important accounts.",
+        "2FA adds protection beyond the password.",
+        "Payment notices should be verified inside the real app.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: 2FA adds protection beyond the password."
+    }
+  ]
+}

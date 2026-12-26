@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: finnvest
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1 --proxy-headers --forwarded-allow-ips="*"
+    healthCheckPath: /livez
+    envVars:
+      - key: FINNVEST_ENV
+        value: prod
+      - key: FINNVEST_SECRET
+        generateValue: true
+      - key: FINNVEST_CHAT
+        value: "off"
+      - key: FINNVEST_PUBLIC_URL
+        value: https://www.finnvest.net
+      - key: FINNVEST_GA_ID
+        value: G-HN6QD08ZXT
+      - key: FINNVEST_DB
+        sync: false
+      - key: FINNVEST_SMTP_PASSWORD
+        sync: false

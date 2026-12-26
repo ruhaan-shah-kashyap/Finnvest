@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Budgeting with uneven pay (gigs, seasonal work), overcoming sales psychology, FOMO, and impulse spending triggers. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Plan around low-income months",
+      "body": "Gig pay and seasonal work can swing from month to month. Build essential spending around a conservative estimate rather than the best month you remember, and consider saving extra during high-income months.",
+      "takeaway": "Budget essentials using a cautious income estimate."
+    },
+    {
+      "heading": "Prepare for budget busters",
+      "body": "Unexpected expenses can interrupt your plan. Keep some flexibility and a starter emergency fund instead of assuming every month will go exactly as forecast.",
+      "takeaway": "Leave a cushion for changes and surprises."
+    },
+    {
+      "heading": "Resist spending triggers",
+      "body": "A sale only saves money if the purchase fits your needs and plan. Limited-time offers, FOMO and comparison with friends can push you to spend money you do not have to spare.",
+      "takeaway": "A discount is not a reason to abandon your budget."
+    }
+  ],
+  "example": "A student earns $150, $90 and $180 across three months. Building a $175 monthly essentials budget would be risky because the $90 month could not cover it.",
+  "practice": "Build a budget for a month with fluctuating income and respond to five tempting advertising traps with coach feedback.",
+  "summary": "Budget essentials using a cautious income estimate. A discount is not a reason to abandon your budget.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Your gig income changes each month. What is the safer way to budget essential bills?",
+      "choices": [
+        "Budget using your highest-ever month.",
+        "Spend as soon as any payment arrives.",
+        "Assume all ads promise free money.",
+        "Use a conservative income estimate and save extra in stronger months."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Use a conservative income estimate and save extra in stronger months."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Plan around low-income months”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Budget essentials using a cautious income estimate.",
+        "Leave a cushion for changes and surprises.",
+        "A discount is not a reason to abandon your budget."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Budget essentials using a cautious income estimate."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Resist spending triggers”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Budget essentials using a cautious income estimate.",
+        "Leave a cushion for changes and surprises.",
+        "A discount is not a reason to abandon your budget."
+      ],
+      "answer": 3,
+      "explanation": "Correct: A discount is not a reason to abandon your budget."
+    }
+  ]
+}

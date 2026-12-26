@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Investing fundamentals, risk vs. return, stock ownership vs. bond lending, and market fluctuations (educational only). Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Why people invest",
+      "body": "Investing uses money to buy assets with the possibility of future growth or income, but asset prices can fall. Investing is different from keeping cash ready for near-term essentials.",
+      "takeaway": "Investment returns are uncertain; losses are possible."
+    },
+    {
+      "heading": "Stocks versus bonds",
+      "body": "A stock represents ownership in a company and its value can rise or fall with company results and market expectations. A bond typically represents lending to an issuer in exchange for promised payments, but bonds also have risks.",
+      "takeaway": "Stocks represent ownership; bonds represent lending."
+    },
+    {
+      "heading": "Match goals with risk",
+      "body": "Time horizon and ability to tolerate losses matter when learning about investment choices. Diversification can reduce some risk but does not guarantee profits or eliminate market-wide losses.",
+      "takeaway": "Understand the risks before selecting any investment."
+    }
+  ],
+  "example": "In a fictional simulation, buying one share of Nova Tech makes you a tiny owner. Buying a fictional bond fund is different: it represents exposure to debt instruments rather than direct company ownership.",
+  "practice": "Categorize assets by risk level and follow two fictional companies through positive and negative business cycles.",
+  "summary": "Investment returns are uncertain; losses are possible. Understand the risks before selecting any investment.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Which description is most accurate?",
+      "choices": [
+        "Stocks guarantee interest and never drop.",
+        "Stocks represent ownership and bonds generally represent lending.",
+        "Bonds always double in value.",
+        "All investments are federally insured deposits."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Stocks represent ownership and bonds generally represent lending."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Why people invest”?",
+      "choices": [
+        "Understand the risks before selecting any investment.",
+        "Stocks represent ownership; bonds represent lending.",
+        "Skip checking the details, because every option works the same way.",
+        "Investment returns are uncertain; losses are possible."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Investment returns are uncertain; losses are possible."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Match goals with risk”?",
+      "choices": [
+        "Understand the risks before selecting any investment.",
+        "Skip checking the details, because every option works the same way.",
+        "Investment returns are uncertain; losses are possible.",
+        "Stocks represent ownership; bonds represent lending."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Understand the risks before selecting any investment."
+    }
+  ]
+}

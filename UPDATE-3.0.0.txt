@@ -1,0 +1,4 @@
+FINNVEST 3.0.0 — CUMULATIVE RELEASE CANDIDATE
+Includes milestone changes 2.9.3 through 2.9.9 and all previous overlay fixes.
+See ROADMAP-3.0.md for the milestone ledger and RELEASE-VALIDATION.md for
+the precise passed and blocked checks. Original media is unchanged.

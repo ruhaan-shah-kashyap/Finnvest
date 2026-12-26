@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Jobs, freelancing, work permits/age rules, and basic business economics (revenue, expenses,and profit). Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Compare earning options",
+      "body": "Depending on age, location and circumstances, teens may earn from permitted jobs, small service projects or selling products. Laws and permits can apply, so confirm local rules with a trusted adult or official source.",
+      "takeaway": "Choose age-appropriate work and check the applicable rules."
+    },
+    {
+      "heading": "Revenue, expenses and profit",
+      "body": "Revenue is what customers pay. Costs include supplies, materials, transport and platform fees. Profit is what remains after costs; do not confuse total sales with take-home earnings.",
+      "takeaway": "Profit equals sales minus business expenses."
+    },
+    {
+      "heading": "Price a small project",
+      "body": "Estimate costs per item, decide the profit you hope to make and check whether customers would consider the price reasonable. If costs change, the same selling price may produce less profit.",
+      "takeaway": "Price enough above total costs to meet your profit goal."
+    }
+  ],
+  "example": "A student sells custom bookmarks for $5 each, using $2 in materials per bookmark. Selling ten yields $50 revenue, $20 direct costs and $30 profit before other expenses.",
+  "practice": "Match income options to age requirements and price a product to hit a specific profit target.",
+  "summary": "Choose age-appropriate work and check the applicable rules. Price enough above total costs to meet your profit goal.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A craft costs $4 to make. You want $3 profit per item before other expenses. What sale price meets that goal?",
+      "choices": [
+        "$3",
+        "$12",
+        "$4",
+        "$7"
+      ],
+      "answer": 3,
+      "explanation": "Correct: $7"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Compare earning options”?",
+      "choices": [
+        "Price enough above total costs to meet your profit goal.",
+        "Profit equals sales minus business expenses.",
+        "Skip checking the details, because every option works the same way.",
+        "Choose age-appropriate work and check the applicable rules."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Choose age-appropriate work and check the applicable rules."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Price a small project”?",
+      "choices": [
+        "Price enough above total costs to meet your profit goal.",
+        "Skip checking the details, because every option works the same way.",
+        "Profit equals sales minus business expenses.",
+        "Choose age-appropriate work and check the applicable rules."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Price enough above total costs to meet your profit goal."
+    }
+  ]
+}

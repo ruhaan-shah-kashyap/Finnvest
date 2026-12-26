@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains APR, grace periods, paying in full to avoid interest, and how minimum payments prolong debt repayment. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "APR expresses borrowing cost",
+      "body": "Annual percentage rate (APR) is a measure of the annualized interest rate for borrowing. The interest charged depends on balance, timing, the card agreement and whether a promotional rate or grace period applies.",
+      "takeaway": "APR helps describe borrowing cost; it is not a monthly flat fee."
+    },
+    {
+      "heading": "Paying in full matters",
+      "body": "Many credit cards offer a grace period on eligible purchases when required conditions are met. Paying the statement balance in full on time can help avoid purchase interest; carrying a balance can change that.",
+      "takeaway": "Paying in full can prevent eligible purchase interest."
+    },
+    {
+      "heading": "The minimum-payment trap",
+      "body": "Minimum payments can keep an account current but stretch repayment over many months and increase total interest. If possible, compare the long-term cost with paying more than the minimum.",
+      "takeaway": "Smaller payments often increase payoff time and interest cost."
+    }
+  ],
+  "example": "Two people each owe $500 on a sample card. One pays the statement balance by the due date under grace-period conditions, while the other repeatedly pays only the minimum and may accrue additional interest.",
+  "practice": "Compare paying a $500 balance in full vs. paying the minimum balance using a payoff calculator slider.",
+  "summary": "APR helps describe borrowing cost; it is not a monthly flat fee. Smaller payments often increase payoff time and interest cost.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Which action usually reduces credit-card interest cost most effectively?",
+      "choices": [
+        "Make only the minimum forever.",
+        "Borrow more to meet the minimum.",
+        "Pay the full statement balance on time when the grace period applies.",
+        "Ignore monthly statements."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Pay the full statement balance on time when the grace period applies."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “APR expresses borrowing cost”?",
+      "choices": [
+        "Smaller payments often increase payoff time and interest cost.",
+        "APR helps describe borrowing cost; it is not a monthly flat fee.",
+        "Skip checking the details, because every option works the same way.",
+        "Paying in full can prevent eligible purchase interest."
+      ],
+      "answer": 1,
+      "explanation": "Correct: APR helps describe borrowing cost; it is not a monthly flat fee."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “The minimum-payment trap”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "APR helps describe borrowing cost; it is not a monthly flat fee.",
+        "Smaller payments often increase payoff time and interest cost.",
+        "Paying in full can prevent eligible purchase interest."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Smaller payments often increase payoff time and interest cost."
+    }
+  ]
+}

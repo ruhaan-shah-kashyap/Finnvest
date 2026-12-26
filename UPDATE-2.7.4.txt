@@ -1,0 +1,19 @@
+Finnvest 2.7.4 — Open-book assessments
+
+Install: stop the older server (Control+C), extract this update, and run
+  /bin/bash ./APPLY-UPDATE-MAC.command
+from the extracted update folder. The installer copies your newest existing Finnvest
+2.7.3 / 2.7.2 / 2.7.1 / 2.7.0 / 2.6.2 folder to Finnvest-2.7.4.
+If it cannot find the original, pass its extracted folder path as the first argument.
+Then run /bin/zsh -f ./RUN-FINNVEST-MAC.command from Finnvest-2.7.4.
+Visit http://127.0.0.1:8001/play and refresh the page.
+
+Both learning tracks and previews have an article/notes reference panel during
+learning and assessment. Child interactive practice also has the panel. Notes stay
+in browser memory during the lesson session and retries; they are not uploaded or
+saved across reloads or sign-out. All 53 available adult lessons now have ten actual
+multiple-choice or yes/no questions (530 total), with server grading and explanations.
+The original 50 child lessons and their existing questions are unchanged. The 22
+adult lessons missing teaching content remain locked. The adult 8/10 threshold and
+case-study notes requirement are retained. Confirm Password and mandatory immediate
+Adult/Kid selection are preserved. Includes prior adult videos and code updates.

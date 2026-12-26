@@ -1,0 +1,9 @@
+Finnvest 2.9.1 — original-media preservation and quality fixes
+- Removed generated recap media and recap-specific UI, APIs, and metadata from this release.
+- Verified all 48 originally supplied adult MP4s and the video map against the original 2.7.6 upload, byte-for-byte. No extra videos or media editing.
+- Installer preserves all existing owner video files, including empty files or symbolic media links; only adds missing original archived files. When upgrading 2.9.0, exact generated-recap hashes identify files that can be removed from the new staged copy. Altered files and the original installation are unchanged.
+- API client validates request paths and supplies structured errors, reads empty success responses, and clears request timeouts.
+- Assessment notes validate response data, guard draft changes during asynchronous loads, provide saving status, and avoid double confirmation when clearing.
+- Retained other 2.9.0 educational and engineering improvements.
+- Added archive fingerprint verification and API behavior tests. Existing and new isolated tests passed.
+- Original base modules and assets are still required, full app integration and visual tests pending.

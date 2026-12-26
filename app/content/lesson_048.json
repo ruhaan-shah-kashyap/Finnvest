@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Tuition, aid/scholarships, federal vs. private loans, renting an apartment, security deposits,leases, and utilities. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Compare total education costs",
+      "body": "College cost includes more than tuition: books, transport, housing and fees also matter. Compare grants, scholarships, savings and any borrowing needed to estimate the real gap.",
+      "takeaway": "Compare the full cost after available aid, not tuition alone."
+    },
+    {
+      "heading": "Understand loan differences",
+      "body": "Student loans can have different rates, protections and repayment terms. In the United States, federal and private student loans can differ significantly; current terms must be checked before making real decisions.",
+      "takeaway": "Loan type and repayment rules change the total cost."
+    },
+    {
+      "heading": "Plan for independent living",
+      "body": "Renting often involves upfront deposits, monthly rent, utilities and other recurring bills. Read the lease, understand what is included and plan for setup costs as well as monthly payments.",
+      "takeaway": "A first apartment needs both startup and monthly budgets."
+    }
+  ],
+  "example": "A sample college charges $4,000 tuition and $1,000 for books and fees, with a $2,000 grant. Ignoring living and travel costs, the remaining cost is $3,000.",
+  "practice": "Compare total costs for two college paths and build a monthly budget for a first apartment.",
+  "summary": "Compare the full cost after available aid, not tuition alone. A first apartment needs both startup and monthly budgets.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Tuition and required costs total $6,000, and grants cover $2,500. What remains before other assistance?",
+      "choices": [
+        "$6,000",
+        "$2,500",
+        "$3,500",
+        "$8,500"
+      ],
+      "answer": 2,
+      "explanation": "Correct: $3,500"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Compare total education costs”?",
+      "choices": [
+        "Compare the full cost after available aid, not tuition alone.",
+        "Loan type and repayment rules change the total cost.",
+        "A first apartment needs both startup and monthly budgets.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Compare the full cost after available aid, not tuition alone."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Plan for independent living”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "A first apartment needs both startup and monthly budgets.",
+        "Compare the full cost after available aid, not tuition alone.",
+        "Loan type and repayment rules change the total cost."
+      ],
+      "answer": 1,
+      "explanation": "Correct: A first apartment needs both startup and monthly budgets."
+    }
+  ]
+}

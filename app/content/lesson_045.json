@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Portfolio diversification, index funds, low fee importance, time horizon, and coping with market drops. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Why diversification helps",
+      "body": "A portfolio holding several types of assets or companies is less dependent on a single business outcome. Concentration in one company can make one bad event affect a large share of your money.",
+      "takeaway": "Diversification reduces reliance on one investment."
+    },
+    {
+      "heading": "Index funds and costs",
+      "body": "An index fund aims to track a set of investments based on a market index. Fund fees reduce what investors keep, so comparing costs and fund strategy matters; index funds still fluctuate in value.",
+      "takeaway": "An index fund spreads exposure, but still carries risk and fees."
+    },
+    {
+      "heading": "Prepare for market cycles",
+      "body": "Markets can rise and fall for many reasons. Short-term price drops do not by themselves reveal what will happen next. A plan should match time horizon and risk tolerance instead of depending on perfect timing.",
+      "takeaway": "Do not confuse short-term swings with guaranteed future returns."
+    }
+  ],
+  "example": "In a fictional downturn, one company falls sharply after disappointing news. A diversified fund may be affected less by that company alone, though the entire fund can still lose value.",
+  "practice": "Compare a single-stock portfolio vs. a diversified index fund during a simulated market drop.",
+  "summary": "Diversification reduces reliance on one investment. Do not confuse short-term swings with guaranteed future returns.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Why can a diversified portfolio be less dependent on one company’s results?",
+      "choices": [
+        "It spreads money across multiple holdings.",
+        "It only owns a single stock.",
+        "Every holding has a guaranteed profit.",
+        "It removes all market risk."
+      ],
+      "answer": 0,
+      "explanation": "Correct: It spreads money across multiple holdings."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Why diversification helps”?",
+      "choices": [
+        "Do not confuse short-term swings with guaranteed future returns.",
+        "Skip checking the details, because every option works the same way.",
+        "An index fund spreads exposure, but still carries risk and fees.",
+        "Diversification reduces reliance on one investment."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Diversification reduces reliance on one investment."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Prepare for market cycles”?",
+      "choices": [
+        "Do not confuse short-term swings with guaranteed future returns.",
+        "Skip checking the details, because every option works the same way.",
+        "Diversification reduces reliance on one investment.",
+        "An index fund spreads exposure, but still carries risk and fees."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Do not confuse short-term swings with guaranteed future returns."
+    }
+  ]
+}

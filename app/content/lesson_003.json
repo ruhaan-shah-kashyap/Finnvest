@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Allowance, gifts, jobs, side hustles, and businesses. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Different income sources",
+      "body": "Income is money received. Teens may receive allowance or gifts, and eligible students may earn wages from jobs, freelancing or selling goods. Jobs and business activities have different responsibilities and local age rules.",
+      "takeaway": "Income may come from wages, gifts or small projects."
+    },
+    {
+      "heading": "Revenue is not profit",
+      "body": "A small business can receive sales revenue but still have costs such as materials, fees and transport. Profit is revenue minus expenses; earnings are not the same as the total cash collected from customers.",
+      "takeaway": "Business profit equals revenue minus costs."
+    },
+    {
+      "heading": "Compare dependable and irregular pay",
+      "body": "A fixed weekly allowance is predictable. Babysitting or selling crafts may vary from month to month. Budget essentials around dependable income, and avoid counting money before it arrives.",
+      "takeaway": "Plan essentials using income you can reasonably expect."
+    }
+  ],
+  "example": "If you sell ten bracelets for $8 each, revenue is $80. If beads and packaging cost $30, the project earns $50 before any additional expenses or taxes.",
+  "practice": "Choose income sources for a fictional teen and compare monthly totals.",
+  "summary": "Income may come from wages, gifts or small projects. Plan essentials using income you can reasonably expect.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A student earns $70 selling crafts but pays $25 for supplies. What is their profit before other costs?",
+      "choices": [
+        "$25",
+        "$45",
+        "$95",
+        "$70"
+      ],
+      "answer": 1,
+      "explanation": "Correct: $45"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Different income sources”?",
+      "choices": [
+        "Business profit equals revenue minus costs.",
+        "Income may come from wages, gifts or small projects.",
+        "Skip checking the details, because every option works the same way.",
+        "Plan essentials using income you can reasonably expect."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Income may come from wages, gifts or small projects."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Compare dependable and irregular pay”?",
+      "choices": [
+        "Income may come from wages, gifts or small projects.",
+        "Business profit equals revenue minus costs.",
+        "Skip checking the details, because every option works the same way.",
+        "Plan essentials using income you can reasonably expect."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Plan essentials using income you can reasonably expect."
+    }
+  ]
+}

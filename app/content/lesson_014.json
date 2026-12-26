@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Contactless tap-to-pay, tokenization, subscription free-trial conversions, and how to cancel recurring billing. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Contactless and digital wallets",
+      "body": "Tap-to-pay and mobile wallets can use tokenization, which may replace the real card number with a payment token during a transaction. Keep device locks and account access secure.",
+      "takeaway": "Digital wallets can protect card details with tokens."
+    },
+    {
+      "heading": "Free trials can become bills",
+      "body": "A subscription’s free trial may convert into a recurring paid plan unless canceled by its deadline. Record the renewal date and look for cancellation steps before you sign up.",
+      "takeaway": "Track subscription end dates and renewal charges."
+    },
+    {
+      "heading": "Find recurring costs",
+      "body": "Search statements for repeating merchant names and small monthly charges. Cancel unwanted subscriptions through the service and check future statements to confirm billing stopped.",
+      "takeaway": "Audit recurring charges instead of ignoring small amounts."
+    }
+  ],
+  "example": "Three unused apps charge $5, $8 and $12 each month. Canceling all three saves $25 monthly, or $300 across 12 months if the charges would otherwise continue.",
+  "practice": "Compare a lost phone vs. a lost card, then find and cancel three forgotten subscriptions on a monthly statement.",
+  "summary": "Digital wallets can protect card details with tokens. Audit recurring charges instead of ignoring small amounts.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A free streaming trial renews tomorrow for $12. You do not want it. What should you do?",
+      "choices": [
+        "Delete the app icon and assume billing stops.",
+        "Send your payment password to a friend.",
+        "Ignore it because it was free when you signed up.",
+        "Cancel before renewal and save the confirmation."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Cancel before renewal and save the confirmation."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Contactless and digital wallets”?",
+      "choices": [
+        "Audit recurring charges instead of ignoring small amounts.",
+        "Track subscription end dates and renewal charges.",
+        "Skip checking the details, because every option works the same way.",
+        "Digital wallets can protect card details with tokens."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Digital wallets can protect card details with tokens."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Find recurring costs”?",
+      "choices": [
+        "Track subscription end dates and renewal charges.",
+        "Digital wallets can protect card details with tokens.",
+        "Audit recurring charges instead of ignoring small amounts.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Audit recurring charges instead of ignoring small amounts."
+    }
+  ]
+}

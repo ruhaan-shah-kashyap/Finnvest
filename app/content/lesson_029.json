@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Comparing planned vs. actual spending, finding cash leaks, and adjusting budget categories monthly. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Compare plan versus actual",
+      "body": "At the end of a month, put budgeted amounts beside what you really spent. A category over budget is a signal to understand, not an automatic failure.",
+      "takeaway": "Review the differences between planned and actual spending."
+    },
+    {
+      "heading": "Find cash leaks",
+      "body": "Repeated small purchases or forgotten subscriptions can quietly use a large share of available income. Look at patterns and decide which expenses are worth keeping.",
+      "takeaway": "Small repeated costs can explain large budget gaps."
+    },
+    {
+      "heading": "Rebalance and improve",
+      "body": "Move money between categories or adjust next month’s plan to reflect realistic expenses. Protect necessary costs and goals before increasing optional spending; write down the change so you can follow it.",
+      "takeaway": "Use each month’s data to refine the next plan."
+    }
+  ],
+  "example": "You planned $40 for snacks but spent $55. Your snacks category is $15 over; you can reduce another flexible category or set a more realistic target next month.",
+  "practice": "Review monthly ledger results against your original plan and rebalance three overspent spending categories.",
+  "summary": "Review the differences between planned and actual spending. Use each month’s data to refine the next plan.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You budgeted $30 for games but spent $45. What is the variance?",
+      "choices": [
+        "Exactly on budget.",
+        "$75 under budget.",
+        "$15 under budget.",
+        "$15 over budget."
+      ],
+      "answer": 3,
+      "explanation": "Correct: $15 over budget."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Compare plan versus actual”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Review the differences between planned and actual spending.",
+        "Small repeated costs can explain large budget gaps.",
+        "Use each month’s data to refine the next plan."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Review the differences between planned and actual spending."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Rebalance and improve”?",
+      "choices": [
+        "Small repeated costs can explain large budget gaps.",
+        "Use each month’s data to refine the next plan.",
+        "Skip checking the details, because every option works the same way.",
+        "Review the differences between planned and actual spending."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Use each month’s data to refine the next plan."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+FINNVEST 2.7.2 — USERNAME + PASSWORD, THEN ADULT OR KID
+Stop the old server with Control+C. Extract this ZIP and run:
+  cd ~/Downloads/Finnvest-2.7.2-Update
+  /bin/bash ./APPLY-UPDATE-MAC.command
+This copies your existing Finnvest 2.7.1, 2.7.0 or 2.6.2 folder into a new 2.7.2 folder. The original is preserved. If your project is elsewhere, pass its folder path to the installer. It prints the exact launch commands.
+  cd ~/Downloads/Finnvest-2.7.2
+  /bin/zsh -f ./RUN-FINNVEST-MAC.command
+IMPORTANT: Open http://127.0.0.1:8001/play (not port 8000). The different port avoids an old server and browser session. Create a fresh account using username and password only. Click Create account. The next screen must be 'Are you an adult or a kid?' Adult and Kid are the only learning-track options. Birthday/guardian checks still occur later. Existing completed accounts keep their choices. Adult materials/videos are unchanged from 2.7.1.

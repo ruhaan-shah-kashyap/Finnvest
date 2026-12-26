@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Decades-long compound growth, employer matches, Roth IRAs, and earned-income contribution rules for teens. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Time makes compounding powerful",
+      "body": "Starting long-term retirement saving earlier can allow more years for potential compound growth, even if contributions begin small. Returns are not guaranteed and future market performance is unknown.",
+      "takeaway": "More years can give compounding more opportunity."
+    },
+    {
+      "heading": "Know common account types",
+      "body": "Workplace retirement plans may offer employer contributions or matching under plan rules. A Roth IRA is a US account with particular contribution and tax rules; having an account does not mean unlimited contributions.",
+      "takeaway": "Retirement accounts have eligibility and contribution rules."
+    },
+    {
+      "heading": "Teens and earned income",
+      "body": "US retirement account rules for minors can involve earned income, custodial arrangements and annual limits. Check current official rules and seek appropriate adult or professional guidance before opening a real account.",
+      "takeaway": "Retirement contributions must follow current eligibility rules."
+    }
+  ],
+  "example": "Two fictional people each invest the same monthly amount, one starting at 18 and the other at 28. Under the same assumed return, the earlier starter gets ten additional years of potential compounding.",
+  "practice": "Compare total wealth outcomes when starting retirement contributions at age 18 vs. age 28.",
+  "summary": "More years can give compounding more opportunity. Retirement contributions must follow current eligibility rules.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Why can starting long-term savings earlier be helpful?",
+      "choices": [
+        "It eliminates all tax rules.",
+        "It prevents the account from ever losing value.",
+        "It guarantees a high return every year.",
+        "It gives money more time for potential compounding."
+      ],
+      "answer": 3,
+      "explanation": "Correct: It gives money more time for potential compounding."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Time makes compounding powerful”?",
+      "choices": [
+        "More years can give compounding more opportunity.",
+        "Retirement accounts have eligibility and contribution rules.",
+        "Skip checking the details, because every option works the same way.",
+        "Retirement contributions must follow current eligibility rules."
+      ],
+      "answer": 0,
+      "explanation": "Correct: More years can give compounding more opportunity."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Teens and earned income”?",
+      "choices": [
+        "Retirement accounts have eligibility and contribution rules.",
+        "Skip checking the details, because every option works the same way.",
+        "More years can give compounding more opportunity.",
+        "Retirement contributions must follow current eligibility rules."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Retirement contributions must follow current eligibility rules."
+    }
+  ]
+}

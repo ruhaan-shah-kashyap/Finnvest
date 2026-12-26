@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Principal, interest rates, loan terms, monthly payments, and how longer loan terms increase total interest paid. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Know principal, APR and term",
+      "body": "Principal is the amount borrowed. Interest is the cost of borrowing, while the loan term is the planned time to repay. The monthly payment and total amount repaid depend on these details and any additional fees.",
+      "takeaway": "Compare loan principal, rate, term and fees together."
+    },
+    {
+      "heading": "Longer term, different trade-offs",
+      "body": "With the same loan amount and rate, spreading payments over more months often lowers each payment but increases the total interest paid. Lower monthly costs do not automatically mean the cheaper loan.",
+      "takeaway": "A longer term can cost more overall despite smaller payments."
+    },
+    {
+      "heading": "Compare total borrowing cost",
+      "body": "Look beyond the monthly payment: add expected payments and other charges to estimate the total. Ask whether borrowing is necessary and how repayment fits essential expenses.",
+      "takeaway": "Total cost matters more than payment size alone."
+    }
+  ],
+  "example": "Two loans are each $1,000 at the same illustrative APR. A longer term may look easier monthly, yet more months of outstanding principal can raise total interest.",
+  "practice": "Use a loan calculator to compare two loan offers ($1,000 at 2-year vs. 5-year terms) to calculate total borrowing costs.",
+  "summary": "Compare loan principal, rate, term and fees together. Total cost matters more than payment size alone.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Two otherwise identical loans have 2-year and 5-year terms. Which statement is generally true?",
+      "choices": [
+        "The 2-year loan always has smaller monthly payments.",
+        "The 5-year loan often has lower monthly payments but more total interest.",
+        "The 5-year loan is always interest-free.",
+        "Term length never affects total repayment."
+      ],
+      "answer": 1,
+      "explanation": "Correct: The 5-year loan often has lower monthly payments but more total interest."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Know principal, APR and term”?",
+      "choices": [
+        "Compare loan principal, rate, term and fees together.",
+        "Total cost matters more than payment size alone.",
+        "Skip checking the details, because every option works the same way.",
+        "A longer term can cost more overall despite smaller payments."
+      ],
+      "answer": 0,
+      "explanation": "Correct: Compare loan principal, rate, term and fees together."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Compare total borrowing cost”?",
+      "choices": [
+        "A longer term can cost more overall despite smaller payments.",
+        "Skip checking the details, because every option works the same way.",
+        "Compare loan principal, rate, term and fees together.",
+        "Total cost matters more than payment size alone."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Total cost matters more than payment size alone."
+    }
+  ]
+}

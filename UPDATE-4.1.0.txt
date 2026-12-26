@@ -1,0 +1,8 @@
+Finnvest 4.1.0 — internal testing and beta preparation
+
+New Testing navigation: 16 scenarios, categorized manual observations,
+session-only state, preview and voluntary local JSON save. No telemetry.
+Local strict report aggregation and loopback installed-server smoke check.
+Navigation focus and versioned frontend assets.
+No new schema and no original video changes.
+See BETA-TEST-PLAN.md and RELEASE-VALIDATION.md.

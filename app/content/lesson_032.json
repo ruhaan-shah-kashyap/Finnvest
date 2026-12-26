@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Hourly rates vs. take-home pay, understanding gross earnings, net pay, withholding, and payroll deductions. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Gross versus net pay",
+      "body": "Gross pay is earnings before payroll deductions. Net pay is the amount received after applicable taxes and other deductions. Do not build a spending plan from gross pay if your deposit is smaller.",
+      "takeaway": "Net pay is take-home pay after deductions."
+    },
+    {
+      "heading": "Read a pay stub",
+      "body": "A pay stub commonly shows a pay period, hours, pay rate, gross amount, taxes and other deductions. Compare hours and rates with your records, and ask payroll about items you do not recognize.",
+      "takeaway": "Pay stubs explain how gross pay becomes net pay."
+    },
+    {
+      "heading": "Calculate an estimate",
+      "body": "For an illustrative paycheck, subtract all listed deductions from gross pay. Actual withholding depends on details such as forms, earnings and local law, so sample percentages are not universal.",
+      "takeaway": "Net = gross − deductions."
+    }
+  ],
+  "example": "For a practice pay stub showing $200 gross pay and $35 total deductions, net pay is $165. This is a sample, not a tax-rate promise.",
+  "practice": "Calculate net pay from a gross salary amount and locate three errors on a sample pay stub.",
+  "summary": "Net pay is take-home pay after deductions. Net = gross − deductions.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "Your sample pay stub lists $300 gross and $54 deductions. What is net pay?",
+      "choices": [
+        "$354",
+        "$54",
+        "$300",
+        "$246"
+      ],
+      "answer": 3,
+      "explanation": "Correct: $246"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Gross versus net pay”?",
+      "choices": [
+        "Pay stubs explain how gross pay becomes net pay.",
+        "Net pay is take-home pay after deductions.",
+        "Net = gross − deductions.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Net pay is take-home pay after deductions."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Calculate an estimate”?",
+      "choices": [
+        "Net pay is take-home pay after deductions.",
+        "Pay stubs explain how gross pay becomes net pay.",
+        "Net = gross − deductions.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Net = gross − deductions."
+    }
+  ]
+}

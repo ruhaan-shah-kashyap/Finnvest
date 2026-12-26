@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Budgeting as a planning tool, tracking spending habits, and organizing transactions into clear categories. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "A budget is a plan",
+      "body": "A budget maps expected income to spending, savings and other priorities. It is not a punishment: it helps you decide in advance where your money should go.",
+      "takeaway": "A budget assigns a purpose to available money."
+    },
+    {
+      "heading": "Track real transactions",
+      "body": "Write down what you spend over a representative period, including snacks, subscriptions and transportation. Group transactions into useful categories so you can see patterns rather than guessing.",
+      "takeaway": "Categories reveal where money actually goes."
+    },
+    {
+      "heading": "Start with your real situation",
+      "body": "A plan that expects more income than you have will fail. Include essential expenses and a flexible amount for surprises; revisit the budget when your circumstances change.",
+      "takeaway": "Make spending categories add up to available income."
+    }
+  ],
+  "example": "A teen receives $200 this month and plans $60 for transportation, $50 for food, $40 for savings and $50 for flexible spending. The plan uses all $200.",
+  "practice": "Categorize 25 real-world transactions and build a baseline monthly budget from teen income.",
+  "summary": "A budget assigns a purpose to available money. Make spending categories add up to available income.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "You receive $200 and budget $60 transport, $50 food and $40 savings. What remains for other spending?",
+      "choices": [
+        "$90",
+        "$60",
+        "$50",
+        "$150"
+      ],
+      "answer": 2,
+      "explanation": "Correct: $50"
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “A budget is a plan”?",
+      "choices": [
+        "Make spending categories add up to available income.",
+        "A budget assigns a purpose to available money.",
+        "Categories reveal where money actually goes.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: A budget assigns a purpose to available money."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Start with your real situation”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "A budget assigns a purpose to available money.",
+        "Categories reveal where money actually goes.",
+        "Make spending categories add up to available income."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Make spending categories add up to available income."
+    }
+  ]
+}

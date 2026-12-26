@@ -1,0 +1,13 @@
+/* Accessible keyboard focus and reduced-motion support. */
+:where(button,a,input,select,textarea,[tabindex]):focus-visible { outline: 3px solid #78c8ff !important; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+/* Keep content usable at narrow widths and high zoom. */
+img, video { max-width: 100%; }
+.assessment-main, .assessment-reference, .adult-reading { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .assessment-layout { display: flex !important; flex-direction: column; }
+  .assessment-reference { position: static !important; width: 100% !important; max-height: none !important; }
+  .assessment-workbook button, .assessment-workbook summary { min-height: 44px; }
+}
+.note-actions { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+.note-actions button { min-height:40px; }

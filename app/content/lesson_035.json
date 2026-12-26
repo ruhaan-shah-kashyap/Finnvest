@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Borrowing on trust, credit card terms (credit limit, statement balance, due date, minimum payment), and authorized users. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Credit is borrowed money",
+      "body": "Credit allows you to use money now with an agreement to repay later. Lenders assess whether they believe you will repay; borrowing is not extra income and can create costs.",
+      "takeaway": "Credit is a repayment promise, not free money."
+    },
+    {
+      "heading": "Understand card terms",
+      "body": "A credit limit caps how much you may borrow. The statement balance is the amount listed for a billing cycle; the due date is when payment is required. A minimum payment may avoid some penalties but can leave a balance that incurs interest.",
+      "takeaway": "Limit, statement balance, due date and minimum are different."
+    },
+    {
+      "heading": "Authorized users and caution",
+      "body": "An authorized user may be allowed to use someone else’s card, but responsibility and credit reporting vary. Read the account agreement, pay attention to balances and avoid borrowing more than you can repay.",
+      "takeaway": "Access to a card does not erase repayment obligations."
+    }
+  ],
+  "example": "A card’s limit is $500 and its statement shows $140 due. Paying only a $25 minimum generally leaves a balance; paying the statement balance in full by the applicable due date can help avoid purchase interest when grace-period rules apply.",
+  "practice": "Play lender vs. borrower in a trade scenario and read a mock credit card statement.",
+  "summary": "Credit is a repayment promise, not free money. Access to a card does not erase repayment obligations.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "What does a $500 credit limit mean?",
+      "choices": [
+        "The bank owes you $500 in cash.",
+        "You receive a $500 salary.",
+        "The card generally lets you borrow up to $500 under its terms.",
+        "You must spend $500 every month."
+      ],
+      "answer": 2,
+      "explanation": "Correct: The card generally lets you borrow up to $500 under its terms."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Credit is borrowed money”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Limit, statement balance, due date and minimum are different.",
+        "Credit is a repayment promise, not free money.",
+        "Access to a card does not erase repayment obligations."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Credit is a repayment promise, not free money."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Authorized users and caution”?",
+      "choices": [
+        "Credit is a repayment promise, not free money.",
+        "Skip checking the details, because every option works the same way.",
+        "Access to a card does not erase repayment obligations.",
+        "Limit, statement balance, due date and minimum are different."
+      ],
+      "answer": 2,
+      "explanation": "Correct: Access to a card does not erase repayment obligations."
+    }
+  ]
+}

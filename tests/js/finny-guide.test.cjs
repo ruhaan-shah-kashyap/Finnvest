@@ -1,0 +1,48 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const ctx={addEventListener(){}};ctx.window=ctx;vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.resolve(__dirname,'../../frontend/finny-guide.js'),'utf8'),ctx);
+const rank=ctx.FinnyGuide.rank;
+const items=[{text:'A budget is a plan for your money.'},{text:'Saving means keeping money for later.'},{text:'A price is what you pay for an item.'}];
+assert.equal(rank('Why should I save?','Saving helps you reach a goal.',items)[0].text,items[1].text);
+assert.equal(rank('What does cost mean?','The price you pay.',items)[0].text,items[2].text);
+assert.equal(rank('Explain this step with a simple everyday example.','Let us learn.',items)[0].text,items[0].text);
+assert.equal(rank('Who won the football match?','A budget is a plan.',items).length,0,'unrelated question must not point at a random lesson');
+assert.equal(rank('Which answer is correct?','Saving means keeping money for later.',items).length,0);
+console.log('Grounded lesson pointers passed: matching, synonyms, current step and unrelated/quiz-answer rejection.');
+const elements=new Map();
+function element(text){return {textContent:text,getClientRects:()=>[{}],getAttribute:()=>null,matches:()=>false,cloneNode(){return {textContent:text,querySelectorAll:()=>[]}}}}
+elements.set('#root .finny-screen-help strong',[element('Finny · Lesson guide')]);
+elements.set('#root .video-layout aside h2',[element('What Is Money?')]);
+elements.set('#root .video-layout aside button',[element('Continue to written lesson')]);
+ctx.S={videoLesson:1};ctx.document={querySelectorAll:s=>elements.get(s)||[]};
+assert.equal(ctx.FinnyGuide.related('Can you please point the lesson guide','')[0].text,'Finny · Lesson guide');
+assert.equal(ctx.FinnyGuide.related('Where is the written lesson?','')[0].text,'Continue to written lesson');
+assert.ok(ctx.FinnyGuide.labels().includes('What Is Money?'));
+ctx.S.status={status:'ready'};ctx.videoInfo=()=>({lesson:{title:'What Is Money?'}});
+ctx.document.getElementById=()=>null;ctx.document.querySelector=()=>null;ctx.document.addEventListener=()=>{};
+ctx.MutationObserver=class {observe(){}};
+vm.runInContext(fs.readFileSync(path.resolve(__dirname,'../../frontend/finny-presence.js'),'utf8'),ctx);
+const snapshot=ctx.FinnyPresence.context();
+assert.equal(snapshot.section,'What Is Money?');
+assert.ok(snapshot.visible.includes('Finny · Lesson guide'));
+assert.ok(snapshot.visible.includes('Continue to written lesson'));
+console.log('Video screen context and lesson-guide pointing regression passed.');
+// Written lessons have a strong label, not an h3, and no screen-help banner.
+elements.clear();ctx.S={lesson:{content:{sections:[{}]}},card:0,status:{status:'ready'}};
+function lessonElement(text,selector){const el=element(text);el.matches=s=>s.split(',').includes(selector);return el}
+elements.set('#root .finny-lesson-help strong',[lessonElement('Finny is here for this lesson','.finny-lesson-help strong')]);
+elements.set('#root .teaching-text',[lessonElement('Money is used to buy goods and services.','.teaching-text')]);
+elements.set('#root .takeaway',[lessonElement('Key takeaway Money makes trading easier.','.takeaway')]);
+elements.set('#root .quiz-bottom button',[lessonElement('Next card','.quiz-bottom button')]);
+assert.equal(ctx.FinnyGuide.related('Point to the lesson guide','')[0].text,'Finny is here for this lesson');
+assert.equal(ctx.FinnyGuide.related('Show me the key takeaway','')[0].text,'Key takeaway Money makes trading easier.');
+assert.equal(ctx.FinnyGuide.related('Where is the next card?','')[0].text,'Next card');
+assert.equal(ctx.FinnyGuide.related('Explain this step','')[0].text,'Money is used to buy goods and services.');
+ctx.S.card=1;
+assert.equal(ctx.FinnyGuide.related('Point to the worked example','')[0].text,'Money is used to buy goods and services.');
+console.log('Written lesson guide, takeaway, next card, current step and example regression passed.');
+elements.clear();ctx.S={status:{status:'ready'},view:'Tracker'};
+elements.set('#root .tracker-stats .eyebrow',[element('MANUALLY ENTERED BALANCES')]);
+elements.set('#root .panel-title',[element('Balance history')]);
+assert.equal(ctx.FinnyGuide.related('Can you point to my manually entered balances','Balance history')[0].text,'MANUALLY ENTERED BALANCES');
+assert.ok(ctx.FinnyPresence.context('Can you point to my manually entered balances').visible[0].includes('MANUALLY ENTERED BALANCES'));
+console.log('Tracker exact balance target and prioritized context passed.');

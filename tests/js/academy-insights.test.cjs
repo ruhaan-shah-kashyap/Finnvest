@@ -1,0 +1,14 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const dir=path.resolve(__dirname,'../../frontend');
+const S={token:'one',status:{status:'ready',can_access_app:true},path:[{title:'Budget & <planning>',lessons:[{id:1,state:'completed',has_content:true,best_score:60},{id:2,state:'completed',has_content:true,best_score:90},{id:3,state:'current',has_content:true},{id:4,state:'locked',has_content:false}]}],view:'Insights'};
+let output='';
+const C=vm.createContext({S,frame:s=>output=s,icon:()=>'',window:{print(){C.printed=true}}});
+for(const file of ['core-format.js','learning-studio.js','academy-insights.js'])vm.runInContext(fs.readFileSync(dir+'/'+file,'utf8'),C);
+const data=C.academyInsights(S.path);
+assert.equal(data.total,4);assert.equal(data.completed,2);assert.equal(data.available,3);assert.equal(data.missing,1);assert.equal(data.progress,67);assert.equal(data.average,75);assert.equal(data.review[0].id,1);assert.equal(data.next.id,3);
+C.academyInsightsPage();assert(output.includes('Your learning insights'));assert(output.includes('Budget &amp; &lt;planning&gt;'));assert(output.includes('missing content'));assert(!output.includes('one'));
+C.printAcademyPage();assert(C.printed);
+assert.equal(C.academyInsights([]).average,null);
+C.academySession().practice.budget={score:2,total:2};S.token='two';assert.equal(Object.keys(C.academySession().practice).length,0);
+const old=output;S.status.can_access_app=false;C.academyInsightsPage();assert.equal(output,old);
+console.log('3.2: course insight math, missing material disclosure, escaped names, print guard, account-session isolation passed.');

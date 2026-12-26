@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Freelance 1099 income, tracking expenses, estimated taxes, and negotiating pay politely using objective evidence. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Track freelance business activity",
+      "body": "Independent work can bring uneven income and expenses. Record what each customer paid and what the work cost, and save relevant receipts so your earnings are not confused with gross sales.",
+      "takeaway": "Track income and expenses for freelance work."
+    },
+    {
+      "heading": "Understand 1099s and estimated taxes",
+      "body": "US freelance income may be reported on forms such as a 1099, but receiving or not receiving a particular form does not alone determine whether income matters for taxes. Depending on circumstances, estimated payments may be required.",
+      "takeaway": "Freelance taxes depend on current rules and individual facts."
+    },
+    {
+      "heading": "Ask for a raise professionally",
+      "body": "Explain the work you completed, provide evidence of results and make a specific, respectful request. Prepare for questions and understand that a raise may not be available immediately.",
+      "takeaway": "Use evidence and a clear request when negotiating pay."
+    }
+  ],
+  "example": "A student tutor receives $140 and spends $20 on materials. They record $140 revenue and $20 expenses, then explain improved student outcomes when discussing rates with clients.",
+  "practice": "Log income and expenses for a freelance business, and role-play a raise negotiation conversation with the coach.",
+  "summary": "Track income and expenses for freelance work. Use evidence and a clear request when negotiating pay.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "What is a strong way to ask for higher pay?",
+      "choices": [
+        "Threaten the customer without examples.",
+        "Describe specific results and politely request a rate review.",
+        "Claim the law guarantees a raise every month.",
+        "Hide your work history."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Describe specific results and politely request a rate review."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Track freelance business activity”?",
+      "choices": [
+        "Freelance taxes depend on current rules and individual facts.",
+        "Track income and expenses for freelance work.",
+        "Use evidence and a clear request when negotiating pay.",
+        "Skip checking the details, because every option works the same way."
+      ],
+      "answer": 1,
+      "explanation": "Correct: Track income and expenses for freelance work."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Ask for a raise professionally”?",
+      "choices": [
+        "Track income and expenses for freelance work.",
+        "Freelance taxes depend on current rules and individual facts.",
+        "Skip checking the details, because every option works the same way.",
+        "Use evidence and a clear request when negotiating pay."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Use evidence and a clear request when negotiating pay."
+    }
+  ]
+}

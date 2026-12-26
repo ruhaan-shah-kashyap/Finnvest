@@ -1,0 +1,64 @@
+{
+  "intro": "This lesson explains Balance, deposit, withdrawal, transaction, statement, interest, and fee. Read the three learning cards and worked example before answering the scenario and knowledge checks.",
+  "sections": [
+    {
+      "heading": "Balance, deposit and withdrawal",
+      "body": "Your balance is the money recorded in an account. A deposit adds money; a withdrawal removes it. Your available balance can differ from the posted balance if some card purchases are pending.",
+      "takeaway": "Deposits add funds; withdrawals subtract funds."
+    },
+    {
+      "heading": "Transactions and statements",
+      "body": "A transaction is an activity that changes or affects an account, such as a purchase, deposit or transfer. A statement lists transactions over a period, letting you check spending and find mistakes.",
+      "takeaway": "Statements help you track and verify account activity."
+    },
+    {
+      "heading": "Interest and fees",
+      "body": "Interest can be money a savings account pays you or a cost charged for borrowing. Fees are charges for services or account events; knowing when they apply helps you avoid unnecessary costs.",
+      "takeaway": "Interest and fees affect your final balance."
+    }
+  ],
+  "example": "A checking account begins at $80, receives a $25 deposit and records a $14 purchase. Ignoring pending items and fees, the new balance is $91.",
+  "practice": "Match terms to definitions, then read a mini bank statement.",
+  "summary": "Deposits add funds; withdrawals subtract funds. Interest and fees affect your final balance.",
+  "questions": [
+    {
+      "id": "practice",
+      "type": "multiple_choice",
+      "prompt": "A bank statement shows a +$20 deposit and a -$8 purchase. What is the net balance change?",
+      "choices": [
+        "No change at all.",
+        "A decrease of $28.",
+        "An increase of $12.",
+        "An increase of $28."
+      ],
+      "answer": 2,
+      "explanation": "Correct: An increase of $12."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Balance, deposit and withdrawal”?",
+      "choices": [
+        "Skip checking the details, because every option works the same way.",
+        "Interest and fees affect your final balance.",
+        "Statements help you track and verify account activity.",
+        "Deposits add funds; withdrawals subtract funds."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Deposits add funds; withdrawals subtract funds."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "prompt": "Which explanation best fits “Interest and fees”?",
+      "choices": [
+        "Deposits add funds; withdrawals subtract funds.",
+        "Skip checking the details, because every option works the same way.",
+        "Statements help you track and verify account activity.",
+        "Interest and fees affect your final balance."
+      ],
+      "answer": 3,
+      "explanation": "Correct: Interest and fees affect your final balance."
+    }
+  ]
+}
