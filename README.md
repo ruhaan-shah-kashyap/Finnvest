@@ -1,8 +1,8 @@
 # Finnvest
 
-Finnvest is an educational app I am building to help people learn about money through topics like budgeting, saving, borrowing, and markets. It uses simulated money, so the balances and transactions are fictional.
+Finnvest is an educational app I developed in collaboration with Soren Rezvani to help people learn about money through topics like budgeting, saving, borrowing, and markets. It uses simulated money, so the balances and transactions are fictional.
 
-This repository contains the FastAPI backend, frontend, lessons, assessments, videos, and the Finny learning assistant. Model runtimes and model weights are not included here. A separate model trained from scratch is being developed for a future Finnvest release, but it is not part of this repository yet.
+This repository contains the FastAPI backend, frontend, lessons, assessments, videos, and the Finny learning assistant. Model runtimes and model weights are not included here. [Finnvest AI](https://huggingface.co/ruhaan-shah-kashyap/Finnvest-AI) is my independent project to train a language model from scratch for a future Finnvest release. I am developing it separately on my own, and it is not part of this repository yet.
 
 > **For educational use only.** Finnvest uses fictional balances and simulated transactions. It is not a bank, broker, lender, payment system, or source of personalized financial advice. AI explanations can be wrong.
 
